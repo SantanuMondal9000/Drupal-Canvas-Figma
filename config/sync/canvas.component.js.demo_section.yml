@@ -1,0 +1,119 @@
+uuid: b41e0f09-503c-4eba-9742-682bf0f7519e
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.demo_section
+active_version: 6a864441c7ab9b7a
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        sectionDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        galleryImage1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/a9e3889f-b7d2-472d-8285-e29db4b54099'
+          expression: ℹ︎string␟value
+        galleryImage2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/488dbdb1-a7e3-4ac8-980e-f0925c30f89c'
+          expression: ℹ︎string␟value
+        galleryImage3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/2a72fb66-219c-4c09-b025-e8806b585272'
+          expression: ℹ︎string␟value
+        galleryImage4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/5c6bddd2-c6e7-44cc-9606-3e8069c11598'
+          expression: ℹ︎string␟value
+        showSecondaryButton:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        showImageGallery:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Demo Section'
+id: js.demo_section
+provider: null
+source: js
+source_local_id: demo_section
+category: null

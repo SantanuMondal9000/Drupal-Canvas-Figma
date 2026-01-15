@@ -1,0 +1,32 @@
+uuid: 240f573a-1ed4-4ebc-aa69-c9d445db17fa
+langcode: en
+status: true
+dependencies:
+  theme:
+    - starshot_demo
+active_version: 0eaded578ec866da
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Start your <em>Drupal</em> journey'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions:
+        cta_content:
+          title: Content
+          description: 'CTA content.'
+label: CTA
+id: sdc.starshot_demo.starshot-cta
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-cta'
+category: Organisms

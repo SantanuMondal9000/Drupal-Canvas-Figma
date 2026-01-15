@@ -1,0 +1,224 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Footer
+status: stable
+group: Layout
+description: A comprehensive footer component with logo, newsletter signup, links, and social media.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/footer
+props:
+  type: object
+  required:
+    - logo_image
+    - company_name
+  properties:
+    logo_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Logo Image
+      description: Company logo displayed in the footer
+      examples:
+        - src: 'logo.svg'
+          alt: 'Company Logo'
+          width: 220
+          height: 60
+    company_name:
+      type: string
+      title: Company Name
+      description: Name of the company
+      examples:
+        - WebSprout
+        - My Company
+    company_tagline:
+      type: string
+      title: Company Tagline
+      description: Short tagline or description of the company
+      examples:
+        - Discover a World of Possibilities with TripNavigator Tours.
+        - We deliver excellence in every service.
+    newsletter_title:
+      type: string
+      title: Newsletter Title
+      description: Title for the newsletter subscription section
+      examples:
+        - Subscribe to Newsletter
+    newsletter_placeholder:
+      type: string
+      title: Newsletter Placeholder
+      description: Placeholder text for email input
+      examples:
+        - Your email
+    newsletter_button_text:
+      type: string
+      title: Newsletter Button Text
+      description: Text for the subscribe button
+      examples:
+        - Subscribe
+    newsletter_action_url:
+      type: string
+      title: Newsletter Action URL
+      description: URL to submit the newsletter subscription
+      examples:
+        - /newsletter-subscribe
+    resources_title:
+      type: string
+      title: Resources Section Title
+      description: Title for the resources section
+      examples:
+        - Resources
+    resources_link1_text:
+      type: string
+      title: Resources Link 1 Text
+      description: First resource link text
+      examples:
+        - Documentation
+    resources_link1_url:
+      type: string
+      title: Resources Link 1 URL
+      description: First resource link URL
+      examples:
+        - /docs
+    resources_link2_text:
+      type: string
+      title: Resources Link 2 Text
+      description: Second resource link text
+      examples:
+        - Free Demo
+    resources_link2_url:
+      type: string
+      title: Resources Link 2 URL
+      description: Second resource link URL
+      examples:
+        - /demo
+    resources_link3_text:
+      type: string
+      title: Resources Link 3 Text
+      description: Third resource link text
+      examples:
+        - Press Conference
+    resources_link3_url:
+      type: string
+      title: Resources Link 3 URL
+      description: Third resource link URL
+      examples:
+        - /press
+    legal_title:
+      type: string
+      title: Legal Section Title
+      description: Title for the legal section
+      examples:
+        - Legal
+    legal_link1_text:
+      type: string
+      title: Legal Link 1 Text
+      description: First legal link text
+      examples:
+        - Terms of Service
+    legal_link1_url:
+      type: string
+      title: Legal Link 1 URL
+      description: First legal link URL
+      examples:
+        - /terms
+    legal_link2_text:
+      type: string
+      title: Legal Link 2 Text
+      description: Second legal link text
+      examples:
+        - Privacy Policy
+    legal_link2_url:
+      type: string
+      title: Legal Link 2 URL
+      description: Second legal link URL
+      examples:
+        - /privacy
+    legal_link3_text:
+      type: string
+      title: Legal Link 3 Text
+      description: Third legal link text
+      examples:
+        - Cookies Policy
+    legal_link3_url:
+      type: string
+      title: Legal Link 3 URL
+      description: Third legal link URL
+      examples:
+        - /cookies
+    legal_link4_text:
+      type: string
+      title: Legal Link 4 Text
+      description: Fourth legal link text
+      examples:
+        - Data Processing
+    legal_link4_url:
+      type: string
+      title: Legal Link 4 URL
+      description: Fourth legal link URL
+      examples:
+        - /data-processing
+    contact_title:
+      type: string
+      title: Contact Section Title
+      description: Title for the contact section
+      examples:
+        - Contact
+    contact_phone:
+      type: string
+      title: Contact Phone
+      description: Phone number for contact
+      examples:
+        - 070 7774 1690
+    contact_address:
+      type: string
+      title: Contact Address
+      description: Physical address for contact
+      examples:
+        - 'A: 347 Portobello Rd, London, UK'
+    social_facebook_url:
+      type: string
+      title: Social Facebook URL
+      description: Facebook profile URL
+      examples:
+        - 'https://facebook.com/company'
+    social_twitter_url:
+      type: string
+      title: Social Twitter URL
+      description: Twitter profile URL
+      examples:
+        - 'https://twitter.com/company'
+    social_linkedin_url:
+      type: string
+      title: Social LinkedIn URL
+      description: LinkedIn profile URL
+      examples:
+        - 'https://linkedin.com/company/company'
+    social_instagram_url:
+      type: string
+      title: Social Instagram URL
+      description: Instagram profile URL
+      examples:
+        - 'https://instagram.com/company'
+    copyright_text:
+      type: string
+      title: Copyright Text
+      description: Copyright text displayed in footer bottom
+      examples:
+        - Wdktoolkit 2024 All right reserved.
+    copyright_year:
+      type: string
+      title: Copyright Year
+      description: Year for copyright notice
+      examples:
+        - '2024'
+    footer_email:
+      type: string
+      title: Footer Email
+      description: Email address displayed in footer bottom
+      examples:
+        - info@saasagecny.com
+    footer_phone:
+      type: string
+      title: Footer Phone
+      description: Phone number displayed in footer bottom
+      examples:
+        - '+1234-456-7890'

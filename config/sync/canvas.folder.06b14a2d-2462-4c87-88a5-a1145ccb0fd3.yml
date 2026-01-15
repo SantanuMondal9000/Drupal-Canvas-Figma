@@ -1,0 +1,10 @@
+uuid: 06b14a2d-2462-4c87-88a5-a1145ccb0fd3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Lists (Views)'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.latest-latest
+  - block.views_block.pages-block_1

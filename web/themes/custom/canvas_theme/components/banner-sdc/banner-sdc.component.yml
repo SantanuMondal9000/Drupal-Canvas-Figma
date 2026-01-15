@@ -1,0 +1,83 @@
+name: Banner SDC Component
+description: A component that displays a banner with a title and description.
+
+props:
+  properties:
+    title:
+      title: "Banner Title"
+      type: string
+      examples:
+        - "Welcome to Our Service"
+    description:
+      title: "Banner Description"
+      type: string
+      examples:
+        - "Discover the best solutions tailored for your needs."
+    className:
+      title: "CSS Class Name"
+      type: string
+      examples: ["btn-primary"]
+    text:
+      title: "Button Text"
+      type: string
+      examples: ["Click Me"]
+    iconLeft:
+      title: "Show Left Icon"
+      type: boolean
+      examples: [true]
+    iconRight:
+      title: "Show Right Icon"
+      type: boolean
+      examples: [true]
+    state:
+      title: "Button State"
+      type: string
+      examples: ["Default", "Hover", "Active", "Focus", "Disabled"]
+    type:
+      title: "Button Type"
+      type: string
+      examples: ["Fill", "Outline", "Ghost"]
+
+slots:
+  default:
+    description: "Default slot for additional content."
+
+js:
+  original: |
+    import React from 'react';
+
+    const imgArrowForward = "https://mcp.figma.com/mcp/asset/3f1b5b26-c67b-429f-94c0-0a0bcef3cf6d";
+    const imgAddCircle = "https://mcp.figma.com/mcp/asset/c8a00516-79a1-4121-889a-397c6091f45a";
+
+    function ArrowForward({ className }) {
+      return (
+        <div className={className}>
+          <img alt="" src={imgArrowForward} />
+        </div>
+      );
+    }
+
+    function AddCircle({ className }) {
+      return (
+        <div className={className}>
+          <img alt="" src={imgAddCircle} />
+        </div>
+      );
+    }
+
+    export default function ButtonComponent({ className, text, iconLeft, iconRight, state, type }) {
+      return (
+        <div className={className}>
+          {iconLeft && <AddCircle className="icon-left" />}
+          <span>{text}</span>
+          {iconRight && <ArrowForward className="icon-right" />}
+        </div>
+      );
+    }
+  compiled: ""
+
+css:
+  original: ""
+  compiled: ""
+
+dataDependencies: []

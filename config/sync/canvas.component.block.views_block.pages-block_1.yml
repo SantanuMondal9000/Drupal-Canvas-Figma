@@ -1,0 +1,27 @@
+uuid: 03399dae-a46a-454d-84e9-b79d39d3186b
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.pages
+  module:
+    - views
+active_version: ba47a8c2cfbc4aec
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'views_block:pages-block_1'
+        label: Pages
+        label_display: '0'
+        provider: views
+        views_label: ''
+        items_per_page: null
+    fallback_metadata:
+      slot_definitions: null
+label: Pages
+id: block.views_block.pages-block_1
+provider: views
+source: block
+source_local_id: 'views_block:pages-block_1'
+category: 'Lists (Views)'

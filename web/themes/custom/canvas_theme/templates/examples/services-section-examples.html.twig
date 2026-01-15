@@ -1,0 +1,102 @@
+{#
+/**
+ * @file
+ * Example implementation of Services Section component
+ * 
+ * This file demonstrates how to use the services-section component
+ * in different scenarios.
+ */
+#}
+
+{# Example 1: Using with REST API (Recommended for dynamic content) #}
+<section class="page-section">
+  {% include 'canvas_theme:services-section' with {
+    section_label: 'Services',
+    heading: 'Surpassing Standards for Outstanding Success',
+    enable_api: true,
+    api_endpoint: '/api/services',
+    max_items: 3
+  } %}
+</section>
+
+{# Example 2: Using with manual data (Good for static content) #}
+{#
+<section class="page-section">
+  {% include 'canvas_theme:services-section' with {
+    section_label: 'Our Services',
+    heading: 'Excellence in Every Service We Provide',
+    services: [
+      {
+        image: {
+          src: '/sites/default/files/service1.jpg',
+          alt: 'Set Ambitious Benchmarks',
+          width: 352,
+          height: 300
+        },
+        title: 'Set Ambitious Benchmarks',
+        description: 'Define ambitious service that challenge your team to strive for benchmarks should be both to aim higher and constantly improve.',
+        link_text: 'Read More',
+        link_url: '/services/benchmarks'
+      },
+      {
+        image: {
+          src: '/sites/default/files/service2.jpg',
+          alt: 'Foster Innovation',
+          width: 352,
+          height: 300
+        },
+        title: 'Foster a Culture of Innovation',
+        description: 'Encourage a culture where innovation and is a empower your team to think creatively and explore new ways to deliver value customers.',
+        link_text: 'Read More',
+        link_url: '/services/innovation'
+      },
+      {
+        image: {
+          src: '/sites/default/files/service3.jpg',
+          alt: 'Proactive Service',
+          width: 352,
+          height: 300
+        },
+        title: 'Embrace Proactive Service',
+        description: 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.',
+        link_text: 'Read More',
+        link_url: '/services/proactive'
+      }
+    ]
+  } %}
+</section>
+#}
+
+{# Example 3: Fetching services from Drupal nodes #}
+{#
+{% set services_query = drupal_entity_query('node', {
+  'type': 'service',
+  'status': 1,
+}).range(0, 3).sort('created', 'DESC').execute() %}
+
+{% if services_query %}
+  {% set service_nodes = drupal_entity('node', services_query, true) %}
+  {% set services_data = [] %}
+  
+  {% for node in service_nodes %}
+    {% set services_data = services_data|merge([{
+      image: {
+        src: file_url(node.field_image.entity.uri.value),
+        alt: node.field_image.alt,
+        width: 352,
+        height: 300
+      },
+      title: node.title.value,
+      description: node.field_description.value,
+      link_text: 'Read More',
+      link_url: path('entity.node.canonical', {'node': node.id})
+    }]) %}
+  {% endfor %}
+  
+  {% include 'canvas_theme:services-section' with {
+    section_label: 'Services',
+    heading: 'Our Latest Services',
+    services: services_data
+  } %}
+{% endif %}
+#}

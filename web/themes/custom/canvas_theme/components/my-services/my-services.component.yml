@@ -1,0 +1,35 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: My Services
+status: stable
+group: Content
+description: Displays services from REST API with title, description, and images.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/my-services
+props:
+  type: object
+  required:
+    - section_label
+    - main_heading
+  properties:
+    section_label:
+      type: string
+      title: Section Label
+      description: Small label text above the heading
+      examples:
+        - Services
+    main_heading:
+      type: string
+      title: Main Heading
+      description: Main section heading
+      examples:
+        - Surpassing Standards for Outstanding Success
+    show_section_label:
+      type: string
+      title: Show Section Label
+      description: Show or hide the section label
+      enum:
+        - 'yes'
+        - 'no'
+      examples:
+        - 'yes'

@@ -1,0 +1,79 @@
+uuid: c458fbb9-3079-4ec2-8d9e-0ac9f59f44ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.contact_us
+active_version: 40bd871b40dfd4bb
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Contact Us'
+          expression: ℹ︎string␟value
+        address:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '403, Port Washington Road, Canada.'
+          expression: ℹ︎string␟value
+        messageHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Send Us a Message'
+          expression: ℹ︎string␟value
+        messageDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: "Whether you're seeking assistance with a product or service."
+          expression: ℹ︎string␟value
+        contactDetailLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Contact Detail'
+          expression: ℹ︎string␟value
+        emailDetailLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Email Address'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Contact Us'
+id: js.contact_us
+provider: null
+source: js
+source_local_id: contact_us
+category: null

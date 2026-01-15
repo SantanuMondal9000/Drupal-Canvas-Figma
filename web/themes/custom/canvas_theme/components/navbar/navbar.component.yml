@@ -1,0 +1,95 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Navbar
+status: stable
+group: Navigation
+description: A responsive navigation bar component with logo, menu items, and mobile menu support.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/navbar
+props:
+  type: object
+  properties:
+    logo_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Logo Image
+      description: Site logo image
+      examples:
+        - src: '/themes/custom/canvas_theme/logo.svg'
+          alt: 'Site Logo'
+          width: 117
+          height: 32
+    menu_items:
+      type: array
+      title: Menu Items
+      description: Array of navigation menu items from Drupal menu
+      items:
+        type: object
+        properties:
+          title:
+            type: string
+            title: Menu Item Title
+            description: Text label for the menu item
+          url:
+            type: string
+            title: URL
+            description: Link URL for the menu item
+          is_active:
+            type: boolean
+            title: Is Active
+            description: Whether this menu item is currently active
+            default: false
+          has_children:
+            type: boolean
+            title: Has Children
+            description: Whether this menu item has child items
+            default: false
+          children:
+            type: array
+            title: Child Items
+            description: Sub-menu items
+            items:
+              type: object
+              properties:
+                title:
+                  type: string
+                  title: Child Item Title
+                url:
+                  type: string
+                  title: Child Item URL
+      examples:
+        - - title: Home
+            url: /
+            is_active: false
+            has_children: false
+          - title: Pages
+            url: /pages
+            is_active: false
+            has_children: true
+            children:
+              - title: About
+                url: /pages/about
+              - title: Contact
+                url: /pages/contact
+          - title: Resources
+            url: /resources
+            is_active: true
+            has_children: true
+            children:
+              - title: Blog
+                url: /resources/blog
+              - title: Documentation
+                url: /resources/docs
+          - title: Pricing
+            url: /pricing
+            is_active: false
+            has_children: false
+    dark_mode:
+      type: boolean
+      title: Dark Mode
+      description: Enable dark mode styling
+      default: false
+slots:
+  logo:
+    title: Logo Slot
+    description: Custom logo content (alternative to logo_image prop)

@@ -1,0 +1,151 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Page Banner
+status: stable
+group: Content
+description: A full-width hero banner slider with heading, buttons and Slick Slider integration.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/page-banner
+props:
+  type: object
+  properties:
+    slide1_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Slide 1 Image
+      description: First slide image
+      examples:
+        - src: 'slide1.jpg'
+          alt: 'Slide 1'
+          width: 1920
+          height: 800
+    slide2_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Slide 2 Image
+      description: Second slide image
+      examples:
+        - src: 'slide2.jpg'
+          alt: 'Slide 2'
+          width: 1920
+          height: 800
+    slide3_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Slide 3 Image
+      description: Third slide image
+      examples:
+        - src: 'slide3.jpg'
+          alt: 'Slide 3'
+          width: 1920
+          height: 800
+    slide4_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Slide 4 Image
+      description: Fourth slide image
+      examples:
+        - src: 'slide4.jpg'
+          alt: 'Slide 4'
+          width: 1920
+          height: 800
+    slide5_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Slide 5 Image
+      description: Fifth slide image
+      examples:
+        - src: 'slide5.jpg'
+          alt: 'Slide 5'
+          width: 1920
+          height: 800
+    banner_heading:
+      type: string
+      title: Banner Heading
+      description: Main heading text for the banner
+      examples:
+        - Image Slider
+        - Welcome to Our Site
+    banner_subheading:
+      type: string
+      title: Banner Subheading
+      description: Subheading or description text
+      examples:
+        - With Variants and Component Properties
+        - Discover Amazing Content
+    get_started_text:
+      type: string
+      title: Get Started Button Text
+      description: Text for the Get Started button
+      examples:
+        - Get Started
+        - Start Now
+    get_started_url:
+      type: string
+      title: Get Started Button URL
+      description: URL for the Get Started button
+      examples:
+        - /get-started
+        - /signup
+    learn_more_text:
+      type: string
+      title: Learn More Button Text
+      description: Text for the Learn More button
+      examples:
+        - Learn More
+        - Discover More
+    learn_more_url:
+      type: string
+      title: Learn More Button URL
+      description: URL for the Learn More button
+      examples:
+        - /about
+        - /learn
+    overlay_opacity:
+      type: string
+      title: Overlay Opacity
+      description: Darkness of the overlay (0-100)
+      examples:
+        - '30'
+        - '50'
+    autoplay:
+      type: string
+      title: Auto-play
+      description: Enable auto-play functionality
+      enum:
+        - enabled
+        - disabled
+      examples:
+        - enabled
+    autoplay_speed:
+      type: string
+      title: Auto-play Speed
+      description: Time between slides in milliseconds
+      examples:
+        - '5000'
+        - '3000'
+    slider_speed:
+      type: string
+      title: Slider Speed
+      description: Transition speed in milliseconds
+      examples:
+        - '500'
+        - '1000'
+    show_arrows:
+      type: string
+      title: Show Arrows
+      description: Display navigation arrows
+      enum:
+        - show
+        - hide
+      examples:
+        - show
+    show_dots:
+      type: string
+      title: Show Dots
+      description: Display navigation dots
+      enum:
+        - show
+        - hide
+      examples:
+        - show

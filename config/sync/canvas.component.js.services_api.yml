@@ -1,0 +1,49 @@
+uuid: 62318600-b658-457c-a8ba-3af466a39db3
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.services_api
+active_version: 228597f10dfa7ab9
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        sectionLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Services
+          expression: ℹ︎string␟value
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Surpassing Standards for Outstanding Success'
+          expression: ℹ︎string␟value
+        showSectionLabel:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Services API Component'
+id: js.services_api
+provider: null
+source: js
+source_local_id: services_api
+category: null

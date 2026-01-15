@@ -1,0 +1,18 @@
+<div {{ attributes.addClass('banner-sdc') }}>
+  {% if image %}
+    <div class="banner-sdc__image">
+      <img src="{{ image }}" alt="Banner Image" />
+    </div>
+  {% endif %}
+  <div class="banner-sdc__content">
+    {% if title %}
+      <h2 class="banner-sdc__title">{{ title }}</h2>
+    {% endif %}
+    {% if description %}
+      <p class="banner-sdc__description">{{ description }}</p>
+    {% endif %}
+    <div class="banner-sdc__button">
+      <slot></slot>
+    </div>
+  </div>
+</div>

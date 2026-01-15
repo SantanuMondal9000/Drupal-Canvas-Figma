@@ -1,0 +1,147 @@
+{#
+/**
+ * @file
+ * Template for the Term Reference component.
+ *
+ * This component displays taxonomy term references in various styles.
+ *
+ * Available variables:
+ * - term_reference: Primary term object with id, name, description, url, tid
+ * - term_reference_2: Optional secondary term object
+ * - term_reference_3: Optional tertiary term object
+ * - display_style: How to display terms (list, tags, links, cards)
+ * - show_descriptions: Boolean to show/hide descriptions
+ * - link_target: Target attribute for links (_self, _blank, etc.)
+ */
+#}
+
+<div class="term-reference">
+  <div class="term-reference__container">
+    
+    {# List Display Style #}
+    {% if display_style == 'list' %}
+      <ul class="term-reference__list">
+        {% if term_reference %}
+          <li class="term-reference__list-item">
+            <a href="{{ term_reference.url }}" class="term-reference__list-link" target="{{ link_target|default('_self') }}">
+              {{ term_reference.name }}
+            </a>
+            {% if show_descriptions and term_reference.description %}
+              <p class="term-reference__list-description">{{ term_reference.description }}</p>
+            {% endif %}
+          </li>
+        {% endif %}
+        
+        {% if term_reference_2 %}
+          <li class="term-reference__list-item">
+            <a href="{{ term_reference_2.url }}" class="term-reference__list-link" target="{{ link_target|default('_self') }}">
+              {{ term_reference_2.name }}
+            </a>
+            {% if show_descriptions and term_reference_2.description %}
+              <p class="term-reference__list-description">{{ term_reference_2.description }}</p>
+            {% endif %}
+          </li>
+        {% endif %}
+        
+        {% if term_reference_3 %}
+          <li class="term-reference__list-item">
+            <a href="{{ term_reference_3.url }}" class="term-reference__list-link" target="{{ link_target|default('_self') }}">
+              {{ term_reference_3.name }}
+            </a>
+            {% if show_descriptions and term_reference_3.description %}
+              <p class="term-reference__list-description">{{ term_reference_3.description }}</p>
+            {% endif %}
+          </li>
+        {% endif %}
+      </ul>
+    
+    {# Tags Display Style #}
+    {% elseif display_style == 'tags' %}
+      <div class="term-reference__tags">
+        {% if term_reference %}
+          <a href="{{ term_reference.url }}" class="term-reference__tag" target="{{ link_target|default('_self') }}">
+            <span class="term-reference__tag-name">{{ term_reference.name }}</span>
+          </a>
+        {% endif %}
+        
+        {% if term_reference_2 %}
+          <a href="{{ term_reference_2.url }}" class="term-reference__tag" target="{{ link_target|default('_self') }}">
+            <span class="term-reference__tag-name">{{ term_reference_2.name }}</span>
+          </a>
+        {% endif %}
+        
+        {% if term_reference_3 %}
+          <a href="{{ term_reference_3.url }}" class="term-reference__tag" target="{{ link_target|default('_self') }}">
+            <span class="term-reference__tag-name">{{ term_reference_3.name }}</span>
+          </a>
+        {% endif %}
+      </div>
+    
+    {# Links Display Style #}
+    {% elseif display_style == 'links' %}
+      <div class="term-reference__links">
+        {% if term_reference %}
+          <a href="{{ term_reference.url }}" class="term-reference__link" target="{{ link_target|default('_self') }}">
+            {{ term_reference.name }}
+          </a>
+        {% endif %}
+        
+        {% if term_reference_2 %}
+          <a href="{{ term_reference_2.url }}" class="term-reference__link" target="{{ link_target|default('_self') }}">
+            {{ term_reference_2.name }}
+          </a>
+        {% endif %}
+        
+        {% if term_reference_3 %}
+          <a href="{{ term_reference_3.url }}" class="term-reference__link" target="{{ link_target|default('_self') }}">
+            {{ term_reference_3.name }}
+          </a>
+        {% endif %}
+      </div>
+    
+    {# Cards Display Style #}
+    {% else %}
+      <div class="term-reference__cards">
+        {% if term_reference %}
+          <div class="term-reference__card">
+            <h3 class="term-reference__card-title">
+              <a href="{{ term_reference.url }}" class="term-reference__card-link" target="{{ link_target|default('_self') }}">
+                {{ term_reference.name }}
+              </a>
+            </h3>
+            {% if show_descriptions and term_reference.description %}
+              <p class="term-reference__card-description">{{ term_reference.description }}</p>
+            {% endif %}
+          </div>
+        {% endif %}
+        
+        {% if term_reference_2 %}
+          <div class="term-reference__card">
+            <h3 class="term-reference__card-title">
+              <a href="{{ term_reference_2.url }}" class="term-reference__card-link" target="{{ link_target|default('_self') }}">
+                {{ term_reference_2.name }}
+              </a>
+            </h3>
+            {% if show_descriptions and term_reference_2.description %}
+              <p class="term-reference__card-description">{{ term_reference_2.description }}</p>
+            {% endif %}
+          </div>
+        {% endif %}
+        
+        {% if term_reference_3 %}
+          <div class="term-reference__card">
+            <h3 class="term-reference__card-title">
+              <a href="{{ term_reference_3.url }}" class="term-reference__card-link" target="{{ link_target|default('_self') }}">
+                {{ term_reference_3.name }}
+              </a>
+            </h3>
+            {% if show_descriptions and term_reference_3.description %}
+              <p class="term-reference__card-description">{{ term_reference_3.description }}</p>
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    {% endif %}
+    
+  </div>
+</div>

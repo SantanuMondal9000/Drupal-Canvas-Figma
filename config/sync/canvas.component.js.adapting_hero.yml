@@ -1,0 +1,169 @@
+uuid: 224a9e60-e195-4d9a-901b-25f074975288
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.adapting_hero
+active_version: 283608ce833d4c6d
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        primaryButtonUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        secondaryButtonUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: '#'
+          expression: ℹ︎string␟value
+        showImages:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        image1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/3c4e9cca-a29d-4330-b750-e48da4b4ee84'
+          expression: ℹ︎string␟value
+        image1Alt:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Team collaboration'
+          expression: ℹ︎string␟value
+        image2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/306122dd-b179-4798-949e-e42f9a9a4a78'
+          expression: ℹ︎string␟value
+        image2Alt:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Business meeting'
+          expression: ℹ︎string␟value
+        image3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/5ce294cd-e30a-4c1b-be4f-03e1aa65cd95'
+          expression: ℹ︎string␟value
+        image3Alt:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Urban workspace'
+          expression: ℹ︎string␟value
+        image4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/0c0ce0d0-b99e-4dc6-8834-1cc1753b587a'
+          expression: ℹ︎string␟value
+        image4Alt:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Professional presentation'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Adapting Hero Section'
+id: js.adapting_hero
+provider: null
+source: js
+source_local_id: adapting_hero
+category: null

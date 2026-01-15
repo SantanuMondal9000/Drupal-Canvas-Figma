@@ -1,0 +1,198 @@
+uuid: a50f41be-1f75-4696-a03e-07f95754a7fc
+langcode: en
+status: true
+dependencies: {  }
+machineName: contact-form-figma
+name: 'Contact Form'
+required: {  }
+props:
+  formHeading:
+    title: 'Form Heading'
+    type: string
+    examples:
+      - 'Contact Us'
+  formDescription:
+    title: 'Form Description'
+    type: string
+    examples:
+      - 'Call us at Phone Number during our business hours.'
+  name:
+    title: Name
+    type: string
+    examples:
+      - 'John Trangely'
+  email:
+    title: Email
+    type: string
+    examples:
+      - hello@nrs.com
+  message:
+    title: Message
+    type: string
+    examples:
+      - 'Write to here...'
+slots: {  }
+js:
+  original: |
+    // Contact Form matching Figma design, with background image
+    const imgBackgroundImage = "https://www.figma.com/api/mcp/asset/829b4999-4403-4c53-9fcb-242a0926c3b6";
+    const ContactForm = ({
+      heading = "Contact Us",
+      description = "Call us at Phone Number during our business hours.",
+      name = "John Trangely",
+      email = "hello@nrs.com",
+      message = "Write to here..."
+    }) => {
+      return (
+        <div data-node-id="27:2371" className="bg-white content-stretch flex flex-col items-center relative size-full">
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[1440px]">
+            <div className="content-stretch flex flex-col h-[826px] items-start justify-center px-[16px] sm:px-[40px] md:px-[160px] py-[40px] sm:py-[60px] md:py-[100px] relative shrink-0 w-full">
+              {/* Background Image */}
+              <div aria-hidden="true" className="absolute inset-0 pointer-events-none z-0">
+                <img alt="" className="absolute max-w-none object-cover size-full w-full h-full" src={imgBackgroundImage} />
+                <div className="absolute bg-[rgba(0,0,0,0.3)] inset-0" />
+              </div>
+              <div className="bg-[#f9f9fb] content-stretch flex flex-col gap-[32px] items-center justify-center px-[24px] py-[40px] relative rounded-[20px] shrink-0 w-full max-w-[430px] mx-auto z-10">
+                <div className="content-stretch flex flex-col gap-[12px] items-start justify-center relative shrink-0 w-full">
+                  <h2 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[60px] text-[#0d0d0d] text-[36px] sm:text-[42px] md:text-[48px] tracking-[-0.96px]">{heading}</h2>
+                  <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal leading-[24px] text-[#808080] text-[16px]">{description}</p>
+                </div>
+                <form className="content-stretch flex flex-col gap-[24px] items-center justify-center relative shrink-0 w-full" onSubmit={e => e.preventDefault()}>
+                  {/* Name */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Your Name</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="text" name="name" defaultValue={name} />
+                  </div>
+                  {/* Email */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Your Email</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="email" name="email" defaultValue={email} />
+                  </div>
+                  {/* Message */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Message</label>
+                    <textarea className="bg-white border-b-2 border-[#3328bf] h-24 px-2 w-full" name="message" defaultValue={message}></textarea>
+                  </div>
+                  {/* Submit Button */}
+                  <button className="bg-[#3328bf] text-white px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] w-full hover:opacity-90 transition-opacity" type="submit">
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+    export default ContactForm;
+  compiled: |
+    // Contact Form matching Figma design, with background image
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const imgBackgroundImage = "https://www.figma.com/api/mcp/asset/829b4999-4403-4c53-9fcb-242a0926c3b6";
+    const ContactForm = ({ heading = "Contact Us", description = "Call us at Phone Number during our business hours.", name = "John Trangely", email = "hello@nrs.com", message = "Write to here..." })=>{
+        return /*#__PURE__*/ _jsx("div", {
+            "data-node-id": "27:2371",
+            className: "bg-white content-stretch flex flex-col items-center relative size-full",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[1440px]",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "content-stretch flex flex-col h-[826px] items-start justify-center px-[16px] sm:px-[40px] md:px-[160px] py-[40px] sm:py-[60px] md:py-[100px] relative shrink-0 w-full",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            "aria-hidden": "true",
+                            className: "absolute inset-0 pointer-events-none z-0",
+                            children: [
+                                /*#__PURE__*/ _jsx("img", {
+                                    alt: "",
+                                    className: "absolute max-w-none object-cover size-full w-full h-full",
+                                    src: imgBackgroundImage
+                                }),
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "absolute bg-[rgba(0,0,0,0.3)] inset-0"
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "bg-[#f9f9fb] content-stretch flex flex-col gap-[32px] items-center justify-center px-[24px] py-[40px] relative rounded-[20px] shrink-0 w-full max-w-[430px] mx-auto z-10",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-col gap-[12px] items-start justify-center relative shrink-0 w-full",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("h2", {
+                                            className: "font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[60px] text-[#0d0d0d] text-[36px] sm:text-[42px] md:text-[48px] tracking-[-0.96px]",
+                                            children: heading
+                                        }),
+                                        /*#__PURE__*/ _jsx("p", {
+                                            className: "font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal leading-[24px] text-[#808080] text-[16px]",
+                                            children: description
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("form", {
+                                    className: "content-stretch flex flex-col gap-[24px] items-center justify-center relative shrink-0 w-full",
+                                    onSubmit: (e)=>e.preventDefault(),
+                                    children: [
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-[12px] items-start w-full",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("label", {
+                                                    className: "text-[#808080] text-[16px]",
+                                                    children: "Your Name"
+                                                }),
+                                                /*#__PURE__*/ _jsx("input", {
+                                                    className: "bg-white border-b border-[#d6d6d6] h-10 px-2 w-full",
+                                                    type: "text",
+                                                    name: "name",
+                                                    defaultValue: name
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-[12px] items-start w-full",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("label", {
+                                                    className: "text-[#808080] text-[16px]",
+                                                    children: "Your Email"
+                                                }),
+                                                /*#__PURE__*/ _jsx("input", {
+                                                    className: "bg-white border-b border-[#d6d6d6] h-10 px-2 w-full",
+                                                    type: "email",
+                                                    name: "email",
+                                                    defaultValue: email
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-[12px] items-start w-full",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("label", {
+                                                    className: "text-[#808080] text-[16px]",
+                                                    children: "Message"
+                                                }),
+                                                /*#__PURE__*/ _jsx("textarea", {
+                                                    className: "bg-white border-b-2 border-[#3328bf] h-24 px-2 w-full",
+                                                    name: "message",
+                                                    defaultValue: message
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsx("button", {
+                                            className: "bg-[#3328bf] text-white px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] w-full hover:opacity-90 transition-opacity",
+                                            type: "submit",
+                                            children: "Send Message"
+                                        })
+                                    ]
+                                })
+                            ]
+                        })
+                    ]
+                })
+            })
+        });
+    };
+    export default ContactForm;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

@@ -1,0 +1,54 @@
+uuid: 123e4567-e89b-12d3-a456-426614174000
+langcode: en
+status: false
+dependencies: {  }
+machineName: sdc_component
+name: 'SDC Component'
+required: {  }
+props:
+  componentTitle:
+    title: 'Component Title'
+    type: string
+    examples:
+      - 'Sample Title'
+  componentDescription:
+    title: 'Component Description'
+    type: string
+    examples:
+      - 'This is a sample description for the SDC component.'
+slots: {  }
+js:
+  original: |
+    const SDCComponent = ({ title, description }) => {
+      return (
+        <div className="sdc-component">
+          <h1 className="sdc-title">{title}</h1>
+          <p className="sdc-description">{description}</p>
+        </div>
+      );
+    };
+
+    export default SDCComponent;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const SDCComponent = ({ title, description })=>{
+        return /*#__PURE__*/ _jsxs("div", {
+            className: "sdc-component",
+            children: [
+                /*#__PURE__*/ _jsx("h1", {
+                    className: "sdc-title",
+                    children: title
+                }),
+                /*#__PURE__*/ _jsx("p", {
+                    className: "sdc-description",
+                    children: description
+                })
+            ]
+        });
+    };
+    export default SDCComponent;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

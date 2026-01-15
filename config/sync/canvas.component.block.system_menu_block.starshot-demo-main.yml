@@ -1,0 +1,28 @@
+uuid: 1d729c9d-5caf-46e8-af0a-0a2084ab7e14
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.starshot-demo-main
+  module:
+    - system
+active_version: 708f592dbed06b39
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:starshot-demo-main'
+        label: 'Starshot Demo Main Menu'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Starshot Demo Main Menu'
+id: block.system_menu_block.starshot-demo-main
+provider: system
+source: block
+source_local_id: 'system_menu_block:starshot-demo-main'
+category: Menus

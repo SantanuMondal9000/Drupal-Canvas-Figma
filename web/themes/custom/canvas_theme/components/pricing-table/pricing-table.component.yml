@@ -1,0 +1,43 @@
+name: Pricing Table
+status: stable
+description: A responsive pricing table component with multiple plans.
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      description: The main title of the pricing table.
+    subtitle:
+      type: string
+      title: Subtitle
+      description: The subtitle displayed below the main title.
+    plans:
+      type: array
+      title: Plans
+      description: An array of pricing plans.
+      items:
+        type: object
+        properties:
+          name:
+            type: string
+            title: Plan Name
+          price:
+            type: integer
+            title: Plan Price
+          description:
+            type: string
+            title: Plan Description
+          features:
+            type: array
+            items:
+              type: string
+          cta_text:
+            type: string
+            title: CTA Text
+          cta_url:
+            type: string
+            title: CTA URL
+          cta_onclick:
+            type: string
+            title: CTA OnClick

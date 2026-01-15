@@ -1,0 +1,303 @@
+uuid: 6b5f15a8-5c1e-4b6c-9a39-2f9b2b3a7d41
+langcode: en
+status: true
+dependencies: {  }
+machineName: sample-service
+name: 'Sample Service'
+required: {  }
+props:
+  mainHeading:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Surpassing Standards for Outstanding Success'
+  introDescription:
+    title: 'Intro Description'
+    type: string
+    examples:
+      - 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve.'
+  item1Title:
+    title: 'Item 1 - Title'
+    type: string
+    examples:
+      - 'Set Ambitious Benchmarks'
+  item1Description:
+    title: 'Item 1 - Description'
+    type: string
+    examples:
+      - 'Define ambitious service that challenge your team to strive for benchmarks should be both to aim higher and constantly improve.'
+  item1ImageUrl:
+    title: 'Item 1 - Image URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521'
+  item1LinkText:
+    title: 'Item 1 - Link Text'
+    type: string
+    examples:
+      - 'Read More'
+  item1LinkUrl:
+    title: 'Item 1 - Link URL'
+    type: string
+    examples:
+      - /services/benchmarks
+  item2Title:
+    title: 'Item 2 - Title'
+    type: string
+    examples:
+      - 'Foster a Culture of Innovation'
+  item2Description:
+    title: 'Item 2 - Description'
+    type: string
+    examples:
+      - 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.'
+  item2ImageUrl:
+    title: 'Item 2 - Image URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704'
+  item2LinkText:
+    title: 'Item 2 - Link Text'
+    type: string
+    examples:
+      - 'Read More'
+  item2LinkUrl:
+    title: 'Item 2 - Link URL'
+    type: string
+    examples:
+      - /services/innovation
+  item3Title:
+    title: 'Item 3 - Title'
+    type: string
+    examples:
+      - 'Embrace Proactive Service'
+  item3Description:
+    title: 'Item 3 - Description'
+    type: string
+    examples:
+      - 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.'
+  item3ImageUrl:
+    title: 'Item 3 - Image URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9'
+  item3LinkText:
+    title: 'Item 3 - Link Text'
+    type: string
+    examples:
+      - 'Read More'
+  item3LinkUrl:
+    title: 'Item 3 - Link URL'
+    type: string
+    examples:
+      - /services/proactive
+slots: {  }
+js:
+  original: |
+    // Figma node: 81:1623 (file: facs5ZVwvLpHwydcJQusIo)
+    const img1Default = 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521';
+    const img2Default = 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704';
+    const img3Default = 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9';
+
+    function SampleService({
+      heading = 'Surpassing Standards for Outstanding Success',
+      description = 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve define ambitious service benchmarks.',
+      // Item 1
+      item1Title = 'Set Ambitious Benchmarks',
+      item1Description = 'Define ambitious service that challenge your team to strive for benchmarks should be both  to aim higher and constantly improve.',
+      item1Image = img1Default,
+      item1LinkText = 'Read More',
+      item1LinkUrl = '#',
+      // Item 2
+      item2Title = 'Foster a Culture of Innovation',
+      item2Description = 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.',
+      item2Image = img2Default,
+      item2LinkText = 'Read More',
+      item2LinkUrl = '#',
+      // Item 3
+      item3Title = 'Embrace Proactive Service',
+      item3Description = 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.',
+      item3Image = img3Default,
+      item3LinkText = 'Read More',
+      item3LinkUrl = '#',
+    }) {
+      const cards = [
+        { title: item1Title, description: item1Description, image: item1Image, linkText: item1LinkText, linkUrl: item1LinkUrl, node: '81:4454' },
+        { title: item2Title, description: item2Description, image: item2Image, linkText: item2LinkText, linkUrl: item2LinkUrl, node: '81:4461' },
+        { title: item3Title, description: item3Description, image: item3Image, linkText: item3LinkText, linkUrl: item3LinkUrl, node: '81:4468' },
+      ];
+
+      return (
+        <div className="bg-white content-stretch flex flex-col items-center relative size-full" data-name="Sample Service" data-node-id="81:1623">
+          <div className="bg-white content-stretch flex flex-col items-center justify-center relative w-full" data-name="Services" data-node-id="81:4447">
+            <div className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-4 sm:px-6 md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full" data-name="Container" data-node-id="81:4448">
+              {/* Header */}
+              <div className="w-full max-w-[1120px] content-stretch flex flex-col gap-[12px] sm:gap-[16px] items-center text-center" data-name="Header Container" data-node-id="81:4449">
+                <h2 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium text-[#0d0d0d] text-[28px] sm:text-[36px] md:text-[48px] leading-[36px] sm:leading-[48px] md:leading-[60px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px]" data-node-id="81:4451">{heading}</h2>
+                <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] leading-[22px] sm:leading-[22px] md:leading-[24px]" data-node-id="81:4452">{description}</p>
+              </div>
+
+              {/* Cards */}
+              <div className="w-full max-w-[1120px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] sm:gap-[24px] md:gap-[32px]" data-name="Content Container" data-node-id="81:4453">
+                {cards.map((card, i) => (
+                  <div key={i} className="content-stretch flex flex-col gap-[12px] sm:gap-[16px]" data-name="Card" data-node-id={card.node}>
+                    <div className="relative w-full h-[220px] sm:h-[280px] md:h-[400px] rounded-[20px] overflow-hidden">
+                      {card.image && (
+                        <img alt={card.title} src={card.image} className="absolute inset-0 w-full h-full object-cover rounded-[20px] pointer-events-none" />
+                      )}
+                    </div>
+                    <div className="flex flex-col gap-[8px]" data-node-id="81:4457">
+                      <h3 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium text-[#0d0d0d] text-[20px] sm:text-[22px] md:text-[24px] leading-[28px] sm:leading-[30px] md:leading-[32px]">{card.title}</h3>
+                      <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] leading-[22px] sm:leading-[22px] md:leading-[24px]">{card.description}</p>
+                    </div>
+                    {card.linkUrl && (
+                      <a href={card.linkUrl} className="flex items-center gap-[6px] text-[#616161] text-[16px] font-semibold no-underline hover:opacity-90 transition-opacity">
+                        <span>{card.linkText}</span>
+                        <svg className="w-5 h-5" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M7.5 15L12.5 10L7.5 5" stroke="#616161" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                        </svg>
+                      </a>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    export default SampleService;
+  compiled: |
+    // Figma node: 81:1623 (file: facs5ZVwvLpHwydcJQusIo)
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const img1Default = 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521';
+    const img2Default = 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704';
+    const img3Default = 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9';
+    function SampleService({ heading = 'Surpassing Standards for Outstanding Success', description = 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve define ambitious service benchmarks.', // Item 1
+    item1Title = 'Set Ambitious Benchmarks', item1Description = 'Define ambitious service that challenge your team to strive for benchmarks should be both  to aim higher and constantly improve.', item1Image = img1Default, item1LinkText = 'Read More', item1LinkUrl = '#', // Item 2
+    item2Title = 'Foster a Culture of Innovation', item2Description = 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.', item2Image = img2Default, item2LinkText = 'Read More', item2LinkUrl = '#', // Item 3
+    item3Title = 'Embrace Proactive Service', item3Description = 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.', item3Image = img3Default, item3LinkText = 'Read More', item3LinkUrl = '#' }) {
+        const cards = [
+            {
+                title: item1Title,
+                description: item1Description,
+                image: item1Image,
+                linkText: item1LinkText,
+                linkUrl: item1LinkUrl,
+                node: '81:4454'
+            },
+            {
+                title: item2Title,
+                description: item2Description,
+                image: item2Image,
+                linkText: item2LinkText,
+                linkUrl: item2LinkUrl,
+                node: '81:4461'
+            },
+            {
+                title: item3Title,
+                description: item3Description,
+                image: item3Image,
+                linkText: item3LinkText,
+                linkUrl: item3LinkUrl,
+                node: '81:4468'
+            }
+        ];
+        return /*#__PURE__*/ _jsx("div", {
+            className: "bg-white content-stretch flex flex-col items-center relative size-full",
+            "data-name": "Sample Service",
+            "data-node-id": "81:1623",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center justify-center relative w-full",
+                "data-name": "Services",
+                "data-node-id": "81:4447",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-4 sm:px-6 md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full",
+                    "data-name": "Container",
+                    "data-node-id": "81:4448",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "w-full max-w-[1120px] content-stretch flex flex-col gap-[12px] sm:gap-[16px] items-center text-center",
+                            "data-name": "Header Container",
+                            "data-node-id": "81:4449",
+                            children: [
+                                /*#__PURE__*/ _jsx("h2", {
+                                    className: "font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium text-[#0d0d0d] text-[28px] sm:text-[36px] md:text-[48px] leading-[36px] sm:leading-[48px] md:leading-[60px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px]",
+                                    "data-node-id": "81:4451",
+                                    children: heading
+                                }),
+                                /*#__PURE__*/ _jsx("p", {
+                                    className: "font-['Plus_Jakarta_Sans:Regular',_sans-serif] text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] leading-[22px] sm:leading-[22px] md:leading-[24px]",
+                                    "data-node-id": "81:4452",
+                                    children: description
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ _jsx("div", {
+                            className: "w-full max-w-[1120px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[16px] sm:gap-[24px] md:gap-[32px]",
+                            "data-name": "Content Container",
+                            "data-node-id": "81:4453",
+                            children: cards.map((card, i)=>/*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-col gap-[12px] sm:gap-[16px]",
+                                    "data-name": "Card",
+                                    "data-node-id": card.node,
+                                    children: [
+                                        /*#__PURE__*/ _jsx("div", {
+                                            className: "relative w-full h-[220px] sm:h-[280px] md:h-[400px] rounded-[20px] overflow-hidden",
+                                            children: card.image && /*#__PURE__*/ _jsx("img", {
+                                                alt: card.title,
+                                                src: card.image,
+                                                className: "absolute inset-0 w-full h-full object-cover rounded-[20px] pointer-events-none"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-[8px]",
+                                            "data-node-id": "81:4457",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("h3", {
+                                                    className: "font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium text-[#0d0d0d] text-[20px] sm:text-[22px] md:text-[24px] leading-[28px] sm:leading-[30px] md:leading-[32px]",
+                                                    children: card.title
+                                                }),
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-['Plus_Jakarta_Sans:Regular',_sans-serif] text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] leading-[22px] sm:leading-[22px] md:leading-[24px]",
+                                                    children: card.description
+                                                })
+                                            ]
+                                        }),
+                                        card.linkUrl && /*#__PURE__*/ _jsxs("a", {
+                                            href: card.linkUrl,
+                                            className: "flex items-center gap-[6px] text-[#616161] text-[16px] font-semibold no-underline hover:opacity-90 transition-opacity",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("span", {
+                                                    children: card.linkText
+                                                }),
+                                                /*#__PURE__*/ _jsx("svg", {
+                                                    className: "w-5 h-5",
+                                                    viewBox: "0 0 20 20",
+                                                    fill: "none",
+                                                    xmlns: "http://www.w3.org/2000/svg",
+                                                    children: /*#__PURE__*/ _jsx("path", {
+                                                        d: "M7.5 15L12.5 10L7.5 5",
+                                                        stroke: "#616161",
+                                                        strokeWidth: "2",
+                                                        strokeLinecap: "round",
+                                                        strokeLinejoin: "round"
+                                                    })
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                }, i))
+                        })
+                    ]
+                })
+            })
+        });
+    }
+    export default SampleService;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

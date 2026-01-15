@@ -1,0 +1,86 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Services Overview
+status: stable
+group: Content
+description: Two-column services overview with three cards.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/services-overview
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    section_label:
+      type: string
+      title: Section Label
+      description: Small label above the heading.
+      examples:
+        - Services
+    heading:
+      type: string
+      title: Heading
+      description: Main headline shown on the left.
+      examples:
+        - Surpassing Standards for Outstanding Success
+
+    card1_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 1 Image
+      description: Image for the first card.
+      examples:
+        - src: 'image1.jpg'
+          alt: 'Card 1 image'
+          width: 150
+          height: 150
+    card1_title:
+      type: string
+      title: Card 1 Title
+      examples:
+        - Foster a Culture
+    card1_description:
+      type: string
+      title: Card 1 Description
+      examples:
+        - Empower your team to think creatively and explore new ways to deliver to customers. Innovation is the key.
+
+    card2_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 2 Image
+      examples:
+        - src: 'image2.jpg'
+          alt: 'Card 2 image'
+          width: 150
+          height: 150
+    card2_title:
+      type: string
+      title: Card 2 Title
+      examples:
+        - Foster a Culture
+    card2_description:
+      type: string
+      title: Card 2 Description
+      examples:
+        - Empower your team to think creatively and explore new ways to deliver to customers. Innovation is the key.
+
+    card3_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 3 Image
+      examples:
+        - src: 'image3.jpg'
+          alt: 'Card 3 image'
+          width: 150
+          height: 150
+    card3_title:
+      type: string
+      title: Card 3 Title
+      examples:
+        - Foster a Culture
+    card3_description:
+      type: string
+      title: Card 3 Description
+      examples:
+        - Empower your team to think creatively and explore new ways to deliver to customers. Innovation is the key.

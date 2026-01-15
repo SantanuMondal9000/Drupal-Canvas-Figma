@@ -1,0 +1,44 @@
+<?php
+/**
+ * @file
+ * Theme hooks and preprocessors for the Canvas Theme.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function canvas_theme_theme($existing, $type, $theme, $path) {
+  return [
+    'pricing_table' => [
+      'variables' => [
+        'title' => NULL,
+        'subtitle' => NULL,
+        'plans' => [],
+      ],
+      // The template file is located in components/pricing-table/pricing-table.twig
+      'template' => 'pricing-table',
+      'path' => $path . '/components/pricing-table',
+    ],
+  ];
+}
+
+
+/**
+ * Preprocess for the pricing_table theme hook.
+ * Attaches the component library and ensures sane defaults.
+ */
+function canvas_theme_preprocess_pricing_table(array &$variables) {
+  // Attach the component library so CSS is included where the render array is used.
+  $variables['#attached']['library'][] = 'canvas_theme/pricing-table';
+
+  // Defaults
+  if (!isset($variables['title'])) {
+    $variables['title'] = '';
+  }
+  if (!isset($variables['subtitle'])) {
+    $variables['subtitle'] = '';
+  }
+  if (!isset($variables['plans']) || !is_array($variables['plans'])) {
+    $variables['plans'] = [];
+  }
+}

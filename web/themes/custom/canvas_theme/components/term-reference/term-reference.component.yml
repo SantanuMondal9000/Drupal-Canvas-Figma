@@ -1,0 +1,130 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Term Reference
+status: stable
+group: Content
+description: Component that displays taxonomy term references with flexible configuration for single or multiple terms.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/term-reference
+props:
+  type: object
+  required:
+    - term_reference
+  properties:
+    term_reference:
+      type: object
+      title: Term Reference
+      description: Primary taxonomy term to display
+      examples:
+        - id: '1'
+          name: 'Technology'
+          description: 'Latest technology news and updates'
+          url: '/taxonomy/term/1'
+          tid: '1'
+      properties:
+        id:
+          type: string
+          title: Term ID
+          description: Unique identifier for the term
+        name:
+          type: string
+          title: Term Name
+          description: Display name of the taxonomy term
+        description:
+          type: string
+          title: Term Description
+          description: Full description of the term
+        url:
+          type: string
+          title: Term URL
+          description: Link to the term page
+        tid:
+          type: string
+          title: TID
+          description: Drupal term ID
+    
+    term_reference_2:
+      type: object
+      title: Secondary Term Reference
+      description: Optional second taxonomy term
+      examples:
+        - id: '2'
+          name: 'News'
+          description: 'News and announcements'
+          url: '/taxonomy/term/2'
+          tid: '2'
+      properties:
+        id:
+          type: string
+          title: Term ID
+        name:
+          type: string
+          title: Term Name
+        description:
+          type: string
+          title: Term Description
+        url:
+          type: string
+          title: Term URL
+        tid:
+          type: string
+          title: TID
+    
+    term_reference_3:
+      type: object
+      title: Tertiary Term Reference
+      description: Optional third taxonomy term
+      examples:
+        - id: '3'
+          name: 'Updates'
+          description: 'System updates'
+          url: '/taxonomy/term/3'
+          tid: '3'
+      properties:
+        id:
+          type: string
+          title: Term ID
+        name:
+          type: string
+          title: Term Name
+        description:
+          type: string
+          title: Term Description
+        url:
+          type: string
+          title: Term URL
+        tid:
+          type: string
+          title: TID
+    
+    display_style:
+      type: string
+      title: Display Style
+      description: How to display the term references
+      enum:
+        - list
+        - tags
+        - links
+        - cards
+      examples:
+        - 'list'
+    
+    show_descriptions:
+      type: boolean
+      title: Show Descriptions
+      description: Whether to display term descriptions
+      examples:
+        - true
+        - false
+    
+    link_target:
+      type: string
+      title: Link Target
+      description: Target attribute for term links
+      enum:
+        - _self
+        - _blank
+        - _parent
+        - _top
+      examples:
+        - '_self'

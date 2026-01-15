@@ -1,0 +1,15 @@
+uuid: afbe7331-5487-4213-816e-2fa8fae60c0c
+langcode: en
+status: true
+dependencies: {  }
+name: Content
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.canvas_theme.button
+  - sdc.canvas_theme.hero
+  - sdc.canvas_theme.image-slider
+  - sdc.canvas_theme.my-services
+  - sdc.canvas_theme.page-banner
+  - sdc.canvas_theme.services-card
+  - sdc.canvas_theme.services-overview

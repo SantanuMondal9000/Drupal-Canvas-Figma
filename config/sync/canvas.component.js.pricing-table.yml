@@ -1,0 +1,194 @@
+uuid: ec55d8c0-fb1d-41d4-85e8-f391a99aa586
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.pricing-table
+active_version: e2304f90b302301f
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        sectionLabel:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Pricing Table'
+          expression: ℹ︎string␟value
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our Range of Service Level Options'
+          expression: ℹ︎string␟value
+        sectionDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Ideal for individuals and small businesses, our Basic Service Level offers essential support and features at an affordable price. Enjoy reliable access to our core services.'
+          expression: ℹ︎string␟value
+        freePlanTitle:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Free Plan'
+          expression: ℹ︎string␟value
+        freePlanPrice:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: $0
+          expression: ℹ︎string␟value
+        freePlanDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Access to basic features without any subscription fee.'
+          expression: ℹ︎string␟value
+        freePlanFeaturesOnePerLine:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: |-
+                Limited Features
+                Basic Support
+                Trial for Premium Features
+                Community Access
+                No Commitment
+          expression: ℹ︎string␟value
+        exclusivePlanTitle:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Exclusive Plan'
+          expression: ℹ︎string␟value
+        exclusivePlanPrice:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: $20
+          expression: ℹ︎string␟value
+        exclusivePlanDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Access to the full suite of advanced functionalities.'
+          expression: ℹ︎string␟value
+        exclusivePlanFeaturesOnePerLine:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: |-
+                Premium Features
+                Custom Integrations
+                Personalised Onboarding
+                Dedicated Account Manager
+                Higher API Limits
+          expression: ℹ︎string␟value
+        platinumPlanTitle:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Platinum Plan'
+          expression: ℹ︎string␟value
+        platinumPlanPrice:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: $30
+          expression: ℹ︎string␟value
+        platinumPlanDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Access to the full suite of advanced features and functionalities.'
+          expression: ℹ︎string␟value
+        platinumPlanFeaturesOnePerLine:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: |-
+                Unlimited Usage
+                Exclusive Content
+                Custom Reports and Analytics
+                Priority Support
+                VIP Community Access
+          expression: ℹ︎string␟value
+        showPlatinumPlan:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Pricing Table'
+id: js.pricing-table
+provider: null
+source: js
+source_local_id: pricing-table
+category: null

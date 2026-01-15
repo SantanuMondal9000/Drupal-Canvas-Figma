@@ -1,0 +1,19 @@
+uuid: 99aedb9e-190e-4dab-acf7-12cb937d6732
+langcode: en
+status: true
+dependencies:
+  theme:
+    - canvas_theme
+active_version: 8fe3be948e0194e1
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {  }
+    fallback_metadata:
+      slot_definitions: {  }
+label: hero-section
+id: sdc.canvas_theme.hero-section
+provider: canvas_theme
+source: sdc
+source_local_id: 'canvas_theme:hero-section'
+category: Other

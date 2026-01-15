@@ -1,0 +1,182 @@
+{#
+/**
+ * @file
+ * Template for the Footer component.
+ *
+ * Available variables:
+ * - logo_image: Logo image object with .src, .alt, .width, .height
+ * - company_name: Company name
+ * - company_tagline: Company tagline/description
+ * - newsletter_title: Newsletter section title
+ * - newsletter_placeholder: Email input placeholder
+ * - newsletter_button_text: Subscribe button text
+ * - newsletter_action_url: Form action URL
+ * - resources_title, resources_link*_text, resources_link*_url: Resource links
+ * - legal_title, legal_link*_text, legal_link*_url: Legal links
+ * - contact_title, contact_phone, contact_address: Contact information
+ * - social_*_url: Social media URLs
+ * - copyright_text: Copyright text
+ * - footer_email, footer_phone: Footer contact info
+ */
+#}
+<footer class="footer">
+  <div class="footer__container">
+    <div class="footer__main-content">
+      {# Logo and Tagline Section #}
+      <div class="footer__logo-section">
+        {% if logo_image %}
+          <div class="footer__logo">
+            <img src="{{ logo_image.src }}" alt="{{ logo_image.alt }}" width="{{ logo_image.width }}" height="{{ logo_image.height }}" />
+          </div>
+        {% endif %}
+        {% if company_tagline %}
+          <p class="footer__tagline">{{ company_tagline }}</p>
+        {% endif %}
+      </div>
+
+      {# Newsletter and Links Section #}
+      <div class="footer__newsletter-links-section">
+        {# Newsletter Subscription #}
+        <div class="footer__newsletter">
+          {% if newsletter_title %}
+            <h3 class="footer__newsletter-title">{{ newsletter_title }}</h3>
+          {% endif %}
+          <form class="footer__newsletter-form" method="POST" action="{{ newsletter_action_url }}">
+            <div class="footer__newsletter-input-group">
+              <input 
+                type="email" 
+                class="footer__newsletter-input" 
+                placeholder="{{ newsletter_placeholder|default('Your email') }}"
+                required
+              />
+              <button type="submit" class="footer__newsletter-button">
+                {{ newsletter_button_text|default('Subscribe') }}
+              </button>
+            </div>
+          </form>
+        </div>
+
+        {# Links Columns #}
+        <div class="footer__links-container">
+          {# Resources Links #}
+          <div class="footer__links-column">
+            {% if resources_title %}
+              <h4 class="footer__links-title">{{ resources_title }}</h4>
+            {% endif %}
+            <ul class="footer__links-list">
+              {% if resources_link1_text %}
+                <li><a href="{{ resources_link1_url }}" class="footer__link">{{ resources_link1_text }}</a></li>
+              {% endif %}
+              {% if resources_link2_text %}
+                <li><a href="{{ resources_link2_url }}" class="footer__link">{{ resources_link2_text }}</a></li>
+              {% endif %}
+              {% if resources_link3_text %}
+                <li><a href="{{ resources_link3_url }}" class="footer__link">{{ resources_link3_text }}</a></li>
+              {% endif %}
+            </ul>
+          </div>
+
+          {# Legal Links #}
+          <div class="footer__links-column">
+            {% if legal_title %}
+              <h4 class="footer__links-title">{{ legal_title }}</h4>
+            {% endif %}
+            <ul class="footer__links-list">
+              {% if legal_link1_text %}
+                <li><a href="{{ legal_link1_url }}" class="footer__link">{{ legal_link1_text }}</a></li>
+              {% endif %}
+              {% if legal_link2_text %}
+                <li><a href="{{ legal_link2_url }}" class="footer__link">{{ legal_link2_text }}</a></li>
+              {% endif %}
+              {% if legal_link3_text %}
+                <li><a href="{{ legal_link3_url }}" class="footer__link">{{ legal_link3_text }}</a></li>
+              {% endif %}
+              {% if legal_link4_text %}
+                <li><a href="{{ legal_link4_url }}" class="footer__link">{{ legal_link4_text }}</a></li>
+              {% endif %}
+            </ul>
+          </div>
+
+          {# Contact Section #}
+          <div class="footer__contact-column">
+            {% if contact_title %}
+              <h4 class="footer__links-title">{{ contact_title }}</h4>
+            {% endif %}
+            <ul class="footer__contact-list">
+              {% if contact_phone %}
+                <li class="footer__contact-item">{{ contact_phone }}</li>
+              {% endif %}
+              {% if contact_address %}
+                <li class="footer__contact-item">{{ contact_address }}</li>
+              {% endif %}
+            </ul>
+            {# Social Media Icons #}
+            {% if social_facebook_url or social_twitter_url or social_linkedin_url or social_instagram_url %}
+              <div class="footer__social-icons">
+                {% if social_facebook_url %}
+                  <a href="{{ social_facebook_url }}" class="footer__social-link" title="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" fill="currentColor"/>
+                    </svg>
+                  </a>
+                {% endif %}
+                {% if social_twitter_url %}
+                  <a href="{{ social_twitter_url }}" class="footer__social-link" title="Twitter">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M23.953 4.57a10 10 0 002.856-3.37 10 10 0 01-2.754.96 4.96 4.96 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" fill="currentColor"/>
+                    </svg>
+                  </a>
+                {% endif %}
+                {% if social_linkedin_url %}
+                  <a href="{{ social_linkedin_url }}" class="footer__social-link" title="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.731-2.004 1.438-.103.25-.129.599-.129.948v5.419h-3.554s.05-8.736 0-9.646h3.554v1.364c.43-.662 1.19-1.604 2.894-1.604 2.165 0 3.779 1.43 3.779 4.494v5.392zM5.337 8.855c-1.144 0-1.915-.759-1.915-1.71 0-.956.768-1.71 1.959-1.71 1.19 0 1.916.754 1.94 1.71 0 .951-.75 1.71-1.984 1.71zm1.575 11.597H3.762V9.906h3.15v10.546zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" fill="currentColor"/>
+                    </svg>
+                  </a>
+                {% endif %}
+                {% if social_instagram_url %}
+                  <a href="{{ social_instagram_url }}" class="footer__social-link" title="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" fill="currentColor"/>
+                    </svg>
+                  </a>
+                {% endif %}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    {# Footer Bottom #}
+    <div class="footer__bottom">
+      <div class="footer__bottom-content">
+        <div class="footer__copyright">
+          <span class="footer__copyright-icon">©</span>
+          {% if copyright_text %}
+            <p class="footer__copyright-text">{{ copyright_text }}</p>
+          {% endif %}
+        </div>
+        <div class="footer__bottom-contact">
+          {% if footer_email %}
+            <div class="footer__bottom-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 4h20v12H2V4z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M2 4l10 8 10-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>{{ footer_email }}</span>
+            </div>
+          {% endif %}
+          {% if footer_phone %}
+            <div class="footer__bottom-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>{{ footer_phone }}</span>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

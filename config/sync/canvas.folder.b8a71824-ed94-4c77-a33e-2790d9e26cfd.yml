@@ -1,0 +1,15 @@
+uuid: b8a71824-ed94-4c77-a33e-2790d9e26cfd
+langcode: en
+status: true
+dependencies: {  }
+name: Molecules
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.starshot_demo.starshot-slide-card
+  - sdc.starshot_demo.starshot-slider
+  - sdc.starshot_demo.starshot-social-media
+  - sdc.starshot_demo.starshot-statistic-card
+  - sdc.starshot_demo.starshot-testimonial
+  - sdc.starshot_demo.starshot-testimonial-card
+  - sdc.starshot_demo.temp-contributors

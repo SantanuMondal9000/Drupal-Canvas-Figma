@@ -1,0 +1,23 @@
+uuid: 8b9e9f84-2c82-4f2a-b547-3fe087890135
+langcode: en
+status: false
+dependencies:
+  module:
+    - dashboard
+active_version: 4f46496a98ce463c
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: dashboard_site_status
+        label: 'Site Status'
+        label_display: '0'
+        provider: dashboard
+    fallback_metadata:
+      slot_definitions: null
+label: 'Site Status'
+id: block.dashboard_site_status
+provider: dashboard
+source: block
+source_local_id: dashboard_site_status
+category: Dashboard

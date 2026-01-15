@@ -1,0 +1,23 @@
+name: Drupal CMS Installer
+type: profile
+core_version_requirement: '^11.1'
+description: 'Provides install-time tweaks for Drupal CMS. Not to be used in production.'
+
+# Use the `distribution` key to skip the installer's profile selection step.
+distribution:
+  name: Drupal CMS
+  install:
+    finish_url: 'canvas/editor/canvas_page/1'
+    theme: drupal_cms_installer_theme
+
+forms: []
+
+recipes:
+  required:
+    - drupal/canvas_demo
+    - drupal/canvas_page
+
+# Explicitly provide an empty list of themes -- this prevents the installer from
+# injecting Stark into it.
+# @see install_profile_info()
+themes: []

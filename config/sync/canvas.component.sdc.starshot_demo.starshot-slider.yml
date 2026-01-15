@@ -1,0 +1,82 @@
+uuid: 9a4b9f6f-2bb6-4b75-bc89-6938c75ebace
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - starshot_demo
+active_version: 065a3312cf919b02
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        slide_count:
+          required: false
+          field_type: list_integer
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: 2
+          expression: ℹ︎list_integer␟value
+    fallback_metadata:
+      slot_definitions:
+        slide_one:
+          title: 'Slide One'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_two:
+          title: 'Slide Two'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_three:
+          title: 'Slide Three'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_four:
+          title: 'Slide Four'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_five:
+          title: 'Slide Five'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_six:
+          title: 'Slide Six'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_seven:
+          title: 'Slide Seven'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_eight:
+          title: 'Slide Eight'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_nine:
+          title: 'Slide Nine'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+        slide_ten:
+          title: 'Slide Ten'
+          description: 'Slide content.'
+          examples:
+            - 'Add slide here'
+label: Slider
+id: sdc.starshot_demo.starshot-slider
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-slider'
+category: Molecules

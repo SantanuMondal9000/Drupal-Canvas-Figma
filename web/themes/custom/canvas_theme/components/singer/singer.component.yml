@@ -1,0 +1,38 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Singer
+status: stable
+group: Music
+description: Singer component, could be used to display one singer.
+props:
+  type: object
+  required:
+    - name
+  properties:
+    name:
+      type: string
+      title: Name
+      description: Name of the singer.
+      examples: ['Michael Jackson','Bruno Mars']
+    genre:
+      type: string
+      title: Genre
+      description: Main music Genre of the singer
+      enum:
+        - Pop
+        - Jazz
+        - Soul
+        - Funk
+        - "Rock and Roll"
+        - Electro
+      examples: ['Pop']
+    image:
+       $ref: json-schema-definitions://canvas.module/image
+       type: object
+       title: Image
+       description: >
+        Image of the singer
+       examples:
+        - src: 'micro.webp'
+          alt: 'Nice picture of the singer'
+          width: 200
+          height: 300

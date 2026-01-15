@@ -1,0 +1,9 @@
+uuid: 3c428f79-c803-4990-83be-82508e5b196c
+langcode: en
+status: true
+dependencies: {  }
+name: Music
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.canvas_theme.singer

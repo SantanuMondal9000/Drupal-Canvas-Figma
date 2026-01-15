@@ -1,0 +1,11 @@
+uuid: 036a5ffa-0c7e-4ca6-8bc7-b13b8372ce8f
+langcode: en
+status: true
+dependencies: {  }
+name: Organisms
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.starshot_demo.starshot-case-study
+  - sdc.starshot_demo.starshot-cta
+  - sdc.starshot_demo.starshot-hero

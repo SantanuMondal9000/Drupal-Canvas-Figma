@@ -1,0 +1,197 @@
+uuid: e8f4c3a2-5b1d-4f7a-9e2c-1d5a8f3c6b2e
+langcode: en
+status: false
+dependencies: {  }
+machineName: hero_section
+name: 'Hero Section'
+required: {  }
+props:
+  tagline:
+    title: Tagline
+    type: string
+    examples:
+      - 'Get Success Together!'
+  title:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Adapting and Thriving in a Changing World'
+  description:
+    title: 'Description Text'
+    type: string
+    examples:
+      - 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+  primaryButtonText:
+    title: 'Primary Button Label'
+    type: string
+    examples:
+      - 'Get Started'
+  primaryButtonUrl:
+    title: 'Primary Button URL'
+    type: string
+    examples:
+      - /get-started
+  showSecondaryButton:
+    title: 'Show Secondary Button'
+    type: boolean
+    examples:
+      - true
+  secondaryButtonText:
+    title: 'Secondary Button Label'
+    type: string
+    examples:
+      - 'Learn More'
+  secondaryButtonUrl:
+    title: 'Secondary Button URL'
+    type: string
+    examples:
+      - /learn-more
+  backgroundImage:
+    title: 'Background Image URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/89ef8831-08a5-44ee-a0fa-2d2ac9577333'
+slots: {  }
+js:
+  original: |
+    const HeroSection = ({
+      tagline = "Get Success Together!",
+      title = "Adapting and Thriving in a Changing World",
+      description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.",
+      primaryButtonText = "Get Started",
+      primaryButtonUrl = "/get-started",
+      showSecondaryButton = true,
+      secondaryButtonText = "Learn More",
+      secondaryButtonUrl = "/learn-more",
+      backgroundImage = "https://www.figma.com/api/mcp/asset/89ef8831-08a5-44ee-a0fa-2d2ac9577333",
+    } = {}) => {
+      return (
+        <section 
+          className="bg-white content-stretch flex flex-col items-center relative w-full" 
+          data-name="Testing" 
+          data-node-id="81:1578"
+        >
+          <div 
+            className="bg-white content-stretch flex flex-col items-center relative w-full" 
+            data-name="Hero" 
+            data-node-id="81:1601"
+          >
+            {/* Main Container - Responsive */}
+            <div 
+              className="bg-white content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[32px] md:px-[80px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full" 
+              data-name="Container" 
+              data-node-id="81:1602"
+            >
+              {/* Content Container - Responsive */}
+              <div 
+                className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[40px] items-start justify-center px-0 py-0 relative w-full max-w-[1120px]" 
+                data-name="Content Container" 
+                data-node-id="81:1603"
+              >
+                {/* Text Container - Responsive */}
+                <div 
+                  className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-start justify-center relative w-full" 
+                  data-name="Text Container" 
+                  data-node-id="81:1604"
+                >
+                  {/* Title Container */}
+                  <div 
+                    className="content-stretch flex flex-col gap-[4px] items-start justify-center relative w-full" 
+                    data-name="Title Container" 
+                    data-node-id="81:1605"
+                  >
+                    {/* Tagline - Responsive */}
+                    <div 
+                      className="flex flex-col font-['Plus_Jakarta_Sans',_sans-serif] font-medium justify-center relative text-[#3328bf] text-[12px] sm:text-[13px] md:text-[14px] whitespace-nowrap" 
+                      data-node-id="81:1606"
+                    >
+                      <p className="leading-[20px] m-0">{tagline}</p>
+                    </div>
+
+                    {/* Main Title - Responsive */}
+                    <div 
+                      className="flex flex-col font-['Plus_Jakarta_Sans',_sans-serif] font-semibold justify-center relative text-[#0d0d0d] text-[32px] sm:text-[48px] md:text-[60px] lg:text-[72px] tracking-[-0.64px] sm:tracking-[-0.96px] md:tracking-[-1.2px] lg:tracking-[-1.44px] w-full" 
+                      data-node-id="81:1607"
+                    >
+                      <p className="leading-[40px] sm:leading-[60px] md:leading-[75px] lg:leading-[90px] m-0 whitespace-pre-wrap">{title}</p>
+                    </div>
+                  </div>
+
+                  {/* Description - Responsive */}
+                  <div 
+                    className="flex flex-col font-['Plus_Jakarta_Sans',_sans-serif] font-normal justify-center relative text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] w-full max-w-[597px]" 
+                    data-node-id="81:1608"
+                  >
+                    <p className="leading-[20px] sm:leading-[22px] md:leading-[24px] m-0 whitespace-pre-wrap">{description}</p>
+                  </div>
+                </div>
+
+                {/* Button Container - Responsive */}
+                <div 
+                  className="content-stretch flex gap-[12px] sm:gap-[14px] md:gap-[16px] items-center relative flex-wrap" 
+                  data-name="Button Container" 
+                  data-node-id="81:1609"
+                >
+                  {/* Primary Button */}
+                  <a
+                    href={primaryButtonUrl}
+                    className="bg-[#3328bf] content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:bg-[#281a8f] transition-colors duration-200 cursor-pointer text-white font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[24px] no-underline" 
+                    data-name="Buttons/Button" 
+                    data-node-id="81:1610"
+                  >
+                    <span>{primaryButtonText}</span>
+                  </a>
+
+                  {/* Secondary Button - Conditional */}
+                  {showSecondaryButton && (
+                    <a
+                      href={secondaryButtonUrl}
+                      className="bg-[#ffffff] border border-[#d6d6d6] border-solid content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:bg-[#f5f5f5] transition-colors duration-200 cursor-pointer text-[#0d0d0d] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[24px] no-underline" 
+                      data-name="Buttons/Button" 
+                      data-node-id="81:1611"
+                    >
+                      <span>{secondaryButtonText}</span>
+                      <svg
+                        className="w-[20px] h-[20px] shrink-0"
+                        viewBox="0 0 20 20"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        data-node-id="I81:1611;19433:105477"
+                      >
+                        <path
+                          d="M7.5 10H12.5M12.5 10L10 7.5M12.5 10L10 12.5"
+                          stroke="#0d0d0d"
+                          strokeWidth="1.5"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
+                    </a>
+                  )}
+                </div>
+              </div>
+
+              {/* Image Container - Responsive */}
+              <div 
+                className="h-[250px] sm:h-[300px] md:h-[350px] lg:h-[400px] relative w-full rounded-[12px] overflow-hidden" 
+                data-name="Image" 
+                data-node-id="81:1612"
+              >
+                <img
+                  alt="Hero background"
+                  className="absolute inset-0 max-w-none object-cover w-full h-full"
+                  src={backgroundImage}
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    };
+
+    export default HeroSection;
+  compiled: ''
+css:
+  original: ''
+  compiled: ''
+dataDependencies: {  }

@@ -1,0 +1,244 @@
+uuid: 25220e79-2b10-4010-89eb-677738d98fdf
+langcode: en
+status: true
+dependencies: {  }
+machineName: testimonials-section
+name: 'Testimonials Section'
+required: {  }
+props:
+  sectionHeading:
+    title: 'Section Heading'
+    type: string
+    examples:
+      - 'Experiences Shared by Our Clients'
+  sectionDescription:
+    title: 'Section Description'
+    type: string
+    examples:
+      - 'The team at WDK AI ToolKit provided unparalleled support throughout our project. Their expertise and dedication were evident from day one.'
+  testimonialText:
+    title: 'Testimonial Text'
+    type: string
+    examples:
+      - 'As a long-time user of WDK AI ToolKit, I can confidently say that their solutions have revolutionised the way we operate. From the outset, the team provided exceptional support and demonstrated a deep understanding.'
+  authorName:
+    title: 'Author Name'
+    type: string
+    examples:
+      - 'Artemisia Udinese'
+  authorRole:
+    title: 'Author Role'
+    type: string
+    examples:
+      - 'Marketing Specialist'
+  authorImageUrl:
+    title: 'Author Image URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/62dabd37-5630-446e-823c-b092edc80317'
+slots: {  }
+js:
+  original: |
+    // Interactive Testimonials Section with navigation
+    const imgFrontViewSmileyWomanSeaside1 = "https://www.figma.com/api/mcp/asset/62dabd37-5630-446e-823c-b092edc80317";
+    const imgQuoteIcon = "https://www.figma.com/api/mcp/asset/5d33d158-11e6-4c92-bc35-fe5376a371af";
+    const imgNavLeft = "https://www.figma.com/api/mcp/asset/13dd5cb5-72a7-4fa6-8bdf-304809f6b2ee";
+    const imgNavRight = "https://www.figma.com/api/mcp/asset/bd46bc26-3218-4d25-a5a1-a2ed776b231e";
+    const imgArrow = "https://www.figma.com/api/mcp/asset/1923f248-ad1f-4bbf-9954-a8bfc87d19b3";
+    import React, { useState } from "react";
+    const TestimonialsSection = ({
+      heading = "Experiences Shared by Our Clients",
+      description = "The team at WDK AI ToolKit provided unparalleled support throughout our project. Their expertise and dedication were evident from day one.",
+      testimonialText = "As a long-time user of WDK AI ToolKit, I can confidently say that their solutions have revolutionised the way we operate. From the outset, the team provided exceptional support and demonstrated a deep understanding.",
+      authorName = "Artemisia Udinese",
+      authorRole = "Marketing Specialist",
+      authorImage = imgFrontViewSmileyWomanSeaside1
+    }) => {
+      const [active, setActive] = useState(0);
+      // For demo, only one testimonial; navigation is visual only
+      return (
+        <div className="bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="31:37">
+          <div className="bg-white content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[1440px]">
+            <div className="bg-white content-stretch flex flex-col md:flex-row gap-[20px] sm:gap-[32px] md:gap-[40px] items-center justify-center px-[12px] sm:px-[40px] md:px-[80px] lg:px-[160px] py-[32px] sm:py-[60px] md:py-[100px] relative shrink-0 w-full">
+              {/* Left Section */}
+              <div className="content-stretch flex flex-col gap-[20px] sm:gap-[32px] md:gap-[40px] items-start justify-center relative shrink-0 w-full sm:w-[70%] md:w-[50%] max-w-full md:max-w-[544px]">
+                <div className="content-stretch flex flex-col gap-[10px] sm:gap-[16px] md:gap-[20px] items-start justify-center leading-[0] relative shrink-0 w-full">
+                  <h2 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[32px] sm:leading-[40px] md:leading-[60px] text-[#0d0d0d] text-[22px] sm:text-[32px] md:text-[48px] tracking-[-0.44px] sm:tracking-[-0.72px] md:tracking-[-0.96px]">{heading}</h2>
+                  <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] text-[14px] sm:text-[16px] md:text-[16px]">{description}</p>
+                </div>
+                <button className="bg-[#3328bf] flex gap-[6px] items-center justify-center px-[14px] sm:px-[18px] md:px-[20px] py-[8px] sm:py-[12px] md:py-[14px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] text-white text-[14px] sm:text-[16px] md:text-[18px] font-semibold hover:opacity-90 transition-opacity" type="button">
+                  View All
+                  <img src={imgArrow} alt="arrow" className="size-[18px] sm:size-[20px] md:size-[22px] ml-1" />
+                </button>
+              </div>
+              {/* Right Section */}
+              <div className="content-stretch flex flex-col gap-[20px] sm:gap-[32px] md:gap-[40px] items-center justify-center relative shrink-0 w-full sm:w-[70%] md:w-[50%] max-w-full md:max-w-[544px]">
+                <div className="border border-[#d6d6d6] flex flex-col gap-[18px] sm:gap-[24px] md:gap-[32px] items-start p-[12px] sm:p-[20px] md:p-[28px] rounded-[20px] w-full">
+                  <div className="overflow-clip relative shrink-0 size-[32px] sm:size-[40px] md:size-[48px]">
+                    <img src={imgQuoteIcon} alt="quote" className="block max-w-none size-full" />
+                  </div>
+                  <div className="flex flex-col gap-[16px] sm:gap-[24px] md:gap-[32px] items-start w-full">
+                    <p className="font-normal text-[#808080] text-[14px] sm:text-[16px] md:text-[18px] leading-[20px] sm:leading-[24px] md:leading-[28px]">{testimonialText}</p>
+                    <div className="flex gap-[6px] sm:gap-[10px] md:gap-[14px] items-center">
+                      <img src={authorImage} alt="author" className="rounded-full size-[36px] sm:size-[48px] md:size-[54px] object-cover" />
+                      <div className="flex flex-col font-medium gap-[1px] sm:gap-[3px] md:gap-[5px] items-start">
+                        <span className="font-medium text-[#0d0d0d] text-[14px] sm:text-[16px] md:text-[18px] leading-[20px] sm:leading-[24px] md:leading-[28px]">{authorName}</span>
+                        <span className="font-medium text-[#808080] text-[10px] sm:text-[12px] md:text-[14px] leading-[14px] sm:leading-[16px] md:leading-[18px]">{authorRole}</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                {/* Navigation Buttons */}
+                <div className="flex gap-[6px] sm:gap-[12px] md:gap-[16px] items-start">
+                  <button className="bg-white border border-[#d6d6d6] p-[8px] sm:p-[12px] md:p-[16px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)]" type="button" aria-label="Previous testimonial" onClick={() => setActive(active - 1)}>
+                    <img src={imgNavLeft} alt="left" className="size-[14px] sm:size-[20px] md:size-[24px]" />
+                  </button>
+                  <button className="bg-[#3328bf] p-[8px] sm:p-[12px] md:p-[16px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)]" type="button" aria-label="Next testimonial" onClick={() => setActive(active + 1)}>
+                    <img src={imgNavRight} alt="right" className="size-[14px] sm:size-[20px] md:size-[24px]" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+    export default TestimonialsSection;
+  compiled: |
+    // Interactive Testimonials Section with navigation
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const imgFrontViewSmileyWomanSeaside1 = "https://www.figma.com/api/mcp/asset/62dabd37-5630-446e-823c-b092edc80317";
+    const imgQuoteIcon = "https://www.figma.com/api/mcp/asset/5d33d158-11e6-4c92-bc35-fe5376a371af";
+    const imgNavLeft = "https://www.figma.com/api/mcp/asset/13dd5cb5-72a7-4fa6-8bdf-304809f6b2ee";
+    const imgNavRight = "https://www.figma.com/api/mcp/asset/bd46bc26-3218-4d25-a5a1-a2ed776b231e";
+    const imgArrow = "https://www.figma.com/api/mcp/asset/1923f248-ad1f-4bbf-9954-a8bfc87d19b3";
+    import React, { useState } from "react";
+    const TestimonialsSection = ({ heading = "Experiences Shared by Our Clients", description = "The team at WDK AI ToolKit provided unparalleled support throughout our project. Their expertise and dedication were evident from day one.", testimonialText = "As a long-time user of WDK AI ToolKit, I can confidently say that their solutions have revolutionised the way we operate. From the outset, the team provided exceptional support and demonstrated a deep understanding.", authorName = "Artemisia Udinese", authorRole = "Marketing Specialist", authorImage = imgFrontViewSmileyWomanSeaside1 })=>{
+        const [active, setActive] = useState(0);
+        // For demo, only one testimonial; navigation is visual only
+        return /*#__PURE__*/ _jsx("div", {
+            className: "bg-white content-stretch flex flex-col items-center relative size-full",
+            "data-node-id": "31:37",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[1440px]",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "bg-white content-stretch flex flex-col md:flex-row gap-[20px] sm:gap-[32px] md:gap-[40px] items-center justify-center px-[12px] sm:px-[40px] md:px-[80px] lg:px-[160px] py-[32px] sm:py-[60px] md:py-[100px] relative shrink-0 w-full",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "content-stretch flex flex-col gap-[20px] sm:gap-[32px] md:gap-[40px] items-start justify-center relative shrink-0 w-full sm:w-[70%] md:w-[50%] max-w-full md:max-w-[544px]",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-col gap-[10px] sm:gap-[16px] md:gap-[20px] items-start justify-center leading-[0] relative shrink-0 w-full",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("h2", {
+                                            className: "font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[32px] sm:leading-[40px] md:leading-[60px] text-[#0d0d0d] text-[22px] sm:text-[32px] md:text-[48px] tracking-[-0.44px] sm:tracking-[-0.72px] md:tracking-[-0.96px]",
+                                            children: heading
+                                        }),
+                                        /*#__PURE__*/ _jsx("p", {
+                                            className: "font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] text-[14px] sm:text-[16px] md:text-[16px]",
+                                            children: description
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("button", {
+                                    className: "bg-[#3328bf] flex gap-[6px] items-center justify-center px-[14px] sm:px-[18px] md:px-[20px] py-[8px] sm:py-[12px] md:py-[14px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] text-white text-[14px] sm:text-[16px] md:text-[18px] font-semibold hover:opacity-90 transition-opacity",
+                                    type: "button",
+                                    children: [
+                                        "View All",
+                                        /*#__PURE__*/ _jsx("img", {
+                                            src: imgArrow,
+                                            alt: "arrow",
+                                            className: "size-[18px] sm:size-[20px] md:size-[22px] ml-1"
+                                        })
+                                    ]
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "content-stretch flex flex-col gap-[20px] sm:gap-[32px] md:gap-[40px] items-center justify-center relative shrink-0 w-full sm:w-[70%] md:w-[50%] max-w-full md:max-w-[544px]",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "border border-[#d6d6d6] flex flex-col gap-[18px] sm:gap-[24px] md:gap-[32px] items-start p-[12px] sm:p-[20px] md:p-[28px] rounded-[20px] w-full",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("div", {
+                                            className: "overflow-clip relative shrink-0 size-[32px] sm:size-[40px] md:size-[48px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                src: imgQuoteIcon,
+                                                alt: "quote",
+                                                className: "block max-w-none size-full"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-[16px] sm:gap-[24px] md:gap-[32px] items-start w-full",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-normal text-[#808080] text-[14px] sm:text-[16px] md:text-[18px] leading-[20px] sm:leading-[24px] md:leading-[28px]",
+                                                    children: testimonialText
+                                                }),
+                                                /*#__PURE__*/ _jsxs("div", {
+                                                    className: "flex gap-[6px] sm:gap-[10px] md:gap-[14px] items-center",
+                                                    children: [
+                                                        /*#__PURE__*/ _jsx("img", {
+                                                            src: authorImage,
+                                                            alt: "author",
+                                                            className: "rounded-full size-[36px] sm:size-[48px] md:size-[54px] object-cover"
+                                                        }),
+                                                        /*#__PURE__*/ _jsxs("div", {
+                                                            className: "flex flex-col font-medium gap-[1px] sm:gap-[3px] md:gap-[5px] items-start",
+                                                            children: [
+                                                                /*#__PURE__*/ _jsx("span", {
+                                                                    className: "font-medium text-[#0d0d0d] text-[14px] sm:text-[16px] md:text-[18px] leading-[20px] sm:leading-[24px] md:leading-[28px]",
+                                                                    children: authorName
+                                                                }),
+                                                                /*#__PURE__*/ _jsx("span", {
+                                                                    className: "font-medium text-[#808080] text-[10px] sm:text-[12px] md:text-[14px] leading-[14px] sm:leading-[16px] md:leading-[18px]",
+                                                                    children: authorRole
+                                                                })
+                                                            ]
+                                                        })
+                                                    ]
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "flex gap-[6px] sm:gap-[12px] md:gap-[16px] items-start",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("button", {
+                                            className: "bg-white border border-[#d6d6d6] p-[8px] sm:p-[12px] md:p-[16px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)]",
+                                            type: "button",
+                                            "aria-label": "Previous testimonial",
+                                            onClick: ()=>setActive(active - 1),
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                src: imgNavLeft,
+                                                alt: "left",
+                                                className: "size-[14px] sm:size-[20px] md:size-[24px]"
+                                            })
+                                        }),
+                                        /*#__PURE__*/ _jsx("button", {
+                                            className: "bg-[#3328bf] p-[8px] sm:p-[12px] md:p-[16px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)]",
+                                            type: "button",
+                                            "aria-label": "Next testimonial",
+                                            onClick: ()=>setActive(active + 1),
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                src: imgNavRight,
+                                                alt: "right",
+                                                className: "size-[14px] sm:size-[20px] md:size-[24px]"
+                                            })
+                                        })
+                                    ]
+                                })
+                            ]
+                        })
+                    ]
+                })
+            })
+        });
+    };
+    export default TestimonialsSection;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

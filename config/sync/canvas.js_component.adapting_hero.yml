@@ -1,0 +1,213 @@
+uuid: a8f3c2d4-5e6f-7a8b-9c0d-1e2f3a4b5c6d
+langcode: en
+status: true
+dependencies: {  }
+machineName: adapting_hero
+name: 'Adapting Hero Section'
+required: {  }
+props:
+  heading:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Adapting and Thriving in a Changing World'
+  description:
+    title: 'Description Text'
+    type: string
+    examples:
+      - 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+  primaryButtonText:
+    title: 'Primary Button Text'
+    type: string
+    examples:
+      - 'Get Started'
+  primaryButtonUrl:
+    title: 'Primary Button URL'
+    type: string
+    examples:
+      - '#'
+  secondaryButtonText:
+    title: 'Secondary Button Text'
+    type: string
+    examples:
+      - 'Learn More'
+  secondaryButtonUrl:
+    title: 'Secondary Button URL'
+    type: string
+    examples:
+      - '#'
+  showImages:
+    title: 'Show Image Gallery'
+    type: boolean
+    examples:
+      - true
+  image1Url:
+    title: 'Image 1 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/3c4e9cca-a29d-4330-b750-e48da4b4ee84'
+  image1Alt:
+    title: 'Image 1 Alt Text'
+    type: string
+    examples:
+      - 'Team collaboration'
+  image2Url:
+    title: 'Image 2 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/306122dd-b179-4798-949e-e42f9a9a4a78'
+  image2Alt:
+    title: 'Image 2 Alt Text'
+    type: string
+    examples:
+      - 'Business meeting'
+  image3Url:
+    title: 'Image 3 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/5ce294cd-e30a-4c1b-be4f-03e1aa65cd95'
+  image3Alt:
+    title: 'Image 3 Alt Text'
+    type: string
+    examples:
+      - 'Urban workspace'
+  image4Url:
+    title: 'Image 4 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/0c0ce0d0-b99e-4dc6-8834-1cc1753b587a'
+  image4Alt:
+    title: 'Image 4 Alt Text'
+    type: string
+    examples:
+      - 'Professional presentation'
+slots: {  }
+js:
+  original: |
+    export default function AdaptingHero({ 
+      heading = "Adapting and Thriving in a Changing World",
+      description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.",
+      primaryButtonText = "Get Started",
+      primaryButtonUrl = "#",
+      secondaryButtonText = "Learn More",
+      secondaryButtonUrl = "#",
+      showImages = true,
+      image1Url = "https://www.figma.com/api/mcp/asset/3c4e9cca-a29d-4330-b750-e48da4b4ee84",
+      image1Alt = "Team collaboration",
+      image2Url = "https://www.figma.com/api/mcp/asset/306122dd-b179-4798-949e-e42f9a9a4a78",
+      image2Alt = "Business meeting",
+      image3Url = "https://www.figma.com/api/mcp/asset/5ce294cd-e30a-4c1b-be4f-03e1aa65cd95",
+      image3Alt = "Urban workspace",
+      image4Url = "https://www.figma.com/api/mcp/asset/0c0ce0d0-b99e-4dc6-8834-1cc1753b587a",
+      image4Alt = "Professional presentation"
+    }) {
+      return (
+        <div className="w-full bg-white" data-name="Adapting Section" data-node-id="81:117">
+          <div className="w-full bg-white" data-name="Hero" data-node-id="81:1492">
+            <div className="w-full px-4 py-12 sm:px-8 sm:py-16 md:px-12 md:py-20 lg:px-24 lg:py-24 xl:px-40 xl:py-28 flex flex-col gap-8 sm:gap-10 md:gap-12 items-center" data-name="Container" data-node-id="81:1493">
+              
+              <div className="w-full flex flex-col gap-6 sm:gap-8 md:gap-10 items-center" data-name="Container" data-node-id="81:1494">
+                <div className="w-full flex flex-col gap-4 sm:gap-5 items-center text-center max-w-4xl px-4 sm:px-0" data-name="Container" data-node-id="81:1495">
+                  
+                  <h1 
+                    className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[#0d0d0d] text-[28px] leading-[36px] sm:text-[36px] sm:leading-[44px] md:text-[48px] md:leading-[56px] lg:text-[60px] lg:leading-[72px] xl:text-[72px] xl:leading-[90px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px] lg:tracking-[-1.2px] xl:tracking-[-1.44px] w-full"
+                    data-node-id="81:1496"
+                  >
+                    {heading}
+                  </h1>
+                  
+                  <p 
+                    className="font-['Plus_Jakarta_Sans',sans-serif] font-normal text-[#808080] text-[14px] leading-[20px] sm:text-[15px] sm:leading-[22px] md:text-[16px] md:leading-[24px] max-w-[90%] sm:max-w-xl"
+                    data-node-id="81:1497"
+                  >
+                    {description}
+                  </p>
+                </div>
+                
+                <div className="flex flex-col gap-3 sm:flex-row sm:gap-3 items-stretch sm:items-center justify-center w-full sm:w-auto px-4 sm:px-0" data-name="Button Container" data-node-id="81:1498">
+                  
+                  <a 
+                    href={primaryButtonUrl}
+                    className="bg-[#3328bf] text-white font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[15px] sm:text-[16px] leading-6 px-5 py-3 sm:px-4 sm:py-2.5 rounded-lg shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer hover:bg-[#2820a0] active:bg-[#1e1875] transition-colors w-full sm:w-auto text-center inline-flex items-center justify-center min-h-[44px] sm:min-h-0"
+                    data-name="Primary Button" 
+                    data-node-id="81:1499"
+                  >
+                    {primaryButtonText}
+                  </a>
+                  
+                  <a 
+                    href={secondaryButtonUrl}
+                    className="bg-white border border-[#d6d6d6] text-[#0d0d0d] font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[15px] sm:text-[16px] leading-6 px-5 py-3 sm:px-4 sm:py-2.5 rounded-lg shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer hover:bg-gray-50 active:bg-gray-100 transition-colors w-full sm:w-auto text-center inline-flex items-center justify-center gap-2 min-h-[44px] sm:min-h-0"
+                    data-name="Secondary Button" 
+                    data-node-id="81:1500"
+                  >
+                    <span>{secondaryButtonText}</span>
+                    <svg className="w-4 h-4 sm:w-5 sm:h-5" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M3.33333 10H16.6667M16.6667 10L10 3.33333M16.6667 10L10 16.6667" stroke="#0d0d0d" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              
+              {showImages && (
+                <div className="w-full grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 md:gap-5 lg:gap-6 xl:gap-8 px-4 sm:px-0" data-name="Image Container" data-node-id="81:1501">
+                  
+                  <div className="flex flex-col justify-start h-full" data-name="Image Wrapper" data-node-id="81:1502">
+                    <div className="w-full h-auto" data-name="Image Wrapper" data-node-id="81:1503">
+                      <img 
+                        alt={image1Alt}
+                        className="w-full h-[180px] sm:h-[220px] md:h-[280px] lg:h-[340px] xl:h-[400px] object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
+                        src={image1Url}
+                        data-name="Image" 
+                        data-node-id="81:1504"
+                      />
+                    </div>
+                  </div>
+                  
+                  <div className="flex flex-col justify-end h-full pt-0 md:pt-8 lg:pt-10 xl:pt-12" data-name="Image Wrapper" data-node-id="81:1505">
+                    <div className="w-full h-auto" data-name="Image Wrapper" data-node-id="81:1506">
+                      <img 
+                        alt={image2Alt}
+                        className="w-full h-[180px] sm:h-[220px] md:h-[280px] lg:h-[340px] xl:h-[400px] object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
+                        src={image2Url}
+                        data-name="Image" 
+                        data-node-id="81:1507"
+                      />
+                    </div>
+                  </div>
+                  
+                  <div className="flex flex-col justify-start h-full" data-name="Image Wrapper" data-node-id="81:1508">
+                    <div className="w-full h-auto" data-name="Image Wrapper" data-node-id="81:1509">
+                      <img 
+                        alt={image3Alt}
+                        className="w-full h-[180px] sm:h-[220px] md:h-[280px] lg:h-[340px] xl:h-[400px] object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
+                        src={image3Url}
+                        data-name="Image" 
+                        data-node-id="81:1510"
+                      />
+                    </div>
+                  </div>
+                  
+                  <div className="flex flex-col justify-end h-full pt-0 md:pt-8 lg:pt-10 xl:pt-12" data-name="Image Wrapper" data-node-id="81:1511">
+                    <div className="w-full h-auto" data-name="Image Wrapper" data-node-id="81:1512">
+                      <img 
+                        alt={image4Alt}
+                        className="w-full h-[180px] sm:h-[220px] md:h-[280px] lg:h-[340px] xl:h-[400px] object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]"
+                        src={image4Url}
+                        data-name="Image" 
+                        data-node-id="81:1513"
+                      />
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      );
+    }
+  compiled: ''
+css:
+  original: ''
+  compiled: ''
+dataDependencies: {  }

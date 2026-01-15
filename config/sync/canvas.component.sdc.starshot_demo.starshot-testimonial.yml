@@ -1,0 +1,68 @@
+uuid: ce4541cb-0b2c-436f-9151-57e49a32d887
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.media.image.field_media_image
+    - field.field.media.svg_image.field_media_svg_image
+    - filter.format.canvas_html_block
+    - image.style.canvas_parametrized_width
+    - media.type.image
+    - media.type.svg_image
+  module:
+    - file
+    - media
+    - media_library
+    - text
+  theme:
+    - starshot_demo
+active_version: 38bbbce580b947c6
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        quote:
+          required: false
+          field_type: text_long
+          field_storage_settings: {  }
+          field_instance_settings:
+            allowed_formats:
+              - canvas_html_block
+          field_widget: text_textarea
+          default_value:
+            -
+              value: 'For our 1000+ websites, one of the benefits of Drupal is that accessibility compliance is already covered.'
+              format: canvas_html_block
+          expression: ℹ︎text_long␟processed
+        cite:
+          required: false
+          field_type: string_long
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textarea
+          default_value:
+            -
+              value: 'Joyce Peralta, Manager, Digital Communications at McGill University'
+          expression: ℹ︎string_long␟value
+        image:
+          required: false
+          field_type: entity_reference
+          field_storage_settings:
+            target_type: media
+          field_instance_settings:
+            handler: 'default:media'
+            handler_settings:
+              target_bundles:
+                image: image
+                svg_image: svg_image
+          field_widget: media_library_widget
+          default_value: {  }
+          expression: 'ℹ︎entity_reference␟{src↝entity␜␜entity:media:image|svg_image␝field_media_image|field_media_svg_image␞␟src_with_alternate_widths,alt↝entity␜␜entity:media:image|svg_image␝field_media_image|field_media_svg_image␞␟alt,width↝entity␜␜entity:media:image|svg_image␝field_media_image|field_media_svg_image␞␟width,height↝entity␜␜entity:media:image|svg_image␝field_media_image|field_media_svg_image␞␟height}'
+    fallback_metadata:
+      slot_definitions: {  }
+label: Testimonial
+id: sdc.starshot_demo.starshot-testimonial
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-testimonial'
+category: Molecules

@@ -1,0 +1,13 @@
+name: Canvas Theme
+type: theme
+description: Custom theme for Canvas Drupal project
+core_version_requirement: ^11.2
+base theme: starterkit_theme
+
+libraries:
+  - canvas_theme/global
+
+component-libraries:
+  canvas_theme:
+    paths:
+      - components

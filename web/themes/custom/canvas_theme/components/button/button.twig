@@ -1,0 +1,81 @@
+{#
+/**
+ * @file
+ * Template for the Button component.
+ *
+ * Available variables:
+ * - button_text: Text displayed on button
+ * - button_url: Link URL
+ * - button_type: Style variant (primary, secondary, ghost, text-only)
+ * - button_size: Size (small, medium, large)
+ * - background_theme: Theme (light, dark)
+ * - icon_left: Show left icon (show, hide)
+ * - icon_right: Show right icon (show, hide)
+ * - icon_only: Show only icon (yes, no)
+ * - disabled: Disabled state (yes, no)
+ */
+#}
+{% set type = button_type|default('primary') %}
+{% set size = button_size|default('large') %}
+{% set theme = background_theme|default('light') %}
+{% set is_icon_left = icon_left == 'show' %}
+{% set is_icon_right = icon_right == 'show' %}
+{% set is_icon_only = icon_only == 'yes' %}
+{% set is_disabled = disabled == 'yes' %}
+
+{% set button_classes = [
+  'button',
+  'button--' ~ type,
+  'button--' ~ size,
+  'button--' ~ theme,
+  is_icon_left ? 'button--icon-left',
+  is_icon_right ? 'button--icon-right',
+  is_icon_only ? 'button--icon-only',
+  is_disabled ? 'button--disabled',
+] %}
+
+{% if button_url and not is_disabled %}
+  <a href="{{ button_url }}" class="{{ button_classes|join(' ')|trim }}">
+    {% if is_icon_left and not is_icon_only %}
+      <svg class="button__icon button__icon--left" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+    
+    {% if not is_icon_only %}
+      <span class="button__text">{{ button_text }}</span>
+    {% else %}
+      <svg class="button__icon button__icon--only" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+    
+    {% if is_icon_right and not is_icon_only %}
+      <svg class="button__icon button__icon--right" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+  </a>
+{% else %}
+  <button class="{{ button_classes|join(' ')|trim }}" {% if is_disabled %}disabled{% endif %}>
+    {% if is_icon_left and not is_icon_only %}
+      <svg class="button__icon button__icon--left" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+    
+    {% if not is_icon_only %}
+      <span class="button__text">{{ button_text }}</span>
+    {% else %}
+      <svg class="button__icon button__icon--only" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+    
+    {% if is_icon_right and not is_icon_only %}
+      <svg class="button__icon button__icon--right" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    {% endif %}
+  </button>
+{% endif %}

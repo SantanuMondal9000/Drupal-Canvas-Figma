@@ -1,0 +1,52 @@
+uuid: 76c989f0-637a-4d8c-a624-0efe1058859e
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - canvas_theme
+active_version: ce1ca426c791944b
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        section_label:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: Services
+          expression: ℹ︎string␟value
+        main_heading:
+          required: true
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Surpassing Standards for Outstanding Success'
+          expression: ℹ︎string␟value
+        show_section_label:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: 'yes'
+          expression: ℹ︎list_string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'My Services'
+id: sdc.canvas_theme.my-services
+provider: canvas_theme
+source: sdc
+source_local_id: 'canvas_theme:my-services'
+category: Content

@@ -1,0 +1,12 @@
+.singer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.singer-image {
+  height: 50px;  width: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.singer-name { font-weight: bold; }
+.singer-genre { font-weight: normal; }

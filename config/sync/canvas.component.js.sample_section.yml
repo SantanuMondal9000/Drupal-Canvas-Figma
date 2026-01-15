@@ -1,0 +1,434 @@
+uuid: 77129001-a2f4-81c6-d685-41d09c9d946e
+langcode: en
+status: false
+dependencies:
+  config:
+    - canvas.js_component.sample_section
+active_version: ffa7531af9a874a5
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        badgeText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Success Together!'
+          expression: ℹ︎string␟value
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        descriptionText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        showImageGallery:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        image1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/a2f481c6-d685-41d0-9c9d-946ecce75c5b'
+          expression: ℹ︎string␟value
+        image2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/36dd2eb6-00d2-4e07-83fb-cb0f6d7ac41d'
+          expression: ℹ︎string␟value
+        image3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/791cd55d-4eaa-4dc5-adac-95cb55406a1c'
+          expression: ℹ︎string␟value
+        image4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/688c4289-2fcd-4c75-86fb-98acdcdbaf62'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+  01a9755e94fe6109:
+    settings:
+      prop_field_definitions:
+        badge:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Success Together!'
+          expression: ℹ︎string␟value
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        showImages:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        image1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/a2f481c6-d685-41d0-9c9d-946ecce75c5b'
+          expression: ℹ︎string␟value
+        image2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/36dd2eb6-00d2-4e07-83fb-cb0f6d7ac41d'
+          expression: ℹ︎string␟value
+        image3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/791cd55d-4eaa-4dc5-adac-95cb55406a1c'
+          expression: ℹ︎string␟value
+        image4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/688c4289-2fcd-4c75-86fb-98acdcdbaf62'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+  ffa7531af9a874a5:
+    settings:
+      prop_field_definitions:
+        badgeText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Success Together!'
+          expression: ℹ︎string␟value
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        descriptionText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        showImageGallery:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        image1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/a2f481c6-d685-41d0-9c9d-946ecce75c5b'
+          expression: ℹ︎string␟value
+        image2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/36dd2eb6-00d2-4e07-83fb-cb0f6d7ac41d'
+          expression: ℹ︎string␟value
+        image3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/791cd55d-4eaa-4dc5-adac-95cb55406a1c'
+          expression: ℹ︎string␟value
+        image4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/688c4289-2fcd-4c75-86fb-98acdcdbaf62'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+  f684c18d92aeb07b:
+    settings:
+      prop_field_definitions:
+        badge:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Success Together!'
+          expression: ℹ︎string␟value
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        showImages:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        image1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/a2f481c6-d685-41d0-9c9d-946ecce75c5b'
+          expression: ℹ︎string␟value
+        image2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/36dd2eb6-00d2-4e07-83fb-cb0f6d7ac41d'
+          expression: ℹ︎string␟value
+        image3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/791cd55d-4eaa-4dc5-adac-95cb55406a1c'
+          expression: ℹ︎string␟value
+        image4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/688c4289-2fcd-4c75-86fb-98acdcdbaf62'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Sample Section'
+id: js.sample_section
+provider: null
+source: js
+source_local_id: sample_section
+category: null

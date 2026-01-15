@@ -1,0 +1,539 @@
+uuid: 4a3b1a2c-79c7-451f-9a67-6f9a3fd8b2a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.sample-service
+active_version: ebc0e2353e4f7df6
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        mainHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Surpassing Standards for Outstanding Success'
+          expression: ℹ︎string␟value
+        introDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Set Ambitious Benchmarks'
+          expression: ℹ︎string␟value
+        item1Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service that challenge your team to strive for benchmarks should be both to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1ImageUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521'
+          expression: ℹ︎string␟value
+        item1LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item1LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/benchmarks
+          expression: ℹ︎string␟value
+        item2Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Foster a Culture of Innovation'
+          expression: ℹ︎string␟value
+        item2Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.'
+          expression: ℹ︎string␟value
+        item2ImageUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704'
+          expression: ℹ︎string␟value
+        item2LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item2LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/innovation
+          expression: ℹ︎string␟value
+        item3Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Embrace Proactive Service'
+          expression: ℹ︎string␟value
+        item3Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.'
+          expression: ℹ︎string␟value
+        item3ImageUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9'
+          expression: ℹ︎string␟value
+        item3LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item3LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/proactive
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+  dc925bd39920d6b7:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Surpassing Standards for Outstanding Success'
+          expression: ℹ︎string␟value
+        description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Set Ambitious Benchmarks'
+          expression: ℹ︎string␟value
+        item1Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service that challenge your team to strive for benchmarks should be both to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521'
+          expression: ℹ︎string␟value
+        item1LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item1LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/benchmarks
+          expression: ℹ︎string␟value
+        item2Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Foster a Culture of Innovation'
+          expression: ℹ︎string␟value
+        item2Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.'
+          expression: ℹ︎string␟value
+        item2Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704'
+          expression: ℹ︎string␟value
+        item2LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item2LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/innovation
+          expression: ℹ︎string␟value
+        item3Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Embrace Proactive Service'
+          expression: ℹ︎string␟value
+        item3Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.'
+          expression: ℹ︎string␟value
+        item3Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9'
+          expression: ℹ︎string␟value
+        item3LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item3LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/proactive
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+  '0000000000000000':
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Surpassing Standards for Outstanding Success'
+          expression: ℹ︎string␟value
+        description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service benchmarks that challenge your team to strive for excellence. These benchmarks should be both aspirational and achievable, inspiring everyone to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Set Ambitious Benchmarks'
+          expression: ℹ︎string␟value
+        item1Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Define ambitious service that challenge your team to strive for benchmarks should be both to aim higher and constantly improve.'
+          expression: ℹ︎string␟value
+        item1Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/fe333cf0-aabd-4de8-8e65-835a02f99521'
+          expression: ℹ︎string␟value
+        item1LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item1LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/benchmarks
+          expression: ℹ︎string␟value
+        item2Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Foster a Culture of Innovation'
+          expression: ℹ︎string␟value
+        item2Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Encourage a culture where innovation empower your team to think creatively and explore new ways to deliver value customers.'
+          expression: ℹ︎string␟value
+        item2Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/aa232313-5ba8-4624-8f9d-16cec591f704'
+          expression: ℹ︎string␟value
+        item2LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item2LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/innovation
+          expression: ℹ︎string␟value
+        item3Title:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Embrace Proactive Service'
+          expression: ℹ︎string␟value
+        item3Description:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Anticipate customer needs before Proactive is service involves staying offering solutions and assistance before customers need them.'
+          expression: ℹ︎string␟value
+        item3Image:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/b1601ada-9886-4889-bc82-35e7d71814d9'
+          expression: ℹ︎string␟value
+        item3LinkText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Read More'
+          expression: ℹ︎string␟value
+        item3LinkUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: /services/proactive
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Sample Service'
+id: js.sample-service
+provider: null
+source: js
+source_local_id: sample-service
+category: null

@@ -1,0 +1,59 @@
+uuid: 419ab549-4401-4cce-8899-7777ba320498
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.new-component
+active_version: e9b501cc93aa24ee
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Unlock Your Creative Potential'
+          expression: ℹ︎string␟value
+        subheading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Discover a world of possibilities with our innovative platform. Join us and start creating today.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'New Component'
+id: js.new-component
+provider: null
+source: js
+source_local_id: new-component
+category: null

@@ -1,0 +1,39 @@
+{#
+/**
+ * @file
+ * Template for the Hero component.
+ *
+ * Available variables:
+ * - heading: Main heading text
+ * - description: Descriptive text below heading
+ * - button_text: Text for the call-to-action button
+ * - hero_image: Image object with .src, .alt, .width, .height
+ */
+#}
+<div class="hero">
+  <div class="hero__container">
+    <div class="hero__content">
+      <div class="hero__text-container">
+        <h1 class="hero__heading">{{ heading }}</h1>
+        <p class="hero__description">{{ description }}</p>
+      </div>
+      {% if button_text %}
+        <button class="hero__button">
+          <span class="hero__button-text">{{ button_text }}</span>
+        </button>
+      {% endif %}
+    </div>
+    {% if hero_image %}
+      <div class="hero__image-wrapper">
+        <img 
+          src="{{ hero_image.src }}" 
+          alt="{{ hero_image.alt }}" 
+          width="{{ hero_image.width }}" 
+          height="{{ hero_image.height }}" 
+          class="hero__image"
+          loading="lazy" 
+        />
+      </div>
+    {% endif %}
+  </div>
+</div>

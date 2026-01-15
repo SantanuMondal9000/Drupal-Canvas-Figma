@@ -1,0 +1,110 @@
+uuid: 2bde38a8-8c08-4447-814a-71a774881234
+langcode: en
+status: true
+dependencies: {  }
+machineName: new-component
+name: 'New Component'
+required: {  }
+props:
+  heading:
+    title: Heading
+    type: string
+    examples:
+      - 'Unlock Your Creative Potential'
+  subheading:
+    title: Subheading
+    type: string
+    examples:
+      - 'Discover a world of possibilities with our innovative platform. Join us and start creating today.'
+  primaryButtonText:
+    title: 'Primary Button Text'
+    type: string
+    examples:
+      - 'Get Started'
+  secondaryButtonText:
+    title: 'Secondary Button Text'
+    type: string
+    examples:
+      - 'Learn More'
+slots: {  }
+js:
+  original: |
+    const Component = ({
+      heading = "Unlock Your Creative Potential",
+      subheading = "Discover a world of possibilities with our innovative platform. Join us and start creating today.",
+      primaryButtonText = "Get Started",
+      secondaryButtonText = "Learn More",
+    }) => {
+      return (
+        <div
+          data-node-id="2:3060"
+          className="content-stretch flex flex-col items-center relative size-full"
+        >
+          <div className="box-border content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center justify-center px-[16px] sm:px-[24px] md:px-[15px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full">
+            <div className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center justify-center text-center w-full max-w-[1120px]">
+              <h1 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[36px] sm:leading-[48px] md:leading-[60px] text-[28px] sm:text-[36px] md:text-[48px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px] text-white">
+                {heading}
+              </h1>
+              <p className="text-base sm:text-lg md:text-xl leading-normal text-white/80">
+                {subheading}
+              </p>
+            </div>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <button className="box-border flex justify-center items-center px-6 py-3 rounded-lg bg-white text-black font-semibold text-base h-[44px] sm:h-[42px] md:h-[44px] hover:opacity-90 transition-opacity cursor-pointer">
+                {primaryButtonText}
+              </button>
+              <button className="box-border flex justify-center items-center px-6 py-3 rounded-lg bg-transparent text-white font-semibold text-base border border-white/50 h-[44px] sm:h-[42px] md:h-[44px] hover:bg-white/10 transition-colors cursor-pointer">
+                {secondaryButtonText}
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    };
+
+    export default Component;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const Component = ({ heading = "Unlock Your Creative Potential", subheading = "Discover a world of possibilities with our innovative platform. Join us and start creating today.", primaryButtonText = "Get Started", secondaryButtonText = "Learn More" })=>{
+        return /*#__PURE__*/ _jsx("div", {
+            "data-node-id": "2:3060",
+            className: "content-stretch flex flex-col items-center relative size-full",
+            children: /*#__PURE__*/ _jsxs("div", {
+                className: "box-border content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center justify-center px-[16px] sm:px-[24px] md:px-[15px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full",
+                children: [
+                    /*#__PURE__*/ _jsxs("div", {
+                        className: "content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center justify-center text-center w-full max-w-[1120px]",
+                        children: [
+                            /*#__PURE__*/ _jsx("h1", {
+                                className: "font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[36px] sm:leading-[48px] md:leading-[60px] text-[28px] sm:text-[36px] md:text-[48px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px] text-white",
+                                children: heading
+                            }),
+                            /*#__PURE__*/ _jsx("p", {
+                                className: "text-base sm:text-lg md:text-xl leading-normal text-white/80",
+                                children: subheading
+                            })
+                        ]
+                    }),
+                    /*#__PURE__*/ _jsxs("div", {
+                        className: "flex flex-col sm:flex-row items-center justify-center gap-4",
+                        children: [
+                            /*#__PURE__*/ _jsx("button", {
+                                className: "box-border flex justify-center items-center px-6 py-3 rounded-lg bg-white text-black font-semibold text-base h-[44px] sm:h-[42px] md:h-[44px] hover:opacity-90 transition-opacity cursor-pointer",
+                                children: primaryButtonText
+                            }),
+                            /*#__PURE__*/ _jsx("button", {
+                                className: "box-border flex justify-center items-center px-6 py-3 rounded-lg bg-transparent text-white font-semibold text-base border border-white/50 h-[44px] sm:h-[42px] md:h-[44px] hover:bg-white/10 transition-colors cursor-pointer",
+                                children: secondaryButtonText
+                            })
+                        ]
+                    })
+                ]
+            })
+        });
+    };
+    export default Component;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

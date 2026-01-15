@@ -1,0 +1,94 @@
+{#
+/**
+ * @file
+ * Template for the Page Banner component using Slick Slider.
+ *
+ * Available variables:
+ * - slide*_image: Image objects for each slide
+ * - banner_heading: Main heading text
+ * - banner_subheading: Subheading text
+ * - get_started_text, get_started_url: Primary CTA button
+ * - learn_more_text, learn_more_url: Secondary CTA button
+ * - overlay_opacity: Overlay darkness (0-100)
+ * - autoplay: Enable/disable auto-play
+ * - autoplay_speed: Time between slides (ms)
+ * - slider_speed: Transition speed (ms)
+ * - show_arrows: Show/hide navigation arrows
+ * - show_dots: Show/hide navigation dots
+ */
+#}
+{% set slider_id = 'page-banner-' ~ random() %}
+{% set slides = [] %}
+{% if slide1_image %}
+  {% set slides = slides|merge([slide1_image]) %}
+{% endif %}
+{% if slide2_image %}
+  {% set slides = slides|merge([slide2_image]) %}
+{% endif %}
+{% if slide3_image %}
+  {% set slides = slides|merge([slide3_image]) %}
+{% endif %}
+{% if slide4_image %}
+  {% set slides = slides|merge([slide4_image]) %}
+{% endif %}
+{% if slide5_image %}
+  {% set slides = slides|merge([slide5_image]) %}
+{% endif %}
+
+<div class="page-banner" id="{{ slider_id }}">
+  <div class="page-banner__container">
+    {# Slick Slider #}
+    <div class="page-banner__slider"
+         data-slick='{
+           "autoplay": {{ autoplay == 'enabled' ? 'true' : 'false' }},
+           "autoplaySpeed": {{ autoplay_speed|default('5000') }},
+           "speed": {{ slider_speed|default('500') }},
+           "arrows": {{ show_arrows != 'hide' ? 'true' : 'false' }},
+           "dots": {{ show_dots != 'hide' ? 'true' : 'false' }},
+           "fade": true,
+           "cssEase": "cubic-bezier(0.4, 0, 0.2, 1)",
+           "pauseOnHover": true,
+           "pauseOnFocus": true,
+           "prevArrow": "<button type=\"button\" class=\"page-banner__arrow page-banner__arrow--prev\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15 18L9 12L15 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+           "nextArrow": "<button type=\"button\" class=\"page-banner__arrow page-banner__arrow--next\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 18L15 12L9 6\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>"
+         }'>
+      {% for slide in slides %}
+        <div class="page-banner__slide">
+          <div class="page-banner__slide-inner">
+            <img 
+              src="{{ slide.src }}" 
+              alt="{{ slide.alt }}" 
+              class="page-banner__image"
+              loading="lazy"
+            />
+            <div class="page-banner__overlay" style="opacity: {{ (overlay_opacity|default('30') / 100)|round(2) }};"></div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+
+    {# Content Overlay - Heading and Buttons #}
+    {% if banner_heading or banner_subheading or get_started_text or learn_more_text %}
+      <div class="page-banner__content">
+        <div class="page-banner__content-inner">
+          {% if banner_heading %}
+            <h1 class="page-banner__heading">{{ banner_heading }}</h1>
+          {% endif %}
+          {% if banner_subheading %}
+            <p class="page-banner__subheading">{{ banner_subheading }}</p>
+          {% endif %}
+          {% if get_started_text or learn_more_text %}
+            <div class="page-banner__buttons">
+              {% if get_started_text and get_started_url %}
+                <a href="{{ get_started_url }}" class="page-banner__button page-banner__button--primary">{{ get_started_text }}</a>
+              {% endif %}
+              {% if learn_more_text and learn_more_url %}
+                <a href="{{ learn_more_url }}" class="page-banner__button page-banner__button--secondary">{{ learn_more_text }}</a>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>

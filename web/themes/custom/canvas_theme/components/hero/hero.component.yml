@@ -1,0 +1,46 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Hero
+status: stable
+group: Content
+description: Hero section with heading, description, call-to-action button, and image.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/hero
+props:
+  type: object
+  required:
+    - heading
+    - description
+  properties:
+    heading:
+      type: string
+      title: Heading
+      description: Main heading text for the hero section
+      examples:
+        - Adapting and Thriving in a Changing World
+        - Welcome to Our Platform
+    description:
+      type: string
+      title: Description
+      description: Descriptive text below the heading
+      examples:
+        - Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.
+        - Join thousands of users who trust our services
+    button_text:
+      type: string
+      title: Button Text
+      description: Text displayed on the call-to-action button
+      examples:
+        - Get Started
+        - Learn More
+        - Sign Up Now
+    hero_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Hero Image
+      description: Image displayed on the right side of the hero section
+      examples:
+        - src: 'hero-image.jpg'
+          alt: 'Team collaboration'
+          width: 700
+          height: 700

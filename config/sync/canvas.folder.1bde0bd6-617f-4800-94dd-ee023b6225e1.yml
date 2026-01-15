@@ -1,0 +1,12 @@
+uuid: 1bde0bd6-617f-4800-94dd-ee023b6225e1
+langcode: en
+status: true
+dependencies: {  }
+name: 'Content block'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.block_content.0c817299-9495-4232-a8f6-bd2f44adf8be
+  - block.block_content.1f8003df-ba5b-44d7-adf0-763e5e949661
+  - block.block_content.32c2651e-ff96-4492-89e7-3308d1dd0aa7
+  - block.block_content.cdab91da-6c91-4cad-9f49-957bc9ebae4a

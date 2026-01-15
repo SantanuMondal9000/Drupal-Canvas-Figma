@@ -1,0 +1,21 @@
+uuid: 8d5e0043-3bad-4a1a-ab9e-fe3a44cd32b5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.test.field_canvas_testing
+    - paragraphs.paragraphs_type.test
+id: paragraph.test.default
+targetEntityType: paragraph
+bundle: test
+mode: default
+content:
+  field_canvas_testing:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

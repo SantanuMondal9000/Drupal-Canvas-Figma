@@ -1,0 +1,28 @@
+uuid: 7db5d23f-1871-4625-8a0d-9e3c61bfc4a0
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:0c817299-9495-4232-a8f6-bd2f44adf8be'
+  module:
+    - block_content
+active_version: bd504e3497655816
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'block_content:0c817299-9495-4232-a8f6-bd2f44adf8be'
+        label: 'About Starshot Demo'
+        label_display: '0'
+        provider: block_content
+        status: true
+        info: ''
+        view_mode: full
+    fallback_metadata:
+      slot_definitions: null
+label: 'About Starshot Demo'
+id: block.block_content.0c817299-9495-4232-a8f6-bd2f44adf8be
+provider: block_content
+source: block
+source_local_id: 'block_content:0c817299-9495-4232-a8f6-bd2f44adf8be'
+category: 'Content block'

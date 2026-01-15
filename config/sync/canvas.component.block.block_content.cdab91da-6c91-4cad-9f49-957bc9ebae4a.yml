@@ -1,0 +1,28 @@
+uuid: fe26940c-f226-4cfb-aa1a-9b0e96c3e140
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:cdab91da-6c91-4cad-9f49-957bc9ebae4a'
+  module:
+    - block_content
+active_version: b855b6e284e7be79
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'block_content:cdab91da-6c91-4cad-9f49-957bc9ebae4a'
+        label: Trademark
+        label_display: '0'
+        provider: block_content
+        status: true
+        info: ''
+        view_mode: full
+    fallback_metadata:
+      slot_definitions: null
+label: Trademark
+id: block.block_content.cdab91da-6c91-4cad-9f49-957bc9ebae4a
+provider: block_content
+source: block
+source_local_id: 'block_content:cdab91da-6c91-4cad-9f49-957bc9ebae4a'
+category: 'Content block'

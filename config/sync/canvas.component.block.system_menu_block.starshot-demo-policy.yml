@@ -1,0 +1,28 @@
+uuid: de711e00-70d0-44e9-9e27-2d21f165ea8c
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.starshot-demo-policy
+  module:
+    - system
+active_version: 0ec5be15de8547af
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:starshot-demo-policy'
+        label: 'Starshot Demo Policy Menu'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Starshot Demo Policy Menu'
+id: block.system_menu_block.starshot-demo-policy
+provider: system
+source: block
+source_local_id: 'system_menu_block:starshot-demo-policy'
+category: Menus

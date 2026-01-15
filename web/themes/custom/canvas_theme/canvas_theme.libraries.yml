@@ -1,0 +1,81 @@
+global:
+  version: 1.x
+  css:
+    theme:
+      css/global.css: {}
+  js:
+    js/global.js: {}
+
+button:
+  css:
+    theme:
+      components/button/button.css: {}
+
+hero-section:
+  css:
+    theme:
+      components/hero-section/hero-section.css: {}
+
+banner-sdc:
+  css:
+    theme:
+      components/banner-sdc/banner-sdc.css: {}
+
+pricing-table:
+  css:
+    theme:
+      components/pricing-table/pricing-table.css: {}
+
+services-card:
+  css:
+    theme:
+      components/services-card/services-card.css: {}
+
+footer:
+  css:
+    theme:
+      components/footer/footer.css: {}
+
+image-slider:
+  css:
+    theme:
+      components/image-slider/image-slider.css: {}
+  js:
+    components/image-slider/image-slider.js: {}
+  dependencies:
+    - core/drupal
+    - core/drupal.behaviors
+
+page-banner:
+  css:
+    theme:
+      https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css: { type: external, minified: true }
+      https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css: { type: external, minified: true }
+      components/page-banner/page-banner.css: {}
+  js:
+    https://code.jquery.com/jquery-3.6.0.min.js: { type: external, minified: true, preprocess: false }
+    https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js: { type: external, minified: true, preprocess: false }
+    components/page-banner/page-banner.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+hero:
+  css:
+    theme:
+      components/hero/hero.css: {}
+
+my-services:
+  css:
+    theme:
+      components/my-services/my-services.css: {}
+
+services-overview:
+  css:
+    theme:
+      components/services-overview/services-overview.css: {}
+
+term-reference:
+  css:
+    theme:
+      components/term-reference/term-reference.css: {}

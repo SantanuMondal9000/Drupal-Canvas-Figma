@@ -1,0 +1,343 @@
+uuid: 550e8400-e29b-41d4-a716-446655440000
+langcode: en
+status: true
+dependencies: {  }
+machineName: demo_section
+name: 'Demo Section'
+required: {  }
+props:
+  mainHeading:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Adapting and Thriving in a Changing World'
+  sectionDescription:
+    title: 'Section Description'
+    type: string
+    examples:
+      - 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+  primaryButtonText:
+    title: 'Primary Button Text'
+    type: string
+    examples:
+      - 'Get Started'
+  secondaryButtonText:
+    title: 'Secondary Button Text'
+    type: string
+    examples:
+      - 'Learn More'
+  galleryImage1Url:
+    title: 'Gallery Image 1 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/a9e3889f-b7d2-472d-8285-e29db4b54099'
+  galleryImage2Url:
+    title: 'Gallery Image 2 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/488dbdb1-a7e3-4ac8-980e-f0925c30f89c'
+  galleryImage3Url:
+    title: 'Gallery Image 3 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/2a72fb66-219c-4c09-b025-e8806b585272'
+  galleryImage4Url:
+    title: 'Gallery Image 4 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/5c6bddd2-c6e7-44cc-9606-3e8069c11598'
+  showSecondaryButton:
+    title: 'Show Secondary Button'
+    type: boolean
+    examples:
+      - true
+  showImageGallery:
+    title: 'Show Image Gallery'
+    type: boolean
+    examples:
+      - true
+slots: {  }
+js:
+  original: |
+    const imgImage = "https://www.figma.com/api/mcp/asset/a9e3889f-b7d2-472d-8285-e29db4b54099";
+    const imgImage1 = "https://www.figma.com/api/mcp/asset/488dbdb1-a7e3-4ac8-980e-f0925c30f89c";
+    const imgImage2 = "https://www.figma.com/api/mcp/asset/2a72fb66-219c-4c09-b025-e8806b585272";
+    const imgImage3 = "https://www.figma.com/api/mcp/asset/5c6bddd2-c6e7-44cc-9606-3e8069c11598";
+    const imgIcon = "https://www.figma.com/api/mcp/asset/4cd752d4-d133-4a99-9c62-8e099b03946b";
+
+    export default function DemoSection({
+      heading = "Adapting and Thriving in a Changing World",
+      description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.",
+      primaryButtonText = "Get Started",
+      secondaryButtonText = "Learn More",
+      image1Url = imgImage,
+      image2Url = imgImage1,
+      image3Url = imgImage2,
+      image4Url = imgImage3,
+      showSecondaryButton = true,
+      showGallery = true,
+    }) {
+      return (
+        <div className="bg-white content-stretch flex flex-col items-center relative size-full" data-node-id="81:117">
+          {/* Hero Section */}
+          <div className="bg-white content-stretch flex flex-col items-center justify-center relative w-full px-[16px] sm:px-[32px] md:px-[64px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px]" data-node-id="81:1492">
+            <div className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center w-full" data-node-id="81:1493">
+              
+              {/* Heading and Description Container */}
+              <div className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center w-full" data-node-id="81:1494">
+                <div className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center text-center w-full" data-node-id="81:1495">
+                  
+                  {/* Heading */}
+                  <h1 className="font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[28px] sm:text-[40px] md:text-[56px] lg:text-[72px] leading-[36px] sm:leading-[48px] md:leading-[70px] lg:leading-[90px] tracking-[-0.56px] sm:tracking-[-0.8px] md:tracking-[-1.12px] lg:tracking-[-1.44px] text-[#0d0d0d] w-full" data-node-id="81:1496">
+                    {heading}
+                  </h1>
+                  
+                  {/* Description */}
+                  <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] w-full max-w-[300px] sm:max-w-[500px] md:max-w-[597px]" data-node-id="81:1497">
+                    {description}
+                  </p>
+                </div>
+
+                {/* Button Container */}
+                <div className="content-stretch flex flex-wrap gap-[12px] sm:gap-[14px] md:gap-[16px] items-center justify-center w-full" data-node-id="81:1498">
+                  {/* Primary Button */}
+                  <button className="bg-[#3328bf] content-stretch flex gap-[6px] items-center justify-center overflow-clip px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:opacity-90 transition-opacity cursor-pointer" data-node-id="81:1499">
+                    <span className="font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white">
+                      {primaryButtonText}
+                    </span>
+                  </button>
+
+                  {/* Secondary Button */}
+                  {showSecondaryButton && (
+                    <button className="bg-white border border-[#d6d6d6] content-stretch flex gap-[6px] items-center justify-center overflow-clip px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:opacity-90 transition-opacity cursor-pointer" data-node-id="81:1500">
+                      <span className="font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#0d0d0d]">
+                        {secondaryButtonText}
+                      </span>
+                      <svg className="size-[16px] sm:size-[18px] md:size-[20px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                      </svg>
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {/* Image Gallery */}
+              {showGallery && (
+                <div className="content-stretch flex flex-wrap gap-[16px] sm:gap-[20px] md:gap-[32px] items-center justify-center w-full" data-node-id="81:1501">
+                  
+                  {/* Image 1 */}
+                  <div className="flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]" data-node-id="81:1502">
+                    <div className="w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]" data-node-id="81:1503">
+                      <div className="h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden" data-node-id="81:1504">
+                        <img 
+                          alt="Demo gallery image 1" 
+                          className="w-full h-full object-cover" 
+                          src={image1Url} 
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Image 2 */}
+                  <div className="flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]" data-node-id="81:1505">
+                    <div className="w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]" data-node-id="81:1506">
+                      <div className="h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden" data-node-id="81:1507">
+                        <img 
+                          alt="Demo gallery image 2" 
+                          className="w-full h-full object-cover" 
+                          src={image2Url} 
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Image 3 - Hidden on Mobile, Show on Tablet+ */}
+                  <div className="hidden sm:flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]" data-node-id="81:1508">
+                    <div className="w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]" data-node-id="81:1509">
+                      <div className="h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden" data-node-id="81:1510">
+                        <img 
+                          alt="Demo gallery image 3" 
+                          className="w-full h-full object-cover" 
+                          src={image3Url} 
+                        />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Image 4 - Hidden on Mobile and Tablet, Show on Desktop+ */}
+                  <div className="hidden md:flex flex-col items-center w-[256px]" data-node-id="81:1511">
+                    <div className="w-full h-[400px]" data-node-id="81:1512">
+                      <div className="h-full w-full rounded-[20px] overflow-hidden" data-node-id="81:1513">
+                        <img 
+                          alt="Demo gallery image 4" 
+                          className="w-full h-full object-cover" 
+                          src={image4Url} 
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      );
+    }
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const imgImage = "https://www.figma.com/api/mcp/asset/a9e3889f-b7d2-472d-8285-e29db4b54099";
+    const imgImage1 = "https://www.figma.com/api/mcp/asset/488dbdb1-a7e3-4ac8-980e-f0925c30f89c";
+    const imgImage2 = "https://www.figma.com/api/mcp/asset/2a72fb66-219c-4c09-b025-e8806b585272";
+    const imgImage3 = "https://www.figma.com/api/mcp/asset/5c6bddd2-c6e7-44cc-9606-3e8069c11598";
+    const imgIcon = "https://www.figma.com/api/mcp/asset/4cd752d4-d133-4a99-9c62-8e099b03946b";
+    export default function DemoSection({ heading = "Adapting and Thriving in a Changing World", description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.", primaryButtonText = "Get Started", secondaryButtonText = "Learn More", image1Url = imgImage, image2Url = imgImage1, image3Url = imgImage2, image4Url = imgImage3, showSecondaryButton = true, showGallery = true }) {
+        return /*#__PURE__*/ _jsx("div", {
+            className: "bg-white content-stretch flex flex-col items-center relative size-full",
+            "data-node-id": "81:117",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center justify-center relative w-full px-[16px] sm:px-[32px] md:px-[64px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px]",
+                "data-node-id": "81:1492",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center w-full",
+                    "data-node-id": "81:1493",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center w-full",
+                            "data-node-id": "81:1494",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center text-center w-full",
+                                    "data-node-id": "81:1495",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("h1", {
+                                            className: "font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[28px] sm:text-[40px] md:text-[56px] lg:text-[72px] leading-[36px] sm:leading-[48px] md:leading-[70px] lg:leading-[90px] tracking-[-0.56px] sm:tracking-[-0.8px] md:tracking-[-1.12px] lg:tracking-[-1.44px] text-[#0d0d0d] w-full",
+                                            "data-node-id": "81:1496",
+                                            children: heading
+                                        }),
+                                        /*#__PURE__*/ _jsx("p", {
+                                            className: "font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] w-full max-w-[300px] sm:max-w-[500px] md:max-w-[597px]",
+                                            "data-node-id": "81:1497",
+                                            children: description
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-wrap gap-[12px] sm:gap-[14px] md:gap-[16px] items-center justify-center w-full",
+                                    "data-node-id": "81:1498",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("button", {
+                                            className: "bg-[#3328bf] content-stretch flex gap-[6px] items-center justify-center overflow-clip px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:opacity-90 transition-opacity cursor-pointer",
+                                            "data-node-id": "81:1499",
+                                            children: /*#__PURE__*/ _jsx("span", {
+                                                className: "font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white",
+                                                children: primaryButtonText
+                                            })
+                                        }),
+                                        showSecondaryButton && /*#__PURE__*/ _jsxs("button", {
+                                            className: "bg-white border border-[#d6d6d6] content-stretch flex gap-[6px] items-center justify-center overflow-clip px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] hover:opacity-90 transition-opacity cursor-pointer",
+                                            "data-node-id": "81:1500",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("span", {
+                                                    className: "font-['Plus_Jakarta_Sans:Semibold',_sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#0d0d0d]",
+                                                    children: secondaryButtonText
+                                                }),
+                                                /*#__PURE__*/ _jsx("svg", {
+                                                    className: "size-[16px] sm:size-[18px] md:size-[20px]",
+                                                    viewBox: "0 0 24 24",
+                                                    fill: "none",
+                                                    stroke: "currentColor",
+                                                    strokeWidth: "2",
+                                                    children: /*#__PURE__*/ _jsx("path", {
+                                                        d: "M5 12h14M12 5l7 7-7 7"
+                                                    })
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                })
+                            ]
+                        }),
+                        showGallery && /*#__PURE__*/ _jsxs("div", {
+                            className: "content-stretch flex flex-wrap gap-[16px] sm:gap-[20px] md:gap-[32px] items-center justify-center w-full",
+                            "data-node-id": "81:1501",
+                            children: [
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]",
+                                    "data-node-id": "81:1502",
+                                    children: /*#__PURE__*/ _jsx("div", {
+                                        className: "w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]",
+                                        "data-node-id": "81:1503",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden",
+                                            "data-node-id": "81:1504",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "Demo gallery image 1",
+                                                className: "w-full h-full object-cover",
+                                                src: image1Url
+                                            })
+                                        })
+                                    })
+                                }),
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]",
+                                    "data-node-id": "81:1505",
+                                    children: /*#__PURE__*/ _jsx("div", {
+                                        className: "w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]",
+                                        "data-node-id": "81:1506",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden",
+                                            "data-node-id": "81:1507",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "Demo gallery image 2",
+                                                className: "w-full h-full object-cover",
+                                                src: image2Url
+                                            })
+                                        })
+                                    })
+                                }),
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "hidden sm:flex flex-col items-center w-full sm:w-[calc(50%-8px)] md:w-[256px]",
+                                    "data-node-id": "81:1508",
+                                    children: /*#__PURE__*/ _jsx("div", {
+                                        className: "w-full max-w-[256px] h-[300px] sm:h-[350px] md:h-[400px]",
+                                        "data-node-id": "81:1509",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-full w-full rounded-[16px] sm:rounded-[18px] md:rounded-[20px] overflow-hidden",
+                                            "data-node-id": "81:1510",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "Demo gallery image 3",
+                                                className: "w-full h-full object-cover",
+                                                src: image3Url
+                                            })
+                                        })
+                                    })
+                                }),
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "hidden md:flex flex-col items-center w-[256px]",
+                                    "data-node-id": "81:1511",
+                                    children: /*#__PURE__*/ _jsx("div", {
+                                        className: "w-full h-[400px]",
+                                        "data-node-id": "81:1512",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-full w-full rounded-[20px] overflow-hidden",
+                                            "data-node-id": "81:1513",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "Demo gallery image 4",
+                                                className: "w-full h-full object-cover",
+                                                src: image4Url
+                                            })
+                                        })
+                                    })
+                                })
+                            ]
+                        })
+                    ]
+                })
+            })
+        });
+    }
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

@@ -1,0 +1,140 @@
+uuid: 7e421719-b746-4e09-bde7-2d70af31fc61
+langcode: en
+status: false
+dependencies: {  }
+machineName: contact-us
+name: 'Contact Us'
+required: {  }
+props:
+  heading:
+    title: 'Form Heading'
+    type: string
+    examples:
+      - 'Contact Us'
+  address:
+    title: Address
+    type: string
+    examples:
+      - '403, Port Washington Road, Canada.'
+  messageHeading:
+    title: 'Message Heading'
+    type: string
+    examples:
+      - 'Send Us a Message'
+  messageDescription:
+    title: 'Message Description'
+    type: string
+    examples:
+      - "Whether you're seeking assistance with a product or service."
+  contactDetail:
+    title: 'Contact Detail Label'
+    type: string
+    examples:
+      - 'Contact Detail'
+  emailLabel:
+    title: 'Email Label'
+    type: string
+    examples:
+      - 'Email Address'
+slots: {  }
+js:
+  original: |
+    // Responsive, prop-driven, Figma-based Contact Us SDC
+    const img = "https://www.figma.com/api/mcp/asset/7e421719-b746-4e09-bde7-2d70af31fc61";
+    const img1 = "https://www.figma.com/api/mcp/asset/47533b1c-5e61-4225-89f7-3909cce1cf57";
+    const img2 = "https://www.figma.com/api/mcp/asset/870a27fb-01ea-4d52-a4b0-dfb38173db67";
+    const img3 = "https://www.figma.com/api/mcp/asset/2f44f23b-a972-43b7-a3e0-1a2c21d5c355";
+    const Component = ({
+      heading = "Contact Us",
+      address = "403, Port Washington Road, Canada.",
+      messageHeading = "Send Us a Message",
+      messageDescription = "Whether you're seeking assistance with a product or service.",
+      contactDetail = "Contact Detail",
+      emailLabel = "Email Address",
+    }) => {
+      return (
+        <div data-node-id="22:26" className="bg-white flex flex-col items-center w-full">
+          <div data-node-id="22:1676" className="flex flex-col items-center justify-center w-full max-w-[1440px]">
+            <div data-node-id="22:1677" className="bg-white flex flex-col md:flex-row gap-[32px] items-center justify-center px-[16px] sm:px-[40px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] w-full">
+              {/* Form */}
+              <div data-node-id="22:1678" className="flex-1 flex flex-col gap-[32px] items-start">
+                <div data-node-id="22:1679" className="flex flex-col gap-[20px] items-center">
+                  {/* Name Field */}
+                  <div className="flex flex-col gap-[8px] items-start w-full max-w-[544px]">
+                    <p className="font-normal text-[#0d0d0d] text-[16px] leading-[24px]">Full Name</p>
+                    <div className="bg-white border border-[#d6d6d6] flex flex-col h-[48px] items-start justify-center px-[12px] rounded-[8px] w-full">
+                      <p className="font-normal text-[#808080] text-[14px] leading-[20px]">Your name</p>
+                    </div>
+                  </div>
+                  {/* Email Field */}
+                  <div className="flex flex-col gap-[8px] items-start w-full max-w-[544px]">
+                    <p className="font-normal text-[#0d0d0d] text-[16px] leading-[24px]">Email</p>
+                    <div className="bg-white border border-[#d6d6d6] flex flex-col h-[48px] items-start justify-center px-[12px] rounded-[8px] w-full">
+                      <p className="font-normal text-[#808080] text-[14px] leading-[20px]">Enter your email</p>
+                    </div>
+                  </div>
+                  {/* Message Field */}
+                  <div className="flex flex-col gap-[8px] items-start w-full max-w-[544px]">
+                    <p className="font-normal text-[#0d0d0d] text-[16px] leading-[24px]">Your Message</p>
+                    <div className="bg-white border border-[#d6d6d6] flex flex-col h-[120px] items-start px-[12px] rounded-[8px] w-full">
+                      <p className="font-normal text-[#808080] text-[14px] leading-[20px]">Write here...</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="bg-[#3328bf] flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer hover:opacity-90 transition-opacity">
+                  <p className="font-semibold text-white text-[16px] leading-[24px]">Send Message</p>
+                  <div className="relative size-[20px]">
+                    <img alt="" className="block max-w-none w-full h-full" src={img} />
+                  </div>
+                </div>
+              </div>
+              {/* Info Panel */}
+              <div data-node-id="22:1693" className="flex-1 flex flex-col gap-[48px] items-start">
+                <div className="flex flex-col gap-[24px] items-start">
+                  <div className="flex flex-col font-medium text-[#0d0d0d] text-[28px] sm:text-[36px] md:text-[48px] leading-[36px] sm:leading-[48px] md:leading-[60px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px]">
+                    <p>{heading}</p>
+                  </div>
+                  <div className="border-b border-[#d6d6d6] flex gap-[12px] items-start pb-[32px] w-full max-w-[544px]">
+                    <div className="relative size-[30px]">
+                      <img alt="" className="block max-w-none w-full h-full" src={img1} />
+                    </div>
+                    <div className="flex flex-col gap-[8px] items-start">
+                      <p className="font-medium text-[#0d0d0d] text-[18px] leading-[28px]">Address</p>
+                      <p className="font-normal text-[#808080] text-[16px] leading-[24px]">{address}</p>
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-col gap-[24px] items-start">
+                  <div className="flex flex-col gap-[8px] items-start">
+                    <div className="font-medium text-[#0d0d0d] text-[24px] leading-[32px]">
+                      <p>{messageHeading}</p>
+                    </div>
+                    <p className="font-normal text-[#808080] text-[16px] leading-[24px]">{messageDescription}</p>
+                  </div>
+                  <div className="flex flex-col gap-[20px] items-start">
+                    <div className="flex gap-[12px] items-start">
+                      <div className="relative size-[30px]">
+                        <img alt="" className="block max-w-none w-full h-full" src={img2} />
+                      </div>
+                      <p className="font-medium text-[#0d0d0d] text-[18px] leading-[28px]">{contactDetail}</p>
+                    </div>
+                    <div className="flex gap-[12px] items-start">
+                      <div className="relative size-[30px]">
+                        <img alt="" className="block max-w-none w-full h-full" src={img3} />
+                      </div>
+                      <p className="font-medium text-[#0d0d0d] text-[18px] leading-[28px]">{emailLabel}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+    export default Component;
+  compiled: ''
+css:
+  original: ''
+  compiled: ''
+dataDependencies: {  }

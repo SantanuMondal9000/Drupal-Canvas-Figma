@@ -1,0 +1,94 @@
+{#
+/**
+ * @file
+ * Template for the Navbar component.
+ *
+ * Available variables:
+ * - logo_image: Logo image object with src and alt
+ * - menu_items: Array of menu items from Drupal menu
+ * - dark_mode: Boolean for dark mode styling
+ */
+#}
+<nav class="navbar" data-component="navbar">
+  <div class="navbar__container">
+    {# Logo #}
+    {% if logo_image %}
+      <div class="navbar__logo">
+        <a href="/" class="navbar__logo-link">
+          <img 
+            src="{{ logo_image.src }}" 
+            alt="{{ logo_image.alt|default('Site Logo') }}" 
+            class="navbar__logo-image"
+            width="{{ logo_image.width|default('117') }}"
+            height="{{ logo_image.height|default('32') }}"
+          />
+        </a>
+      </div>
+    {% endif %}
+
+    {# Navigation Links #}
+    {% if menu_items %}
+      <div class="navbar__links">
+        {% for item in menu_items %}
+          <div class="navbar__link-container {% if item.is_active %}navbar__link-container--active{% endif %}">
+            <a href="{{ item.url }}" class="navbar__link">
+              <span class="navbar__link-text">{{ item.title }}</span>
+              {% if item.has_children %}
+                <span class="navbar__link-icon">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              {% endif %}
+            </a>
+            
+            {# Dropdown for child items #}
+            {% if item.children %}
+              <div class="navbar__dropdown">
+                {% for child in item.children %}
+                  <a href="{{ child.url }}" class="navbar__dropdown-item">
+                    {{ child.title }}
+                  </a>
+                {% endfor %}
+              </div>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    {# Mobile Menu Toggle #}
+    <button class="navbar__mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="navbar__mobile-toggle-icon"></span>
+      <span class="navbar__mobile-toggle-icon"></span>
+      <span class="navbar__mobile-toggle-icon"></span>
+    </button>
+  </div>
+
+  {# Mobile Menu #}
+  <div class="navbar__mobile-menu" hidden>
+    {% if menu_items %}
+      {% for item in menu_items %}
+        <div class="navbar__mobile-item">
+          <a href="{{ item.url }}" class="navbar__mobile-link">
+            {{ item.title }}
+          </a>
+          {% if item.children %}
+            <button class="navbar__mobile-submenu-toggle" aria-label="Toggle submenu">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </button>
+            <div class="navbar__mobile-submenu" hidden>
+              {% for child in item.children %}
+                <a href="{{ child.url }}" class="navbar__mobile-submenu-link">
+                  {{ child.title }}
+                </a>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+</nav>

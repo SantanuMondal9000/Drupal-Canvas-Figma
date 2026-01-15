@@ -1,0 +1,21 @@
+uuid: e78a697c-2775-4c78-9a8d-37f4fd70ef3a
+langcode: en
+status: true
+dependencies: {  }
+name: Menus
+configEntityTypeId: component
+weight: 0
+items:
+  - block.system_menu_block.account
+  - block.system_menu_block.admin
+  - block.system_menu_block.content
+  - block.system_menu_block.footer
+  - block.system_menu_block.main
+  - block.system_menu_block.navigation-user-links
+  - block.system_menu_block.starshot-demo-about
+  - block.system_menu_block.starshot-demo-main
+  - block.system_menu_block.starshot-demo-policy
+  - block.system_menu_block.starshot-demo-social-media
+  - block.system_menu_block.starshot-demo-user
+  - block.system_menu_block.tools
+  - block.system_menu_block.welcome

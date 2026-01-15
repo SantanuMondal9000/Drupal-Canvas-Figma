@@ -1,0 +1,42 @@
+uuid: 82a11e6a-3b4a-432a-8a04-79301fa5bd19
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - starshot_demo
+active_version: 8c89dd2db2e6f227
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        breakpoint_display:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: both
+          expression: ℹ︎list_string␟value
+    fallback_metadata:
+      slot_definitions:
+        column_one:
+          title: 'Column one'
+          description: 'First column slot.'
+          examples:
+            - Slot
+        column_two:
+          title: 'Column two'
+          description: 'Second column slot.'
+          examples:
+            - Slot
+label: 'Header Panel'
+id: sdc.starshot_demo.starshot-header-panel
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-header-panel'
+category: Atoms

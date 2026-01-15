@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Table Component - Canvas Design</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="components/pricing-table/pricing-table.css">
+</head>
+<body>
+  <div class="demo-info">
+    <strong>Pricing Table Component Demo</strong> - Responsive and production-ready
+  </div>
+
+  <div class="pricing-table-container" data-component="pricing-table">
+    <div class="pricing-table-header">
+      <div class="pricing-table-title-wrapper">
+        <p class="pricing-table-label">Pricing Table</p>
+        <h1 class="pricing-table-title">Our Range of Service Level Options</h1>
+      </div>
+      <p class="pricing-table-subtitle">Ideal for individuals and small businesses, our Basic Service Level offers essential support and features at an affordable price. Enjoy reliable access to our core services.</p>
+    </div>
+
+    <div class="pricing-table-plans">
+      <!-- Free Plan -->
+      <div class="pricing-plan" data-plan="free-plan">
+        <div class="pricing-plan-header">
+          <div class="pricing-plan-price">
+            <span class="pricing-plan-amount">$0</span>
+            <span class="pricing-plan-frequency">/ month</span>
+          </div>
+          <h2 class="pricing-plan-name">Free Plan</h2>
+          <p class="pricing-plan-description">Access to basic features without any subscription fee.</p>
+        </div>
+
+        <div class="pricing-plan-features">
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Limited Features</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Basic Support</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Trial for Premium Features</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Community Access</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">No Commitment</span>
+          </div>
+        </div>
+
+        <button class="pricing-plan-cta" onclick="alert('Get Started with Free Plan')">
+          Get Started
+        </button>
+      </div>
+
+      <!-- Exclusive Plan -->
+      <div class="pricing-plan" data-plan="exclusive-plan">
+        <div class="pricing-plan-header">
+          <div class="pricing-plan-price">
+            <span class="pricing-plan-amount">$20</span>
+            <span class="pricing-plan-frequency">/ month</span>
+          </div>
+          <h2 class="pricing-plan-name">Exclusive Plan</h2>
+          <p class="pricing-plan-description">Access to the full suite of advanced functionalities.</p>
+        </div>
+
+        <div class="pricing-plan-features">
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Premium Features</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Custom Integrations</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Personalised Onboarding</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Dedicated Account Manager</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Higher API Limits</span>
+          </div>
+        </div>
+
+        <button class="pricing-plan-cta" onclick="alert('Get Started with Exclusive Plan')">
+          Get Started
+        </button>
+      </div>
+
+      <!-- Platinum Plan -->
+      <div class="pricing-plan" data-plan="platinum-plan">
+        <div class="pricing-plan-header">
+          <div class="pricing-plan-price">
+            <span class="pricing-plan-amount">$30</span>
+            <span class="pricing-plan-frequency">/ month</span>
+          </div>
+          <h2 class="pricing-plan-name">Platinum Plan</h2>
+          <p class="pricing-plan-description">Access to the full suite of advanced features and functionalities.</p>
+        </div>
+
+        <div class="pricing-plan-features">
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Unlimited Usage</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Exclusive Content</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Custom Reports and Analytics</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">Priority Support</span>
+          </div>
+          <div class="pricing-plan-feature">
+            <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+            </svg>
+            <span class="pricing-plan-feature-text">VIP Community Access</span>
+          </div>
+        </div>
+
+        <button class="pricing-plan-cta" onclick="alert('Get Started with Platinum Plan')">
+          Get Started
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

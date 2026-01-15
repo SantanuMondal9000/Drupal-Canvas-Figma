@@ -1,0 +1,23 @@
+uuid: 92f4f5dd-6f1e-4138-b761-d765286210b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.test.field_canvas_testing
+    - paragraphs.paragraphs_type.test
+id: paragraph.test.default
+targetEntityType: paragraph
+bundle: test
+mode: default
+content:
+  field_canvas_testing:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

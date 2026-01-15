@@ -1,0 +1,10 @@
+uuid: cd0ceaab-3d16-405b-9228-8acfb8c65446
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: p0Xmtt8DXCK7YDyQCjx9e34PXU7oZopObzexorM4geo
+id: advertising
+label: 'Advertising and Marketing'
+description: ''
+weight: 0

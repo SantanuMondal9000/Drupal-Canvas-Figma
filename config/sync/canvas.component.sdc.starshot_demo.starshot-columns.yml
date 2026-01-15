@@ -1,0 +1,74 @@
+uuid: 175383ad-fbd7-4437-a1ff-e13db55601ba
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - starshot_demo
+active_version: f4bdabd9a202c310
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        cols:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: one
+          expression: ℹ︎list_string␟value
+        gap:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: medium
+          expression: ℹ︎list_string␟value
+        alignment:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: none
+          expression: ℹ︎list_string␟value
+    fallback_metadata:
+      slot_definitions:
+        column_one:
+          title: 'Column one'
+          description: 'First column slot.'
+          examples:
+            - 'Column one'
+        column_two:
+          title: 'Column two'
+          description: 'Second column slot.'
+          examples:
+            - 'Column two'
+        column_three:
+          title: 'Column three'
+          description: 'Third column slot.'
+          examples:
+            - 'Column three'
+        column_four:
+          title: 'Column four'
+          description: 'Fourth column slot.'
+          examples:
+            - 'Column four'
+label: Columns
+id: sdc.starshot_demo.starshot-columns
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-columns'
+category: Base

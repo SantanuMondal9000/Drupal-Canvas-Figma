@@ -1,0 +1,109 @@
+{#
+  Template: Services Overview (services-overview)
+  Available variables:
+  - section_label: Small label text
+  - heading: Main headline
+  - cardN_image: Image object with .src, .alt, .width, .height
+  - cardN_title, cardN_description
+#}
+<div class="services-overview" data-name="Services" data-node-id="83:2976">
+  <div class="services-overview__container" data-name="Main Container" data-node-id="83:2977">
+    <div class="services-overview__header" data-name="Header Container" data-node-id="83:2978">
+      {% if section_label %}
+        <div class="services-overview__label">{{ section_label }}</div>
+      {% endif %}
+      {% if heading %}
+        <h2 class="services-overview__heading">{{ heading }}</h2>
+      {% endif %}
+    </div>
+
+    <div class="services-overview__content" data-name="Content Container" data-node-id="83:2981">
+      {# Card 1 #}
+      <div class="services-overview__card" data-name="Card Container" data-node-id="83:2982">
+        {% if card1_image %}
+          {% set image_url_1 = null %}
+          {% if card1_image.src is defined %}
+            {% if '://' in card1_image.src %}
+              {% set image_url_1 = card1_image.src %}
+            {% else %}
+              {% set image_url_1 = file_url(card1_image.src) %}
+            {% endif %}
+          {% elseif card1_image.uri is defined %}
+            {% set image_url_1 = file_url(card1_image.uri) %}
+          {% endif %}
+          {% if image_url_1 %}
+          <div class="services-overview__card-image">
+            <img src="{{ image_url_1 }}" alt="{{ card1_image.alt }}" {% if card1_image.width %}width="{{ card1_image.width }}"{% endif %} {% if card1_image.height %}height="{{ card1_image.height }}"{% endif %} loading="lazy" />
+          </div>
+          {% endif %}
+        {% endif %}
+        <div class="services-overview__card-content">
+          {% if card1_title %}
+            <div class="services-overview__card-title">{{ card1_title }}</div>
+          {% endif %}
+          {% if card1_description %}
+            <div class="services-overview__card-description">{{ card1_description }}</div>
+          {% endif %}
+        </div>
+      </div>
+
+      {# Card 2 #}
+      <div class="services-overview__card" data-name="Card Container" data-node-id="83:2987">
+        {% if card2_image %}
+          {% set image_url_2 = null %}
+          {% if card2_image.src is defined %}
+            {% if '://' in card2_image.src %}
+              {% set image_url_2 = card2_image.src %}
+            {% else %}
+              {% set image_url_2 = file_url(card2_image.src) %}
+            {% endif %}
+          {% elseif card2_image.uri is defined %}
+            {% set image_url_2 = file_url(card2_image.uri) %}
+          {% endif %}
+          {% if image_url_2 %}
+          <div class="services-overview__card-image">
+            <img src="{{ image_url_2 }}" alt="{{ card2_image.alt }}" {% if card2_image.width %}width="{{ card2_image.width }}"{% endif %} {% if card2_image.height %}height="{{ card2_image.height }}"{% endif %} loading="lazy" />
+          </div>
+          {% endif %}
+        {% endif %}
+        <div class="services-overview__card-content">
+          {% if card2_title %}
+            <div class="services-overview__card-title">{{ card2_title }}</div>
+          {% endif %}
+          {% if card2_description %}
+            <div class="services-overview__card-description">{{ card2_description }}</div>
+          {% endif %}
+        </div>
+      </div>
+
+      {# Card 3 #}
+      <div class="services-overview__card" data-name="Card Container" data-node-id="83:2992">
+        {% if card3_image %}
+          {% set image_url_3 = null %}
+          {% if card3_image.src is defined %}
+            {% if '://' in card3_image.src %}
+              {% set image_url_3 = card3_image.src %}
+            {% else %}
+              {% set image_url_3 = file_url(card3_image.src) %}
+            {% endif %}
+          {% elseif card3_image.uri is defined %}
+            {% set image_url_3 = file_url(card3_image.uri) %}
+          {% endif %}
+          {% if image_url_3 %}
+          <div class="services-overview__card-image">
+            <img src="{{ image_url_3 }}" alt="{{ card3_image.alt }}" {% if card3_image.width %}width="{{ card3_image.width }}"{% endif %} {% if card3_image.height %}height="{{ card3_image.height }}"{% endif %} loading="lazy" />
+          </div>
+          {% endif %}
+        {% endif %}
+        <div class="services-overview__card-content">
+          {% if card3_title %}
+            <div class="services-overview__card-title">{{ card3_title }}</div>
+          {% endif %}
+          {% if card3_description %}
+            <div class="services-overview__card-description">{{ card3_description }}</div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,31 @@
+uuid: 567ae8c3-b2f9-44d6-821b-e64aefa1ae99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_test
+    - node.type.page
+    - paragraphs.paragraphs_type.test
+  module:
+    - entity_reference_revisions
+id: node.page.field_test
+field_name: field_test
+entity_type: node
+bundle: page
+label: Test
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      test: test
+    negate: 0
+    target_bundles_drag_drop:
+      test:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

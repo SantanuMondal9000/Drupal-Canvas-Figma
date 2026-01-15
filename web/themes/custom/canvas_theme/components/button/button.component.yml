@@ -1,0 +1,103 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Button
+status: stable
+group: Content
+description: Customizable button with multiple style variants, sizes, and icon options.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/button
+props:
+  type: object
+  required:
+    - button_text
+  properties:
+    button_text:
+      type: string
+      title: Button Text
+      description: Text displayed on the button
+      examples:
+        - Get Started
+        - Learn More
+        - Submit
+    
+    button_url:
+      type: string
+      title: Button URL
+      description: Link URL for the button
+      examples:
+        - /get-started
+        - https://example.com
+        - '#contact'
+    
+    button_type:
+      type: string
+      title: Button Type
+      description: Visual style of the button
+      enum:
+        - primary
+        - secondary
+        - ghost
+        - text-only
+      examples:
+        - primary
+    
+    button_size:
+      type: string
+      title: Button Size
+      description: Size of the button
+      enum:
+        - small
+        - medium
+        - large
+      examples:
+        - large
+    
+    background_theme:
+      type: string
+      title: Background Theme
+      description: Button color theme based on background
+      enum:
+        - light
+        - dark
+      examples:
+        - light
+    
+    icon_left:
+      type: string
+      title: Icon Left
+      description: Show icon on the left side
+      enum:
+        - show
+        - hide
+      examples:
+        - hide
+    
+    icon_right:
+      type: string
+      title: Icon Right
+      description: Show icon on the right side
+      enum:
+        - show
+        - hide
+      examples:
+        - hide
+    
+    icon_only:
+      type: string
+      title: Icon Only
+      description: Show only icon without text
+      enum:
+        - yes
+        - no
+      examples:
+        - no
+    
+    disabled:
+      type: string
+      title: Disabled State
+      description: Make button disabled
+      enum:
+        - yes
+        - no
+      examples:
+        - no

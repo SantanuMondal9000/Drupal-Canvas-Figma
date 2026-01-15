@@ -1,0 +1,171 @@
+uuid: cc20c972-049f-43e7-a95e-a1df06214e60
+langcode: en
+status: false
+dependencies: {  }
+machineName: contact-form-all-inputs
+name: 'Contact Form (All Input Types)'
+required: {  }
+props:
+  heading:
+    title: 'Form Heading'
+    type: string
+    examples:
+      - 'Contact Us'
+  description:
+    title: 'Form Description'
+    type: string
+    examples:
+      - 'Call us at Phone Number during our business hours.'
+  name:
+    title: Name
+    type: string
+    examples:
+      - 'John Trangely'
+  email:
+    title: Email
+    type: string
+    examples:
+      - hello@nrs.com
+  message:
+    title: Message
+    type: string
+    examples:
+      - 'Write to here...'
+  subscribe:
+    title: 'Subscribe to newsletter'
+    type: boolean
+    examples:
+      - true
+  contactMethod:
+    title: 'Preferred Contact Method'
+    type: string
+    examples:
+      - Email
+  age:
+    title: 'Your Age'
+    type: integer
+    examples:
+      - 30
+  agreeTerms:
+    title: 'Agree to Terms'
+    type: boolean
+    examples:
+      - false
+  gender:
+    title: Gender
+    type: string
+    examples:
+      - Male
+  appointmentDate:
+    title: 'Appointment Date'
+    type: string
+    examples:
+      - '2025-12-23'
+  resume:
+    title: 'Upload Resume'
+    type: string
+    examples:
+      - ''
+slots: {  }
+js:
+  original: |
+    // Responsive Contact Form with all input types
+    const ContactForm = ({
+      heading = "Contact Us",
+      description = "Call us at Phone Number during our business hours.",
+      name = "John Trangely",
+      email = "hello@nrs.com",
+      message = "Write to here...",
+      subscribe = true,
+      contactMethod = "Email",
+      age = 30,
+      agreeTerms = false,
+      gender = "Male",
+      appointmentDate = "2025-12-23",
+      resume = ""
+    }) => {
+      return (
+        <div data-node-id="27:2371" className="bg-white content-stretch flex flex-col items-center relative size-full">
+          <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full max-w-[1440px]">
+            <div className="content-stretch flex flex-col h-auto items-start justify-center px-[16px] sm:px-[40px] md:px-[160px] py-[40px] sm:py-[60px] md:py-[100px] relative shrink-0 w-full">
+              <div className="bg-[#f9f9fb] content-stretch flex flex-col gap-[32px] items-center justify-center px-[24px] py-[40px] relative rounded-[20px] shrink-0 w-full max-w-[430px] mx-auto">
+                <div className="content-stretch flex flex-col gap-[12px] items-start justify-center relative shrink-0 w-full">
+                  <h2 className="font-['Plus_Jakarta_Sans:Medium',_sans-serif] font-medium leading-[60px] text-[#0d0d0d] text-[36px] sm:text-[42px] md:text-[48px] tracking-[-0.96px]">{heading}</h2>
+                  <p className="font-['Plus_Jakarta_Sans:Regular',_sans-serif] font-normal leading-[24px] text-[#808080] text-[16px]">{description}</p>
+                </div>
+                <form className="content-stretch flex flex-col gap-[24px] items-center justify-center relative shrink-0 w-full" onSubmit={e => e.preventDefault()}>
+                  {/* Name */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Your Name</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="text" name="name" defaultValue={name} />
+                  </div>
+                  {/* Email */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Your Email</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="email" name="email" defaultValue={email} />
+                  </div>
+                  {/* Message */}
+                  <div className="flex flex-col gap-[12px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Message</label>
+                    <textarea className="bg-white border-b-2 border-[#3328bf] h-24 px-2 w-full" name="message" defaultValue={message}></textarea>
+                  </div>
+                  {/* Subscribe (checkbox) */}
+                  <div className="flex items-center gap-2 w-full">
+                    <input type="checkbox" name="subscribe" defaultChecked={subscribe} />
+                    <label className="text-[15px]">Subscribe to newsletter</label>
+                  </div>
+                  {/* Contact Method (select) */}
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Preferred Contact Method</label>
+                    <select className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" name="contactMethod" defaultValue={contactMethod}>
+                      <option>Email</option>
+                      <option>Phone</option>
+                      <option>Mail</option>
+                    </select>
+                  </div>
+                  {/* Age (number) */}
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Your Age</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="number" name="age" defaultValue={age} min="0" max="120" />
+                  </div>
+                  {/* Agree to Terms (boolean/checkbox) */}
+                  <div className="flex items-center gap-2 w-full">
+                    <input type="checkbox" name="agreeTerms" defaultChecked={agreeTerms} />
+                    <label className="text-[15px]">Agree to Terms</label>
+                  </div>
+                  {/* Gender (radio) */}
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Gender</label>
+                    <div className="flex gap-4">
+                      <label><input type="radio" name="gender" value="Male" defaultChecked={gender === 'Male'} /> Male</label>
+                      <label><input type="radio" name="gender" value="Female" defaultChecked={gender === 'Female'} /> Female</label>
+                      <label><input type="radio" name="gender" value="Other" defaultChecked={gender === 'Other'} /> Other</label>
+                    </div>
+                  </div>
+                  {/* Appointment Date (date) */}
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Appointment Date</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="date" name="appointmentDate" defaultValue={appointmentDate} />
+                  </div>
+                  {/* Resume (file) */}
+                  <div className="flex flex-col gap-[8px] items-start w-full">
+                    <label className="text-[#808080] text-[16px]">Upload Resume</label>
+                    <input className="bg-white border-b border-[#d6d6d6] h-10 px-2 w-full" type="file" name="resume" />
+                  </div>
+                  {/* Submit Button */}
+                  <button className="bg-[#3328bf] text-white px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] w-full hover:opacity-90 transition-opacity" type="submit">
+                    Send Message
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+    export default ContactForm;
+  compiled: ''
+css:
+  original: ''
+  compiled: ''
+dataDependencies: {  }

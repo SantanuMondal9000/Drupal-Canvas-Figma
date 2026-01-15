@@ -1,0 +1,11 @@
+uuid: 16cf51c1-e27c-4e4b-8b04-11300c0e944b
+langcode: en
+status: true
+dependencies: {  }
+name: Base
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.starshot_demo.starshot-columns
+  - sdc.starshot_demo.starshot-container
+  - sdc.starshot_demo.starshot-grid

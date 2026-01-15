@@ -1,0 +1,13 @@
+uuid: dafacab6-12b9-4d37-abd1-7a5117870813
+langcode: en
+status: true
+dependencies: {  }
+name: Atoms
+configEntityTypeId: component
+weight: 0
+items:
+  - sdc.starshot_demo.starshot-button
+  - sdc.starshot_demo.starshot-header-panel
+  - sdc.starshot_demo.starshot-heading
+  - sdc.starshot_demo.starshot-image
+  - sdc.starshot_demo.starshot-paragraph

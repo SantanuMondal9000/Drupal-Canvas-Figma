@@ -1,0 +1,333 @@
+uuid: 2b1e4c7a-9d2e-4b8a-8c7a-2b1e4c7a9d2e
+langcode: en
+status: true
+dependencies: {  }
+machineName: contact_us
+name: 'Contact Us'
+required: {  }
+props:
+  mainHeading:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Contact Us'
+  address:
+    title: Address
+    type: string
+    examples:
+      - '403, Port Washington Road, Canada.'
+  messageHeading:
+    title: 'Message Heading'
+    type: string
+    examples:
+      - 'Send Us a Message'
+  messageDescription:
+    title: 'Message Description'
+    type: string
+    examples:
+      - "Whether you're seeking assistance with a product or service."
+  contactDetailLabel:
+    title: 'Contact Detail Label'
+    type: string
+    examples:
+      - 'Contact Detail'
+  emailDetailLabel:
+    title: 'Email Detail Label'
+    type: string
+    examples:
+      - 'Email Address'
+slots: {  }
+js:
+  original: |
+    const img = "https://www.figma.com/api/mcp/asset/3636b58c-67d5-4cfe-a707-89291244ed47";
+    const img1 = "https://www.figma.com/api/mcp/asset/43b0f7a6-42bb-49e2-aba6-7e37f1f50b05";
+    const img2 = "https://www.figma.com/api/mcp/asset/abcd9a6f-5dc9-475d-9a40-6b1342b475e5";
+    const img3 = "https://www.figma.com/api/mcp/asset/c61a8906-81bf-4909-b367-e9acd4718827";
+
+    const ContactUs = ({
+      heading = "Contact Us",
+      address = "403, Port Washington Road, Canada.",
+      messageHeading = "Send Us a Message",
+      messageDescription = "Whether you're seeking assistance with a product or service.",
+      contactDetail = "Contact Detail",
+      emailDetail = "Email Address"
+    }) => (
+      <div className="bg-white flex flex-col items-center w-full" data-name="contact us" data-node-id="22:26">
+        <div className="flex flex-col items-center justify-center w-full max-w-[1440px]">
+          <div className="bg-white flex gap-8 items-center justify-center px-40 py-24 w-full">
+            {/* Form Section */}
+            <div className="flex-1 flex flex-col gap-8 items-start min-w-0">
+              <div className="flex flex-col gap-5 items-center w-full">
+                {/* Name Field */}
+                <div className="flex flex-col gap-2 items-start w-full max-w-[544px]">
+                  <p className="font-sans font-normal leading-6 text-[#0d0d0d] text-base">Full Name</p>
+                  <div className="bg-white border border-[#d6d6d6] flex flex-col h-12 justify-center px-3 rounded-md w-full">
+                    <p className="font-sans font-normal leading-5 text-[#808080] text-sm">Your name</p>
+                  </div>
+                </div>
+                {/* Email Field */}
+                <div className="flex flex-col gap-2 items-start w-full max-w-[544px]">
+                  <p className="font-sans font-normal leading-6 text-[#0d0d0d] text-base">Email</p>
+                  <div className="bg-white border border-[#d6d6d6] flex flex-col h-12 justify-center px-3 rounded-md w-full">
+                    <p className="font-sans font-normal leading-5 text-[#808080] text-sm">Enter your email</p>
+                  </div>
+                </div>
+                {/* Message Field */}
+                <div className="flex flex-col gap-2 items-start w-full max-w-[544px]">
+                  <p className="font-sans font-normal leading-6 text-[#0d0d0d] text-base">Your Message</p>
+                  <div className="bg-white border border-[#d6d6d6] flex flex-col h-30 p-3 rounded-md w-full">
+                    <p className="font-sans font-normal leading-5 text-[#808080] text-sm">Write here...</p>
+                  </div>
+                </div>
+              </div>
+              {/* Send Button */}
+              <div className="bg-[#3328bf] flex gap-1.5 items-center justify-center px-4 py-2.5 rounded-lg shadow-sm">
+                <p className="font-sans font-semibold leading-6 text-white text-base">Send Message</p>
+                <div className="relative w-5 h-5">
+                  <img alt="" className="block w-full h-full" src={img} />
+                </div>
+              </div>
+            </div>
+            {/* Info Section */}
+            <div className="flex-1 flex flex-col gap-12 items-start min-w-0">
+              <div className="flex flex-col gap-6 items-start">
+                <div className="flex flex-col font-medium justify-center text-[#0d0d0d] text-[48px] tracking-[-0.96px] whitespace-nowrap">
+                  <p className="leading-[60px]">{heading}</p>
+                </div>
+                <div className="border-b border-[#d6d6d6] flex gap-3 items-start pb-8 w-full max-w-[544px]">
+                  <div className="relative w-[30px] h-[30px]">
+                    <img alt="" className="block w-full h-full" src={img1} />
+                  </div>
+                  <div className="flex flex-col gap-2 items-start">
+                    <p className="font-medium text-lg text-[#0d0d0d]">Address</p>
+                    <p className="font-normal text-base text-[#808080]">{address}</p>
+                  </div>
+                </div>
+              </div>
+              <div className="flex flex-col gap-6 items-start">
+                <div className="flex flex-col">
+                  <p className="font-medium text-2xl text-[#0d0d0d]">{messageHeading}</p>
+                  <p className="font-normal text-base text-[#808080]">{messageDescription}</p>
+                </div>
+                <div className="flex flex-col gap-5 items-start">
+                  <div className="flex gap-3 items-start">
+                    <div className="relative w-[30px] h-[30px]">
+                      <img alt="" className="block w-full h-full" src={img2} />
+                    </div>
+                    <p className="font-medium text-lg text-[#0d0d0d]">{contactDetail}</p>
+                  </div>
+                  <div className="flex gap-3 items-start">
+                    <div className="relative w-[30px] h-[30px]">
+                      <img alt="" className="block w-full h-full" src={img3} />
+                    </div>
+                    <p className="font-medium text-lg text-[#0d0d0d]">{emailDetail}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+
+    export default ContactUs;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const img = "https://www.figma.com/api/mcp/asset/3636b58c-67d5-4cfe-a707-89291244ed47";
+    const img1 = "https://www.figma.com/api/mcp/asset/43b0f7a6-42bb-49e2-aba6-7e37f1f50b05";
+    const img2 = "https://www.figma.com/api/mcp/asset/abcd9a6f-5dc9-475d-9a40-6b1342b475e5";
+    const img3 = "https://www.figma.com/api/mcp/asset/c61a8906-81bf-4909-b367-e9acd4718827";
+    const ContactUs = ({ heading = "Contact Us", address = "403, Port Washington Road, Canada.", messageHeading = "Send Us a Message", messageDescription = "Whether you're seeking assistance with a product or service.", contactDetail = "Contact Detail", emailDetail = "Email Address" })=>/*#__PURE__*/ _jsx("div", {
+            className: "bg-white flex flex-col items-center w-full",
+            "data-name": "contact us",
+            "data-node-id": "22:26",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "flex flex-col items-center justify-center w-full max-w-[1440px]",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "bg-white flex gap-8 items-center justify-center px-40 py-24 w-full",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "flex-1 flex flex-col gap-8 items-start min-w-0",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "flex flex-col gap-5 items-center w-full",
+                                    children: [
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-2 items-start w-full max-w-[544px]",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-sans font-normal leading-6 text-[#0d0d0d] text-base",
+                                                    children: "Full Name"
+                                                }),
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "bg-white border border-[#d6d6d6] flex flex-col h-12 justify-center px-3 rounded-md w-full",
+                                                    children: /*#__PURE__*/ _jsx("p", {
+                                                        className: "font-sans font-normal leading-5 text-[#808080] text-sm",
+                                                        children: "Your name"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-2 items-start w-full max-w-[544px]",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-sans font-normal leading-6 text-[#0d0d0d] text-base",
+                                                    children: "Email"
+                                                }),
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "bg-white border border-[#d6d6d6] flex flex-col h-12 justify-center px-3 rounded-md w-full",
+                                                    children: /*#__PURE__*/ _jsx("p", {
+                                                        className: "font-sans font-normal leading-5 text-[#808080] text-sm",
+                                                        children: "Enter your email"
+                                                    })
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-2 items-start w-full max-w-[544px]",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-sans font-normal leading-6 text-[#0d0d0d] text-base",
+                                                    children: "Your Message"
+                                                }),
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "bg-white border border-[#d6d6d6] flex flex-col h-30 p-3 rounded-md w-full",
+                                                    children: /*#__PURE__*/ _jsx("p", {
+                                                        className: "font-sans font-normal leading-5 text-[#808080] text-sm",
+                                                        children: "Write here..."
+                                                    })
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "bg-[#3328bf] flex gap-1.5 items-center justify-center px-4 py-2.5 rounded-lg shadow-sm",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("p", {
+                                            className: "font-sans font-semibold leading-6 text-white text-base",
+                                            children: "Send Message"
+                                        }),
+                                        /*#__PURE__*/ _jsx("div", {
+                                            className: "relative w-5 h-5",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "block w-full h-full",
+                                                src: img
+                                            })
+                                        })
+                                    ]
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "flex-1 flex flex-col gap-12 items-start min-w-0",
+                            children: [
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "flex flex-col gap-6 items-start",
+                                    children: [
+                                        /*#__PURE__*/ _jsx("div", {
+                                            className: "flex flex-col font-medium justify-center text-[#0d0d0d] text-[48px] tracking-[-0.96px] whitespace-nowrap",
+                                            children: /*#__PURE__*/ _jsx("p", {
+                                                className: "leading-[60px]",
+                                                children: heading
+                                            })
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "border-b border-[#d6d6d6] flex gap-3 items-start pb-8 w-full max-w-[544px]",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "relative w-[30px] h-[30px]",
+                                                    children: /*#__PURE__*/ _jsx("img", {
+                                                        alt: "",
+                                                        className: "block w-full h-full",
+                                                        src: img1
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ _jsxs("div", {
+                                                    className: "flex flex-col gap-2 items-start",
+                                                    children: [
+                                                        /*#__PURE__*/ _jsx("p", {
+                                                            className: "font-medium text-lg text-[#0d0d0d]",
+                                                            children: "Address"
+                                                        }),
+                                                        /*#__PURE__*/ _jsx("p", {
+                                                            className: "font-normal text-base text-[#808080]",
+                                                            children: address
+                                                        })
+                                                    ]
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                }),
+                                /*#__PURE__*/ _jsxs("div", {
+                                    className: "flex flex-col gap-6 items-start",
+                                    children: [
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-medium text-2xl text-[#0d0d0d]",
+                                                    children: messageHeading
+                                                }),
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-normal text-base text-[#808080]",
+                                                    children: messageDescription
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "flex flex-col gap-5 items-start",
+                                            children: [
+                                                /*#__PURE__*/ _jsxs("div", {
+                                                    className: "flex gap-3 items-start",
+                                                    children: [
+                                                        /*#__PURE__*/ _jsx("div", {
+                                                            className: "relative w-[30px] h-[30px]",
+                                                            children: /*#__PURE__*/ _jsx("img", {
+                                                                alt: "",
+                                                                className: "block w-full h-full",
+                                                                src: img2
+                                                            })
+                                                        }),
+                                                        /*#__PURE__*/ _jsx("p", {
+                                                            className: "font-medium text-lg text-[#0d0d0d]",
+                                                            children: contactDetail
+                                                        })
+                                                    ]
+                                                }),
+                                                /*#__PURE__*/ _jsxs("div", {
+                                                    className: "flex gap-3 items-start",
+                                                    children: [
+                                                        /*#__PURE__*/ _jsx("div", {
+                                                            className: "relative w-[30px] h-[30px]",
+                                                            children: /*#__PURE__*/ _jsx("img", {
+                                                                alt: "",
+                                                                className: "block w-full h-full",
+                                                                src: img3
+                                                            })
+                                                        }),
+                                                        /*#__PURE__*/ _jsx("p", {
+                                                            className: "font-medium text-lg text-[#0d0d0d]",
+                                                            children: emailDetail
+                                                        })
+                                                    ]
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                })
+                            ]
+                        })
+                    ]
+                })
+            })
+        });
+    export default ContactUs;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

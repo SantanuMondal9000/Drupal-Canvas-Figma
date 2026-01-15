@@ -1,0 +1,62 @@
+/* Canvas Theme Global Styles */
+
+:root {
+  /* Brand Colors */
+  --brand-colors-primary: #3328bf;
+  --brand-colors-accent: #3328bf;
+  
+  /* Text Colors */
+  --text-colors-title-light: #0d0d0d;
+  --text-colors-title-dark: white;
+  --text-colors-description-light: #808080;
+  
+  /* Background Colors */
+  --background-colors-background-light-1: white;
+  --background-colors-background-light-2: #f9f9fb;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-md: 12px;
+  --spacing-xl: 16px;
+  --spacing-2xl: 20px;
+  --spacing-3xl: 24px;
+  --spacing-4xl: 32px;
+  --spacing-5xl: 40px;
+  --spacing-6xl: 48px;
+  --spacing-9xl: 100px;
+  --spacing-11xl: 160px;
+  
+  /* Border Radius */
+  --radius-md: 8px;
+  --radius-3xl: 20px;
+  
+  /* Typography */
+  --typeface-family-body: 'Plus Jakarta Sans', sans-serif;
+  --typeface-family-heading: 'Plus Jakarta Sans', sans-serif;
+  
+  /* Font Sizes */
+  --typeface-size-sm: 14px;
+  --typeface-size-md: 16px;
+  --typeface-size-2xl: 24px;
+  --typeface-size-5xl: 48px;
+  
+  /* Line Heights */
+  --typeface-line-height-body-sm: 20px;
+  --typeface-line-height-body-md: 24px;
+  --typeface-line-height-heading-xs: 32px;
+  --typeface-line-height-heading-lg: 60px;
+  
+  /* Shadows */
+  --shadow-xs: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+/* Typography */
+body {
+  font-family: var(--typeface-family-body);
+  color: var(--text-colors-title-light);
+  background-color: var(--background-colors-background-light-1);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--typeface-family-heading);
+}

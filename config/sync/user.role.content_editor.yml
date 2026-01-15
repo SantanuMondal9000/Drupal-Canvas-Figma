@@ -1,0 +1,61 @@
+uuid: b63f988d-e665-41ec-b7c0-a4673c28fcb6
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.content_format
+    - media.type.image
+    - media.type.svg_image
+    - node.type.page
+    - workflows.workflow.basic_editorial
+  module:
+    - content_moderation
+    - contextual
+    - file
+    - filter
+    - media
+    - navigation
+    - node
+    - path
+    - scheduler
+    - system
+    - trash
+_core:
+  default_config_hash: g-zSnaBXJnH7VoimReFb6KcLjIgHCU-hisiShtZ9hjQ
+id: content_editor
+label: 'Content editor'
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access media overview'
+  - 'access navigation'
+  - 'access trash'
+  - 'administer menu'
+  - 'administer url aliases'
+  - 'create image media'
+  - 'create page content'
+  - 'create svg_image media'
+  - 'create url aliases'
+  - 'delete any image media'
+  - 'delete any page content'
+  - 'delete any svg_image media'
+  - 'delete own files'
+  - 'delete page revisions'
+  - 'edit any image media'
+  - 'edit any page content'
+  - 'edit any svg_image media'
+  - 'revert all revisions'
+  - 'schedule publishing of nodes'
+  - 'use basic_editorial transition create_new_draft'
+  - 'use basic_editorial transition publish'
+  - 'use basic_editorial transition unpublish'
+  - 'use text format content_format'
+  - 'view all revisions'
+  - 'view any unpublished content'
+  - 'view own unpublished content'
+  - 'view own unpublished media'
+  - 'view scheduled content'
+  - 'view the administration theme'

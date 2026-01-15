@@ -1,0 +1,46 @@
+uuid: bc3ed8c7-50d9-44e2-b8b7-f4befc44fcce
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - options
+  theme:
+    - starshot_demo
+active_version: 8ac2711f8de62f8f
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        name:
+          required: true
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: youtube
+          expression: ℹ︎list_string␟value
+        url:
+          required: true
+          field_type: link
+          field_storage_settings: {  }
+          field_instance_settings:
+            title: 0
+            link_type: 16
+          field_widget: link_default
+          default_value:
+            -
+              uri: 'https://www.youtube.com/drupalassociation'
+              options: {  }
+          expression: ℹ︎link␟url
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Social Media Icon'
+id: sdc.starshot_demo.starshot-social-media-icon
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-social-media-icon'
+category: Other

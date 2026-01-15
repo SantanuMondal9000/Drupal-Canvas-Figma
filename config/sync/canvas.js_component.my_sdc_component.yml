@@ -1,0 +1,45 @@
+uuid: 7e2e1b2a-8c3d-4b7a-9e2a-1b2a8c3d4b7a
+langcode: en
+status: false
+dependencies: {  }
+machineName: my_sdc_component
+name: 'My SDC Component'
+required: {  }
+props:
+  title:
+    title: Title
+    type: string
+    examples:
+      - 'Hello from SDC!'
+slots: {  }
+js:
+  original: |
+    const MySDCComponent = ({ title = "Hello from SDC!" }) => (
+      <div className="p-4 bg-[#f0f0f0] rounded-lg text-center">
+        <h2 className="text-[24px] sm:text-[30px] md:text-[36px] font-bold mb-2">{title}</h2>
+        <p className="text-[14px] sm:text-[15px] md:text-[16px]">This is a Source-Defined Component (SDC) living in the codebase.</p>
+      </div>
+    );
+
+    export default MySDCComponent;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const MySDCComponent = ({ title = "Hello from SDC!" })=>/*#__PURE__*/ _jsxs("div", {
+            className: "p-4 bg-[#f0f0f0] rounded-lg text-center",
+            children: [
+                /*#__PURE__*/ _jsx("h2", {
+                    className: "text-[24px] sm:text-[30px] md:text-[36px] font-bold mb-2",
+                    children: title
+                }),
+                /*#__PURE__*/ _jsx("p", {
+                    className: "text-[14px] sm:text-[15px] md:text-[16px]",
+                    children: "This is a Source-Defined Component (SDC) living in the codebase."
+                })
+            ]
+        });
+    export default MySDCComponent;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

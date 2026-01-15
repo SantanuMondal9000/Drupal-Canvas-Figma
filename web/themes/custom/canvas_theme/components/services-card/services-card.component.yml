@@ -1,0 +1,129 @@
+'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
+name: Services Card
+status: stable
+group: Content
+description: A responsive services section with cards displaying service offerings.
+libraryOverrides:
+  dependencies:
+    - canvas_theme/services-card
+props:
+  type: object
+  required:
+    - heading
+  properties:
+    section_label:
+      type: string
+      title: Section Label
+      description: The small label above the main heading.
+      examples:
+        - Services
+        - Our Services
+    heading:
+      type: string
+      title: Main Heading
+      description: The main heading for the services section.
+      examples:
+        - Surpassing Standards for Outstanding Success
+        - Our Premium Services
+    card1_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 1 Image
+      description: Image for the first service card
+      examples:
+        - src: 'service1.jpg'
+          alt: 'Service 1'
+          width: 352
+          height: 300
+    card1_title:
+      type: string
+      title: Card 1 Title
+      description: Title for the first service card
+      examples:
+        - Set Ambitious Benchmarks
+    card1_description:
+      type: string
+      title: Card 1 Description
+      description: Description for the first service card
+      examples:
+        - Define ambitious service that challenge your team.
+    card1_link_text:
+      type: string
+      title: Card 1 Link Text
+      description: Link text for the first card
+      examples:
+        - Read More
+    card1_link_url:
+      type: string
+      title: Card 1 Link URL
+      description: Link URL for the first card
+      examples:
+        - /services/benchmarks
+    card2_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 2 Image
+      description: Image for the second service card
+      examples:
+        - src: 'service2.jpg'
+          alt: 'Service 2'
+          width: 352
+          height: 300
+    card2_title:
+      type: string
+      title: Card 2 Title
+      description: Title for the second service card
+      examples:
+        - Foster a Culture of Innovation
+    card2_description:
+      type: string
+      title: Card 2 Description
+      description: Description for the second service card
+      examples:
+        - Encourage a culture where innovation is valued.
+    card2_link_text:
+      type: string
+      title: Card 2 Link Text
+      description: Link text for the second card
+      examples:
+        - Read More
+    card2_link_url:
+      type: string
+      title: Card 2 Link URL
+      description: Link URL for the second card
+      examples:
+        - /services/innovation
+    card3_image:
+      $ref: json-schema-definitions://canvas.module/image
+      type: object
+      title: Card 3 Image
+      description: Image for the third service card
+      examples:
+        - src: 'service3.jpg'
+          alt: 'Service 3'
+          width: 352
+          height: 300
+    card3_title:
+      type: string
+      title: Card 3 Title
+      description: Title for the third service card
+      examples:
+        - Embrace Proactive Service
+    card3_description:
+      type: string
+      title: Card 3 Description
+      description: Description for the third service card
+      examples:
+        - Anticipate customer needs before they arise.
+    card3_link_text:
+      type: string
+      title: Card 3 Link Text
+      description: Link text for the third card
+      examples:
+        - Read More
+    card3_link_url:
+      type: string
+      title: Card 3 Link URL
+      description: Link URL for the third card
+      examples:
+        - /services/proactive

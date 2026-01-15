@@ -1,0 +1,276 @@
+/* Pricing Table Component Styles */
+
+.pricing-table-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6xl, 48px);
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-9xl, 100px) var(--spacing-11xl, 160px);
+  background-color: var(--background-colors-background-light-1, white);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Header Styles */
+.pricing-table-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xl, 20px);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.pricing-table-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs, 4px);
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.pricing-table-label {
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-sm, 14px);
+  font-weight: 500;
+  line-height: var(--typeface-line-height-body-sm, 20px);
+  color: var(--brand-colors-accent, #3328bf);
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+.pricing-table-title {
+  font-family: var(--typeface-family-heading, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-5xl, 48px);
+  font-weight: 500;
+  line-height: var(--typeface-line-height-heading-lg, 60px);
+  letter-spacing: -0.96px;
+  color: var(--text-colors-title-light, #0d0d0d);
+  margin: 0;
+  padding: 0;
+  word-break: break-word;
+}
+
+.pricing-table-subtitle {
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-md, 16px);
+  font-weight: 400;
+  line-height: var(--typeface-line-height-body-md, 24px);
+  color: var(--text-colors-description-light, #808080);
+  margin: 0;
+  padding: 0;
+  max-width: 742px;
+  word-break: break-word;
+}
+
+/* Plans Container */
+.pricing-table-plans {
+  display: flex;
+  gap: var(--spacing-4xl, 32px);
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Individual Plan Card */
+.pricing-plan {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5xl, 40px);
+  align-items: flex-start;
+  padding: var(--spacing-3xl, 24px);
+  background-color: var(--background-colors-background-light-2, #f9f9fb);
+  border-radius: var(--radius-3xl, 20px);
+  width: 352px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+/* Plan Header */
+.pricing-plan-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl, 16px);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.pricing-plan-price {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  width: 100%;
+}
+
+.pricing-plan-amount {
+  font-family: var(--typeface-family-heading, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-5xl, 48px);
+  font-weight: 500;
+  line-height: var(--typeface-line-height-heading-lg, 60px);
+  letter-spacing: -0.96px;
+  color: var(--text-colors-title-light, #0d0d0d);
+  margin: 0;
+  padding: 0;
+}
+
+.pricing-plan-frequency {
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-md, 16px);
+  font-weight: 400;
+  line-height: var(--typeface-line-height-body-md, 24px);
+  color: var(--text-colors-title-light, #0d0d0d);
+  margin: 0 0 0 4px;
+  padding: 0;
+}
+
+.pricing-plan-name {
+  font-family: var(--typeface-family-heading, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-2xl, 24px);
+  font-weight: 500;
+  line-height: var(--typeface-line-height-heading-xs, 32px);
+  color: var(--text-colors-title-light, #0d0d0d);
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  word-break: break-word;
+}
+
+.pricing-plan-description {
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-md, 16px);
+  font-weight: 400;
+  line-height: var(--typeface-line-height-body-md, 24px);
+  color: var(--text-colors-description-light, #808080);
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  word-break: break-word;
+}
+
+/* Plan Features */
+.pricing-plan-features {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl, 16px);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.pricing-plan-feature {
+  display: flex;
+  gap: var(--spacing-md, 12px);
+  align-items: flex-start;
+  width: 100%;
+}
+
+.pricing-plan-feature-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--text-colors-title-light, #0d0d0d);
+}
+
+.pricing-plan-feature-text {
+  flex: 1;
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-md, 16px);
+  font-weight: 400;
+  line-height: var(--typeface-line-height-body-md, 24px);
+  color: var(--text-colors-title-light, #0d0d0d);
+  word-break: break-word;
+}
+
+/* CTA Button */
+.pricing-plan-cta {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: var(--radius-md, 8px);
+  background-color: var(--brand-colors-primary, #3328bf);
+  color: var(--text-colors-title-dark, white);
+  font-family: var(--typeface-family-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: var(--typeface-size-md, 16px);
+  font-weight: 600;
+  line-height: var(--typeface-line-height-body-md, 24px);
+  cursor: pointer;
+  box-shadow: var(--shadow-xs, 0px 1px 2px 0px rgba(16, 24, 40, 0.05));
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.pricing-plan-cta:hover {
+  background-color: #2920a0;
+  transform: translateY(-2px);
+  box-shadow: 0px 2px 8px 0px rgba(51, 40, 191, 0.2);
+}
+
+.pricing-plan-cta:focus {
+  outline: 2px solid var(--brand-colors-accent, #3328bf);
+  outline-offset: 2px;
+}
+
+.pricing-plan-cta:active {
+  transform: translateY(0);
+  box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .pricing-table-container {
+    padding: var(--spacing-5xl, 40px) var(--spacing-3xl, 24px);
+    gap: var(--spacing-5xl, 40px);
+  }
+
+  .pricing-table-title {
+    font-size: 36px;
+    line-height: 44px;
+    letter-spacing: -0.72px;
+  }
+
+  .pricing-plan {
+    width: 100%;
+    max-width: 352px;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing-table-container {
+    padding: var(--spacing-4xl, 32px) var(--spacing-xl, 16px);
+    gap: var(--spacing-4xl, 32px);
+  }
+
+  .pricing-table-title {
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: -0.56px;
+  }
+
+  .pricing-table-subtitle {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .pricing-table-plans {
+    gap: var(--spacing-2xl, 20px);
+  }
+
+  .pricing-plan {
+    width: 100%;
+    gap: var(--spacing-4xl, 32px);
+  }
+
+  .pricing-plan-amount {
+    font-size: 36px;
+    line-height: 48px;
+    letter-spacing: -0.72px;
+  }
+}

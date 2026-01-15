@@ -1,0 +1,34 @@
+uuid: d1322391-6986-4199-800d-b999c9fbdfd8
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+  theme:
+    - starshot_demo
+active_version: 8b4806e6ddcef115
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        hover_animation:
+          required: false
+          field_type: list_string
+          field_storage_settings:
+            allowed_values_function: canvas_load_allowed_values_for_component_prop
+          field_instance_settings: {  }
+          field_widget: options_select
+          default_value:
+            -
+              value: scale
+          expression: ℹ︎list_string␟value
+    fallback_metadata:
+      slot_definitions:
+        social_media_icons:
+          title: 'Social Media Icons'
+label: 'Social Media'
+id: sdc.starshot_demo.starshot-social-media
+provider: starshot_demo
+source: sdc
+source_local_id: 'starshot_demo:starshot-social-media'
+category: Molecules

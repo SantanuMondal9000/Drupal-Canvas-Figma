@@ -1,0 +1,149 @@
+uuid: d5df3901-e1a1-42e4-8f1f-c47ae4cdc8b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.hero-section
+active_version: f684c18d92aeb07b
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        heroHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Adapting and Thriving in a Changing World'
+          expression: ℹ︎string␟value
+        heroDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+          expression: ℹ︎string␟value
+        primaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Get Started'
+          expression: ℹ︎string␟value
+        showSecondaryButton:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        secondaryButtonText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Learn More'
+          expression: ℹ︎string␟value
+        showFirstHeroSideBySide:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        showSecondHeroCentered:
+          required: false
+          field_type: boolean
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: boolean_checkbox
+          default_value:
+            -
+              value: true
+          expression: ℹ︎boolean␟value
+        firstSectionImage1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://canvas-figma.ddev.site/sites/default/files/meeting.jpg'
+          expression: ℹ︎string␟value
+        firstSectionImage2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/f4787653-d8d2-40a1-bdfe-d7dde60396d6'
+          expression: ℹ︎string␟value
+        secondSectionImage1Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/bea718d6-081d-4d51-ac57-d339d31bb71f'
+          expression: ℹ︎string␟value
+        secondSectionImage2Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/bac75953-4333-4630-92fc-423471b1f131'
+          expression: ℹ︎string␟value
+        secondSectionImage3Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/345a0ada-17cc-4047-bc7d-b793fda867b8'
+          expression: ℹ︎string␟value
+        secondSectionImage4Url:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/6281cd8e-423b-4a5b-8e98-174839294784'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Hero Section'
+id: js.hero-section
+provider: null
+source: js
+source_local_id: hero-section
+category: null

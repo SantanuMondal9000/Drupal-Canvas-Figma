@@ -1,0 +1,114 @@
+{#
+/**
+ * @file
+ * Template for the Image Slider component.
+ *
+ * Available variables:
+ * - slide*_image: Image objects for each slide
+ * - autoplay: Enable/disable auto-play
+ * - autoplay_interval: Time between slides
+ * - show_arrows: Show/hide navigation arrows
+ * - show_dots: Show/hide navigation dots
+ */
+#}
+{% set slider_id = 'slider-' ~ random() %}
+{% set slides = [] %}
+{% if slide1_image %}
+  {% set slides = slides|merge([slide1_image]) %}
+{% endif %}
+{% if slide2_image %}
+  {% set slides = slides|merge([slide2_image]) %}
+{% endif %}
+{% if slide3_image %}
+  {% set slides = slides|merge([slide3_image]) %}
+{% endif %}
+{% if slide4_image %}
+  {% set slides = slides|merge([slide4_image]) %}
+{% endif %}
+{% if slide5_image %}
+  {% set slides = slides|merge([slide5_image]) %}
+{% endif %}
+
+<div class="image-slider" 
+     id="{{ slider_id }}" 
+     data-autoplay="{{ autoplay|default('disabled') }}"
+     data-interval="{{ autoplay_interval|default('5000') }}">
+  
+  <div class="image-slider__container">
+    {# Slides Container #}
+    <div class="image-slider__slides">
+      <div class="image-slider__overlay" style="opacity: {{ (overlay_opacity|default('30') / 100)|round(2) }};"></div>
+      {% for slide in slides %}
+        <div class="image-slider__slide {% if loop.first %}image-slider__slide--active{% endif %}">
+          <img 
+            src="{{ slide.src }}" 
+            alt="{{ slide.alt }}" 
+            width="{{ slide.width }}" 
+            height="{{ slide.height }}"
+            class="image-slider__image"
+            loading="lazy"
+          />
+        </div>
+      {% endfor %}
+    </div>
+
+    {# Content Overlay - Heading and Buttons #}
+    {% if banner_heading or banner_subheading or get_started_text or learn_more_text %}
+      <div class="image-slider__content">
+        <div class="image-slider__content-inner">
+          {% if banner_heading %}
+            <h1 class="image-slider__heading">{{ banner_heading }}</h1>
+          {% endif %}
+          {% if banner_subheading %}
+            <p class="image-slider__subheading">{{ banner_subheading }}</p>
+          {% endif %}
+          {% if get_started_text or learn_more_text %}
+            <div class="image-slider__buttons">
+              {% if get_started_text and get_started_url %}
+                <a href="{{ get_started_url }}" class="image-slider__button image-slider__button--primary">{{ get_started_text }}</a>
+              {% endif %}
+              {% if learn_more_text and learn_more_url %}
+                <a href="{{ learn_more_url }}" class="image-slider__button image-slider__button--secondary">{{ learn_more_text }}</a>
+              {% endif %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+
+    {# Navigation Arrows #}
+    {% if show_arrows != 'hide' and slides|length > 1 %}
+      <div class="image-slider__arrows">
+        <button class="image-slider__arrow image-slider__arrow--prev" 
+                aria-label="Previous slide"
+                type="button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="image-slider__arrow image-slider__arrow--next" 
+                aria-label="Next slide"
+                type="button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    {% endif %}
+
+    {# Navigation Dots #}
+    {% if show_dots != 'hide' and slides|length > 1 %}
+      <div class="image-slider__dots">
+        {% for slide in slides %}
+          <button 
+            class="image-slider__dot {% if loop.first %}image-slider__dot--active{% endif %}"
+            aria-label="Go to slide {{ loop.index }}"
+            data-slide="{{ loop.index0 }}"
+            type="button">
+            <span class="image-slider__dot-inner"></span>
+          </button>
+        {% endfor %}
+      </div>
+    {% endif %}
+  </div>
+</div>

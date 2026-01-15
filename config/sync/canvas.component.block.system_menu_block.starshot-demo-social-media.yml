@@ -1,0 +1,28 @@
+uuid: 985d3494-bc4d-4768-89d7-16f072cfba3a
+langcode: en
+status: false
+dependencies:
+  config:
+    - system.menu.starshot-demo-social-media
+  module:
+    - system
+active_version: e5f10f9cd78019e1
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:starshot-demo-social-media'
+        label: 'Starshot Demo Social Media Menu'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Starshot Demo Social Media Menu'
+id: block.system_menu_block.starshot-demo-social-media
+provider: system
+source: block
+source_local_id: 'system_menu_block:starshot-demo-social-media'
+category: Menus

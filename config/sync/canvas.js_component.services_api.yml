@@ -1,0 +1,317 @@
+uuid: f8a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c
+langcode: en
+status: true
+dependencies: {  }
+machineName: services_api
+name: 'Services API Component'
+required: {  }
+props:
+  sectionLabel:
+    title: 'Section Label'
+    type: string
+    examples:
+      - Services
+  mainHeading:
+    title: 'Main Heading'
+    type: string
+    examples:
+      - 'Surpassing Standards for Outstanding Success'
+  showSectionLabel:
+    title: 'Show Section Label'
+    type: boolean
+    examples:
+      - true
+slots: {  }
+js:
+  original: |
+    import useSWR from 'swr';
+
+    const fetcher = (url) => fetch(url).then(res => res.json());
+
+    const ServicesAPI = ({ 
+      sectionLabel = "Services",
+      mainHeading = "Surpassing Standards for Outstanding Success",
+      showSectionLabel = true
+    }) => {
+      const { data, error, isLoading } = useSWR(
+        'https://canvas-figma.ddev.site/api/views/latest-services',
+        fetcher,
+        {
+          revalidateOnFocus: false,
+          revalidateOnReconnect: false
+        }
+      );
+
+      if (isLoading) {
+        return (
+          <div 
+            className="bg-white content-stretch flex flex-col items-center relative size-full" 
+            data-node-id="70:113"
+          >
+            <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full">
+              <div className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full">
+                <div className="text-center text-[#808080] text-[16px] sm:text-[18px] md:text-[20px]">
+                  Loading services...
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      }
+
+      if (error) {
+        return (
+          <div 
+            className="bg-white content-stretch flex flex-col items-center relative size-full" 
+            data-node-id="70:113"
+          >
+            <div className="content-stretch flex flex-col items-center justify-center relative shrink-0 w-full">
+              <div className="content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full">
+                <div className="text-center text-[#ff0000] text-[16px] sm:text-[18px] md:text-[20px]">
+                  Error loading services
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      }
+
+      const services = data || [];
+
+      return (
+        <div 
+          className="bg-white content-stretch flex flex-col items-center relative size-full" 
+          data-node-id="70:113"
+        >
+          <div className="bg-white content-stretch flex flex-col items-center justify-center relative shrink-0 w-full">
+            <div className="bg-white content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full">
+              
+              <div className="content-stretch flex flex-col font-medium gap-[4px] items-center justify-center leading-[0] relative shrink-0 text-center w-full">
+                {showSectionLabel && (
+                  <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center relative shrink-0 text-[#3328bf] text-[12px] sm:text-[13px] md:text-[14px] whitespace-nowrap">
+                    <p className="leading-[18px] sm:leading-[19px] md:leading-[20px]">{sectionLabel}</p>
+                  </div>
+                )}
+                <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center min-w-full relative shrink-0 text-[#0d0d0d] text-[28px] sm:text-[36px] md:text-[48px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px] w-[min-content]">
+                  <p className="leading-[36px] sm:leading-[48px] md:leading-[60px] whitespace-pre-wrap">{mainHeading}</p>
+                </div>
+              </div>
+
+              <div className="content-stretch flex gap-[16px] sm:gap-[24px] md:gap-[32px] items-start relative shrink-0 w-full flex-wrap justify-center">
+                {services.map((service, idx) => {
+                  const cleanTitle = (service.title || '').replace(/<[^>]*>/g, '').trim();
+                  const description = service.field_service_description || '';
+                  const imageName = service.field_service_image || '';
+                  const now = new Date();
+                  const year = now.getFullYear();
+                  const month = String(now.getMonth() + 1).padStart(2, '0');
+                  const imageUrl = imageName ? `/sites/default/files/${year}-${month}/${imageName}` : '';
+
+                  return (
+                    <div 
+                      key={idx}
+                      className="content-stretch flex flex-col gap-[8px] sm:gap-[10px] md:gap-[12px] items-start min-h-px min-w-px relative shrink-0 w-full sm:w-[280px] md:w-[320px] lg:w-[352px] max-w-[400px]"
+                    >
+                      <div className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-start relative shrink-0 w-full">
+                        <div className="h-[200px] sm:h-[250px] md:h-[300px] relative rounded-[16px] sm:rounded-[18px] md:rounded-[20px] shrink-0 w-full overflow-hidden bg-[#f5f5f5]">
+                          {imageUrl ? (
+                            <img 
+                              alt={cleanTitle || 'Service'} 
+                              className="absolute inset-0 max-w-none object-center object-cover pointer-events-none rounded-[16px] sm:rounded-[18px] md:rounded-[20px] size-full" 
+                              src={imageUrl}
+                            />
+                          ) : (
+                            <div className="flex items-center justify-center size-full text-[#808080] text-[14px]">
+                              No image
+                            </div>
+                          )}
+                        </div>
+
+                        <div className="content-stretch flex flex-col gap-[8px] sm:gap-[10px] md:gap-[12px] items-start leading-[0] relative shrink-0 w-full">
+                          <div className="flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[#0d0d0d] text-[20px] sm:text-[22px] md:text-[24px] w-full">
+                            <p className="leading-[28px] sm:leading-[30px] md:leading-[32px] whitespace-pre-wrap">
+                              {cleanTitle || 'Untitled Service'}
+                            </p>
+                          </div>
+                          <div className="flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] w-full">
+                            <p className="leading-[20px] sm:leading-[22px] md:leading-[24px] whitespace-pre-wrap">
+                              {description || 'No description available.'}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="bg-[rgba(255,255,255,0)] content-stretch flex gap-[6px] items-center justify-center overflow-clip relative shrink-0 cursor-pointer hover:opacity-80 transition-opacity">
+                        <p className="font-['Plus_Jakarta_Sans:Semibold',sans-serif] font-semibold leading-[20px] sm:leading-[22px] md:leading-[24px] relative shrink-0 text-[#616161] text-[14px] sm:text-[15px] md:text-[16px]">
+                          Read More
+                        </p>
+                        <div className="overflow-clip relative shrink-0 size-[18px] sm:size-[19px] md:size-[20px]">
+                          <svg className="w-full h-full" viewBox="0 0 20 20" fill="none">
+                            <path d="M13.4766 9.16658L9.00658 4.69657L10.1849 3.51823L16.6666 9.99991L10.1849 16.4816L9.00658 15.3032L13.4766 10.8332H3.33325V9.16658H13.4766Z" fill="#616161"/>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    };
+
+    export default ServicesAPI;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    import useSWR from 'swr';
+    const fetcher = (url)=>fetch(url).then((res)=>res.json());
+    const ServicesAPI = ({ sectionLabel = "Services", mainHeading = "Surpassing Standards for Outstanding Success", showSectionLabel = true })=>{
+        const { data, error, isLoading } = useSWR('https://canvas-figma.ddev.site/api/views/latest-services', fetcher, {
+            revalidateOnFocus: false,
+            revalidateOnReconnect: false
+        });
+        if (isLoading) {
+            return /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center relative size-full",
+                "data-node-id": "70:113",
+                children: /*#__PURE__*/ _jsx("div", {
+                    className: "content-stretch flex flex-col items-center justify-center relative shrink-0 w-full",
+                    children: /*#__PURE__*/ _jsx("div", {
+                        className: "content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full",
+                        children: /*#__PURE__*/ _jsx("div", {
+                            className: "text-center text-[#808080] text-[16px] sm:text-[18px] md:text-[20px]",
+                            children: "Loading services..."
+                        })
+                    })
+                })
+            });
+        }
+        if (error) {
+            return /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center relative size-full",
+                "data-node-id": "70:113",
+                children: /*#__PURE__*/ _jsx("div", {
+                    className: "content-stretch flex flex-col items-center justify-center relative shrink-0 w-full",
+                    children: /*#__PURE__*/ _jsx("div", {
+                        className: "content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full",
+                        children: /*#__PURE__*/ _jsx("div", {
+                            className: "text-center text-[#ff0000] text-[16px] sm:text-[18px] md:text-[20px]",
+                            children: "Error loading services"
+                        })
+                    })
+                })
+            });
+        }
+        const services = data || [];
+        return /*#__PURE__*/ _jsx("div", {
+            className: "bg-white content-stretch flex flex-col items-center relative size-full",
+            "data-node-id": "70:113",
+            children: /*#__PURE__*/ _jsx("div", {
+                className: "bg-white content-stretch flex flex-col items-center justify-center relative shrink-0 w-full",
+                children: /*#__PURE__*/ _jsxs("div", {
+                    className: "bg-white content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative shrink-0 w-full",
+                    children: [
+                        /*#__PURE__*/ _jsxs("div", {
+                            className: "content-stretch flex flex-col font-medium gap-[4px] items-center justify-center leading-[0] relative shrink-0 text-center w-full",
+                            children: [
+                                showSectionLabel && /*#__PURE__*/ _jsx("div", {
+                                    className: "flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center relative shrink-0 text-[#3328bf] text-[12px] sm:text-[13px] md:text-[14px] whitespace-nowrap",
+                                    children: /*#__PURE__*/ _jsx("p", {
+                                        className: "leading-[18px] sm:leading-[19px] md:leading-[20px]",
+                                        children: sectionLabel
+                                    })
+                                }),
+                                /*#__PURE__*/ _jsx("div", {
+                                    className: "flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] justify-center min-w-full relative shrink-0 text-[#0d0d0d] text-[28px] sm:text-[36px] md:text-[48px] tracking-[-0.56px] sm:tracking-[-0.72px] md:tracking-[-0.96px] w-[min-content]",
+                                    children: /*#__PURE__*/ _jsx("p", {
+                                        className: "leading-[36px] sm:leading-[48px] md:leading-[60px] whitespace-pre-wrap",
+                                        children: mainHeading
+                                    })
+                                })
+                            ]
+                        }),
+                        /*#__PURE__*/ _jsx("div", {
+                            className: "content-stretch flex gap-[16px] sm:gap-[24px] md:gap-[32px] items-start relative shrink-0 w-full flex-wrap justify-center",
+                            children: services.map((service, idx)=>{
+                                const cleanTitle = (service.title || '').replace(/<[^>]*>/g, '').trim();
+                                const description = service.field_service_description || '';
+                                const imageName = service.field_service_image || '';
+                                const now = new Date();
+                                const year = now.getFullYear();
+                                const month = String(now.getMonth() + 1).padStart(2, '0');
+                                const imageUrl = imageName ? `/sites/default/files/${year}-${month}/${imageName}` : '';
+                                return /*#__PURE__*/ _jsxs("div", {
+                                    className: "content-stretch flex flex-col gap-[8px] sm:gap-[10px] md:gap-[12px] items-start min-h-px min-w-px relative shrink-0 w-full sm:w-[280px] md:w-[320px] lg:w-[352px] max-w-[400px]",
+                                    children: [
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-start relative shrink-0 w-full",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "h-[200px] sm:h-[250px] md:h-[300px] relative rounded-[16px] sm:rounded-[18px] md:rounded-[20px] shrink-0 w-full overflow-hidden bg-[#f5f5f5]",
+                                                    children: imageUrl ? /*#__PURE__*/ _jsx("img", {
+                                                        alt: cleanTitle || 'Service',
+                                                        className: "absolute inset-0 max-w-none object-center object-cover pointer-events-none rounded-[16px] sm:rounded-[18px] md:rounded-[20px] size-full",
+                                                        src: imageUrl
+                                                    }) : /*#__PURE__*/ _jsx("div", {
+                                                        className: "flex items-center justify-center size-full text-[#808080] text-[14px]",
+                                                        children: "No image"
+                                                    })
+                                                }),
+                                                /*#__PURE__*/ _jsxs("div", {
+                                                    className: "content-stretch flex flex-col gap-[8px] sm:gap-[10px] md:gap-[12px] items-start leading-[0] relative shrink-0 w-full",
+                                                    children: [
+                                                        /*#__PURE__*/ _jsx("div", {
+                                                            className: "flex flex-col font-['Plus_Jakarta_Sans:Medium',sans-serif] font-medium justify-center relative shrink-0 text-[#0d0d0d] text-[20px] sm:text-[22px] md:text-[24px] w-full",
+                                                            children: /*#__PURE__*/ _jsx("p", {
+                                                                className: "leading-[28px] sm:leading-[30px] md:leading-[32px] whitespace-pre-wrap",
+                                                                children: cleanTitle || 'Untitled Service'
+                                                            })
+                                                        }),
+                                                        /*#__PURE__*/ _jsx("div", {
+                                                            className: "flex flex-col font-['Plus_Jakarta_Sans:Regular',sans-serif] font-normal justify-center relative shrink-0 text-[#808080] text-[14px] sm:text-[15px] md:text-[16px] w-full",
+                                                            children: /*#__PURE__*/ _jsx("p", {
+                                                                className: "leading-[20px] sm:leading-[22px] md:leading-[24px] whitespace-pre-wrap",
+                                                                children: description || 'No description available.'
+                                                            })
+                                                        })
+                                                    ]
+                                                })
+                                            ]
+                                        }),
+                                        /*#__PURE__*/ _jsxs("div", {
+                                            className: "bg-[rgba(255,255,255,0)] content-stretch flex gap-[6px] items-center justify-center overflow-clip relative shrink-0 cursor-pointer hover:opacity-80 transition-opacity",
+                                            children: [
+                                                /*#__PURE__*/ _jsx("p", {
+                                                    className: "font-['Plus_Jakarta_Sans:Semibold',sans-serif] font-semibold leading-[20px] sm:leading-[22px] md:leading-[24px] relative shrink-0 text-[#616161] text-[14px] sm:text-[15px] md:text-[16px]",
+                                                    children: "Read More"
+                                                }),
+                                                /*#__PURE__*/ _jsx("div", {
+                                                    className: "overflow-clip relative shrink-0 size-[18px] sm:size-[19px] md:size-[20px]",
+                                                    children: /*#__PURE__*/ _jsx("svg", {
+                                                        className: "w-full h-full",
+                                                        viewBox: "0 0 20 20",
+                                                        fill: "none",
+                                                        children: /*#__PURE__*/ _jsx("path", {
+                                                            d: "M13.4766 9.16658L9.00658 4.69657L10.1849 3.51823L16.6666 9.99991L10.1849 16.4816L9.00658 15.3032L13.4766 10.8332H3.33325V9.16658H13.4766Z",
+                                                            fill: "#616161"
+                                                        })
+                                                    })
+                                                })
+                                            ]
+                                        })
+                                    ]
+                                }, idx);
+                            })
+                        })
+                    ]
+                })
+            })
+        });
+    };
+    export default ServicesAPI;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }

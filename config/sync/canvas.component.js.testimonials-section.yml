@@ -1,0 +1,79 @@
+uuid: 83ab478b-0f60-4029-9f58-c2e2d8aed194
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.js_component.testimonials-section
+active_version: 78d82d6beb6bc63b
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions:
+        sectionHeading:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Experiences Shared by Our Clients'
+          expression: ℹ︎string␟value
+        sectionDescription:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'The team at WDK AI ToolKit provided unparalleled support throughout our project. Their expertise and dedication were evident from day one.'
+          expression: ℹ︎string␟value
+        testimonialText:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'As a long-time user of WDK AI ToolKit, I can confidently say that their solutions have revolutionised the way we operate. From the outset, the team provided exceptional support and demonstrated a deep understanding.'
+          expression: ℹ︎string␟value
+        authorName:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Artemisia Udinese'
+          expression: ℹ︎string␟value
+        authorRole:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'Marketing Specialist'
+          expression: ℹ︎string␟value
+        authorImageUrl:
+          required: false
+          field_type: string
+          field_storage_settings: {  }
+          field_instance_settings: {  }
+          field_widget: string_textfield
+          default_value:
+            -
+              value: 'https://www.figma.com/api/mcp/asset/62dabd37-5630-446e-823c-b092edc80317'
+          expression: ℹ︎string␟value
+    fallback_metadata:
+      slot_definitions: {  }
+label: 'Testimonials Section'
+id: js.testimonials-section
+provider: null
+source: js
+source_local_id: testimonials-section
+category: null

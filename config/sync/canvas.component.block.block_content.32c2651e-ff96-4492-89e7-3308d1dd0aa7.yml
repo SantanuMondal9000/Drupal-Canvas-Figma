@@ -1,0 +1,28 @@
+uuid: 9bfa5dde-0470-4347-9cfd-246df4f6b985
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:32c2651e-ff96-4492-89e7-3308d1dd0aa7'
+  module:
+    - block_content
+active_version: 9525f2c48dbbf8c7
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'block_content:32c2651e-ff96-4492-89e7-3308d1dd0aa7'
+        label: 'Temp Header'
+        label_display: '0'
+        provider: block_content
+        status: true
+        info: ''
+        view_mode: full
+    fallback_metadata:
+      slot_definitions: null
+label: 'Temp Header'
+id: block.block_content.32c2651e-ff96-4492-89e7-3308d1dd0aa7
+provider: block_content
+source: block
+source_local_id: 'block_content:32c2651e-ff96-4492-89e7-3308d1dd0aa7'
+category: 'Content block'

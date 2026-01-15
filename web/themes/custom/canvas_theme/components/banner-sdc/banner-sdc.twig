@@ -1,0 +1,59 @@
+{#
+/**
+ * Pricing Table Component
+ *
+ * Variables:
+ * - title: string - Main heading
+ * - subtitle: string - Descriptive subtitle
+ * - plans: array - Array of plan objects with keys:
+ *   - name: string - Plan name
+ *   - price: number - Price amount
+ *   - description: string - Plan description
+ *   - features: array - List of feature strings
+ *   - cta_text: string - Call-to-action button text (default: "Get Started")
+ *   - cta_url: string - Optional URL for CTA button
+ *   - cta_onclick: string - Optional JavaScript onclick handler
+ */
+#}
+
+<div class="pricing-table-container" data-component="pricing-table">
+  <div class="pricing-table-header">
+    <div class="pricing-table-title-wrapper">
+      <p class="pricing-table-label">Pricing Table</p>
+      <h1 class="pricing-table-title">{{ title }}</h1>
+    </div>
+    <p class="pricing-table-subtitle">{{ subtitle }}</p>
+  </div>
+
+  <div class="pricing-table-plans">
+    {% for plan in plans %}
+      <div class="pricing-plan" data-plan="{{ plan.name|lower|replace({' ': '-'}) }}">
+        <div class="pricing-plan-header">
+          <div class="pricing-plan-price">
+            <span class="pricing-plan-amount">${{ plan.price }}</span>
+            <span class="pricing-plan-frequency">/ month</span>
+          </div>
+          <h2 class="pricing-plan-name">{{ plan.name }}</h2>
+          <p class="pricing-plan-description">{{ plan.description }}</p>
+        </div>
+
+        <div class="pricing-plan-features">
+          {% for feature in plan.features %}
+            <div class="pricing-plan-feature">
+              <svg class="pricing-plan-feature-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z" fill="currentColor"/>
+              </svg>
+              <span class="pricing-plan-feature-text">{{ feature }}</span>
+            </div>
+          {% endfor %}
+        </div>
+
+        <button class="pricing-plan-cta" 
+          {% if plan.cta_url %}href="{{ plan.cta_url }}" {% endif %}
+          {% if plan.cta_onclick %}onclick="{{ plan.cta_onclick }}" {% endif %}>
+          {{ plan.cta_text | default('Get Started') }}
+        </button>
+      </div>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,114 @@
+{#
+/**
+ * @file
+ * Template for the Services Card component.
+ *
+ * Available variables:
+ * - section_label: The small label above the main heading.
+ * - heading: The main heading for the services section.
+ * - card1_image, card1_title, card1_description, card1_link_text, card1_link_url: First card properties.
+ * - card2_image, card2_title, card2_description, card2_link_text, card2_link_url: Second card properties.
+ * - card3_image, card3_title, card3_description, card3_link_text, card3_link_url: Third card properties.
+ */
+#}
+<div class="services-card">
+  <div class="services-card__container">
+    <div class="services-card__header">
+      {% if section_label %}
+        <div class="services-card__label">{{ section_label }}</div>
+      {% endif %}
+      {% if heading %}
+        <h2 class="services-card__heading">{{ heading }}</h2>
+      {% endif %}
+    </div>
+    
+    <div class="services-card__content">
+      {# Card 1 #}
+      {% if card1_title %}
+        <div class="services-card__card">
+          <div class="services-card__card-inner">
+            {% if card1_image %}
+              <div class="services-card__card-image">
+                <img src="{{ card1_image.src }}" alt="{{ card1_image.alt }}" width="{{ card1_image.width }}" height="{{ card1_image.height }}" loading="lazy" />
+              </div>
+            {% endif %}
+            
+            <div class="services-card__card-content">
+              <h3 class="services-card__card-title">{{ card1_title }}</h3>
+              {% if card1_description %}
+                <p class="services-card__card-description">{{ card1_description }}</p>
+              {% endif %}
+            </div>
+          </div>
+          
+          {% if card1_link_url %}
+            <a href="{{ card1_link_url }}" class="services-card__card-link">
+              <span class="services-card__card-link-text">{{ card1_link_text|default('Read More') }}</span>
+              <svg class="services-card__card-link-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {# Card 2 #}
+      {% if card2_title %}
+        <div class="services-card__card">
+          <div class="services-card__card-inner">
+            {% if card2_image %}
+              <div class="services-card__card-image">
+                <img src="{{ card2_image.src }}" alt="{{ card2_image.alt }}" width="{{ card2_image.width }}" height="{{ card2_image.height }}" loading="lazy" />
+              </div>
+            {% endif %}
+            
+            <div class="services-card__card-content">
+              <h3 class="services-card__card-title">{{ card2_title }}</h3>
+              {% if card2_description %}
+                <p class="services-card__card-description">{{ card2_description }}</p>
+              {% endif %}
+            </div>
+          </div>
+          
+          {% if card2_link_url %}
+            <a href="{{ card2_link_url }}" class="services-card__card-link">
+              <span class="services-card__card-link-text">{{ card2_link_text|default('Read More') }}</span>
+              <svg class="services-card__card-link-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          {% endif %}
+        </div>
+      {% endif %}
+
+      {# Card 3 #}
+      {% if card3_title %}
+        <div class="services-card__card">
+          <div class="services-card__card-inner">
+            {% if card3_image %}
+              <div class="services-card__card-image">
+                <img src="{{ card3_image.src }}" alt="{{ card3_image.alt }}" width="{{ card3_image.width }}" height="{{ card3_image.height }}" loading="lazy" />
+              </div>
+            {% endif %}
+            
+            <div class="services-card__card-content">
+              <h3 class="services-card__card-title">{{ card3_title }}</h3>
+              {% if card3_description %}
+                <p class="services-card__card-description">{{ card3_description }}</p>
+              {% endif %}
+            </div>
+          </div>
+          
+          {% if card3_link_url %}
+            <a href="{{ card3_link_url }}" class="services-card__card-link">
+              <span class="services-card__card-link-text">{{ card3_link_text|default('Read More') }}</span>
+              <svg class="services-card__card-link-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>

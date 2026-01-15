@@ -1,0 +1,37 @@
+uuid: c93fc062-0c82-428c-a081-0c2e0b1c38ff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.services.field_service_description
+    - field.field.node.services.field_service_image
+    - node.type.services
+  module:
+    - user
+id: node.services.default
+targetEntityType: node
+bundle: services
+mode: default
+content:
+  field_service_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_service_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

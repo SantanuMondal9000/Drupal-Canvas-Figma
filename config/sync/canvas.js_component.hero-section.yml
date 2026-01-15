@@ -1,0 +1,415 @@
+uuid: 8a7f3c2e-4b1d-4e8a-9f2c-1d8e5b9a3c7f
+langcode: en
+status: true
+dependencies: {  }
+machineName: hero-section
+name: 'Hero Section'
+required: {  }
+props:
+  heroHeading:
+    title: 'Hero Heading'
+    type: string
+    examples:
+      - 'Adapting and Thriving in a Changing World'
+  heroDescription:
+    title: 'Hero Description'
+    type: string
+    examples:
+      - 'Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.'
+  primaryButtonText:
+    title: 'Primary Button Text'
+    type: string
+    examples:
+      - 'Get Started'
+  showSecondaryButton:
+    title: 'Show Secondary Button'
+    type: boolean
+    examples:
+      - true
+  secondaryButtonText:
+    title: 'Secondary Button Text'
+    type: string
+    examples:
+      - 'Learn More'
+  showFirstHeroSideBySide:
+    title: 'Show First Hero (Side-by-Side)'
+    type: boolean
+    examples:
+      - true
+  showSecondHeroCentered:
+    title: 'Show Second Hero (Centered)'
+    type: boolean
+    examples:
+      - true
+  firstSectionImage1Url:
+    title: 'First Section - Image 1 URL'
+    type: string
+    examples:
+      - 'https://canvas-figma.ddev.site/sites/default/files/meeting.jpg'
+  firstSectionImage2Url:
+    title: 'First Section - Image 2 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/f4787653-d8d2-40a1-bdfe-d7dde60396d6'
+  secondSectionImage1Url:
+    title: 'Second Section - Image 1 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/bea718d6-081d-4d51-ac57-d339d31bb71f'
+  secondSectionImage2Url:
+    title: 'Second Section - Image 2 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/bac75953-4333-4630-92fc-423471b1f131'
+  secondSectionImage3Url:
+    title: 'Second Section - Image 3 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/345a0ada-17cc-4047-bc7d-b793fda867b8'
+  secondSectionImage4Url:
+    title: 'Second Section - Image 4 URL'
+    type: string
+    examples:
+      - 'https://www.figma.com/api/mcp/asset/6281cd8e-423b-4a5b-8e98-174839294784'
+slots: {  }
+js:
+  original: |
+    const imgImage = "https://www.figma.com/api/mcp/asset/24c4de97-cbb2-44a2-9e36-21f314b136b1";
+    const imgImage1 = "https://www.figma.com/api/mcp/asset/f4787653-d8d2-40a1-bdfe-d7dde60396d6";
+    const imgImage2 = "https://www.figma.com/api/mcp/asset/bea718d6-081d-4d51-ac57-d339d31bb71f";
+    const imgImage3 = "https://www.figma.com/api/mcp/asset/bac75953-4333-4630-92fc-423471b1f131";
+    const imgImage4 = "https://www.figma.com/api/mcp/asset/345a0ada-17cc-4047-bc7d-b793fda867b8";
+    const imgImage5 = "https://www.figma.com/api/mcp/asset/6281cd8e-423b-4a5b-8e98-174839294784";
+    const imgArrowRight = "https://www.figma.com/api/mcp/asset/080e8966-aa79-4682-a521-1ac60393ba79";
+
+    const Component = ({ 
+      heading = "Adapting and Thriving in a Changing World",
+      description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.",
+      buttonText = "Get Started",
+      showSecondaryButton = true,
+      secondaryButtonText = "Learn More",
+      showFirstHeroSideBySide = true,
+      showSecondHeroCentered = true,
+      firstSectionImage1Url,
+      firstSectionImage2Url,
+      secondSectionImage1Url,
+      secondSectionImage2Url,
+      secondSectionImage3Url,
+      secondSectionImage4Url
+    }) => {
+      
+      // Use provided URLs or fall back to default images
+      const img1 = firstSectionImage1Url || imgImage;
+      const img2 = firstSectionImage2Url || imgImage1;
+      const img3 = secondSectionImage1Url || imgImage2;
+      const img4 = secondSectionImage2Url || imgImage3;
+      const img5 = secondSectionImage3Url || imgImage4;
+      const img6 = secondSectionImage4Url || imgImage5;
+      
+      return (
+        <div className="bg-white content-stretch flex flex-col gap-[10px] items-start relative w-full" data-node-id="46:45">
+          
+          {/* First Hero Section (Side-by-Side)*/}
+          {showFirstHeroSideBySide && (
+            <div className="bg-white content-stretch flex flex-col items-center relative w-full" data-node-id="46:1408">
+              <div className="bg-white content-stretch flex flex-col lg:flex-row gap-[24px] sm:gap-[28px] md:gap-[32px] items-center justify-center px-[16px] sm:px-[24px] md:px-[80px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full">
+                
+                {/* Text Container */}
+                <div className="content-stretch flex flex-col gap-[24px] sm:gap-[28px] md:gap-[32px] items-start w-full lg:w-[544px]">
+                  <div className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-start w-full">
+                    <h1 className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[36px] sm:text-[48px] md:text-[60px] lg:text-[72px] leading-[42px] sm:leading-[56px] md:leading-[72px] lg:leading-[90px] tracking-[-0.72px] sm:tracking-[-0.96px] md:tracking-[-1.2px] lg:tracking-[-1.44px] text-[#0d0d0d] whitespace-pre-wrap">
+                      {heading}
+                    </h1>
+                    <p className="font-['Plus_Jakarta_Sans',sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] whitespace-pre-wrap">
+                      {description}
+                    </p>
+                  </div>
+                  
+                  <button className="bg-[#3328bf] hover:bg-[#2920a0] transition-colors content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer">
+                    <span className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white">
+                      {buttonText}
+                    </span>
+                  </button>
+                </div>
+                
+                {/* Image Container - 2 images side by side */}
+                <div className="content-stretch flex gap-[24px] sm:gap-[28px] md:gap-[32px] items-start">
+                  <div className="content-stretch flex h-[300px] sm:h-[350px] md:h-[410px] items-start justify-center overflow-hidden w-[180px] sm:w-[220px] md:w-[256px]">
+                    <div className="h-[260px] sm:h-[310px] md:h-[360px] rounded-[16px] sm:rounded-[18px] md:rounded-[20px] w-[180px] sm:w-[220px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img1} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex h-[300px] sm:h-[350px] md:h-[410px] items-end justify-center overflow-hidden w-[180px] sm:w-[220px] md:w-[256px]">
+                    <div className="h-[260px] sm:h-[310px] md:h-[360px] rounded-[16px] sm:rounded-[18px] md:rounded-[20px] w-[180px] sm:w-[220px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img2} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+          
+          {/* Second Hero Section - Centered Layout */}
+          {showSecondHeroCentered && (
+            <div className="bg-white content-stretch flex flex-col items-center justify-center relative w-full" data-node-id="46:1468">
+              <div className="bg-white content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[80px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full">
+                
+                {/* Centered Content */}
+                <div className="content-stretch flex flex-col gap-[32px] sm:gap-[36px] md:gap-[40px] items-center w-full">
+                <div className="content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center text-center w-full">
+                  <h1 className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[36px] sm:text-[48px] md:text-[60px] lg:text-[72px] leading-[42px] sm:leading-[56px] md:leading-[72px] lg:leading-[90px] tracking-[-0.72px] sm:tracking-[-0.96px] md:tracking-[-1.2px] lg:tracking-[-1.44px] text-[#0d0d0d] whitespace-pre-wrap max-w-full">
+                    {heading}
+                  </h1>
+                  <p className="font-['Plus_Jakarta_Sans',sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] whitespace-pre-wrap max-w-[597px]">
+                    {description}
+                  </p>
+                </div>
+                  
+                  {/* Button Container */}
+                  <div className="content-stretch flex flex-col sm:flex-row gap-[12px] items-center justify-center">
+                    <button className="bg-[#3328bf] hover:bg-[#2920a0] transition-colors content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer w-full sm:w-auto">
+                      <span className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white">
+                        {buttonText}
+                      </span>
+                    </button>
+                    
+                    {showSecondaryButton && (
+                      <button className="bg-white hover:bg-[#f5f5f5] transition-colors border border-[#d6d6d6] border-solid content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer w-full sm:w-auto">
+                        <span className="font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#0d0d0d]">
+                          {secondaryButtonText}
+                        </span>
+                        <div className="w-[18px] sm:w-[19px] md:w-[20px] h-[18px] sm:h-[19px] md:h-[20px]">
+                          <img alt="" className="w-full h-full" src={imgArrowRight} />
+                        </div>
+                      </button>
+                    )}
+                  </div>
+                </div>
+                
+                {/* Image Container - 4 images in a row */}
+                <div className="content-stretch flex gap-[16px] sm:gap-[24px] md:gap-[32px] items-center justify-center flex-wrap w-full">
+                  <div className="content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-start justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]">
+                    <div className="content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img3} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-end justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]">
+                    <div className="content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img4} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-start justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]">
+                    <div className="content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img5} />
+                    </div>
+                  </div>
+                  <div className="content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-end justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]">
+                    <div className="content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]">
+                      <img alt="" className="w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]" src={img6} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      );
+    };
+
+    export default Component;
+  compiled: |
+    import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+    const imgImage = "https://www.figma.com/api/mcp/asset/24c4de97-cbb2-44a2-9e36-21f314b136b1";
+    const imgImage1 = "https://www.figma.com/api/mcp/asset/f4787653-d8d2-40a1-bdfe-d7dde60396d6";
+    const imgImage2 = "https://www.figma.com/api/mcp/asset/bea718d6-081d-4d51-ac57-d339d31bb71f";
+    const imgImage3 = "https://www.figma.com/api/mcp/asset/bac75953-4333-4630-92fc-423471b1f131";
+    const imgImage4 = "https://www.figma.com/api/mcp/asset/345a0ada-17cc-4047-bc7d-b793fda867b8";
+    const imgImage5 = "https://www.figma.com/api/mcp/asset/6281cd8e-423b-4a5b-8e98-174839294784";
+    const imgArrowRight = "https://www.figma.com/api/mcp/asset/080e8966-aa79-4682-a521-1ac60393ba79";
+    const Component = ({ heading = "Adapting and Thriving in a Changing World", description = "Our comprehensive guide to strategies for entrepreneurs and leaders offers valuable insights, practical advice.", buttonText = "Get Started", showSecondaryButton = true, secondaryButtonText = "Learn More", showFirstHeroSideBySide = true, showSecondHeroCentered = true, firstSectionImage1Url, firstSectionImage2Url, secondSectionImage1Url, secondSectionImage2Url, secondSectionImage3Url, secondSectionImage4Url })=>{
+        // Use provided URLs or fall back to default images
+        const img1 = firstSectionImage1Url || imgImage;
+        const img2 = firstSectionImage2Url || imgImage1;
+        const img3 = secondSectionImage1Url || imgImage2;
+        const img4 = secondSectionImage2Url || imgImage3;
+        const img5 = secondSectionImage3Url || imgImage4;
+        const img6 = secondSectionImage4Url || imgImage5;
+        return /*#__PURE__*/ _jsxs("div", {
+            className: "bg-white content-stretch flex flex-col gap-[10px] items-start relative w-full",
+            "data-node-id": "46:45",
+            children: [
+                showFirstHeroSideBySide && /*#__PURE__*/ _jsx("div", {
+                    className: "bg-white content-stretch flex flex-col items-center relative w-full",
+                    "data-node-id": "46:1408",
+                    children: /*#__PURE__*/ _jsxs("div", {
+                        className: "bg-white content-stretch flex flex-col lg:flex-row gap-[24px] sm:gap-[28px] md:gap-[32px] items-center justify-center px-[16px] sm:px-[24px] md:px-[80px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full",
+                        children: [
+                            /*#__PURE__*/ _jsxs("div", {
+                                className: "content-stretch flex flex-col gap-[24px] sm:gap-[28px] md:gap-[32px] items-start w-full lg:w-[544px]",
+                                children: [
+                                    /*#__PURE__*/ _jsxs("div", {
+                                        className: "content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-start w-full",
+                                        children: [
+                                            /*#__PURE__*/ _jsx("h1", {
+                                                className: "font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[36px] sm:text-[48px] md:text-[60px] lg:text-[72px] leading-[42px] sm:leading-[56px] md:leading-[72px] lg:leading-[90px] tracking-[-0.72px] sm:tracking-[-0.96px] md:tracking-[-1.2px] lg:tracking-[-1.44px] text-[#0d0d0d] whitespace-pre-wrap",
+                                                children: heading
+                                            }),
+                                            /*#__PURE__*/ _jsx("p", {
+                                                className: "font-['Plus_Jakarta_Sans',sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] whitespace-pre-wrap",
+                                                children: description
+                                            })
+                                        ]
+                                    }),
+                                    /*#__PURE__*/ _jsx("button", {
+                                        className: "bg-[#3328bf] hover:bg-[#2920a0] transition-colors content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer",
+                                        children: /*#__PURE__*/ _jsx("span", {
+                                            className: "font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white",
+                                            children: buttonText
+                                        })
+                                    })
+                                ]
+                            }),
+                            /*#__PURE__*/ _jsxs("div", {
+                                className: "content-stretch flex gap-[24px] sm:gap-[28px] md:gap-[32px] items-start",
+                                children: [
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[350px] md:h-[410px] items-start justify-center overflow-hidden w-[180px] sm:w-[220px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-[260px] sm:h-[310px] md:h-[360px] rounded-[16px] sm:rounded-[18px] md:rounded-[20px] w-[180px] sm:w-[220px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img1
+                                            })
+                                        })
+                                    }),
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[350px] md:h-[410px] items-end justify-center overflow-hidden w-[180px] sm:w-[220px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "h-[260px] sm:h-[310px] md:h-[360px] rounded-[16px] sm:rounded-[18px] md:rounded-[20px] w-[180px] sm:w-[220px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img2
+                                            })
+                                        })
+                                    })
+                                ]
+                            })
+                        ]
+                    })
+                }),
+                showSecondHeroCentered && /*#__PURE__*/ _jsx("div", {
+                    className: "bg-white content-stretch flex flex-col items-center justify-center relative w-full",
+                    "data-node-id": "46:1468",
+                    children: /*#__PURE__*/ _jsxs("div", {
+                        className: "bg-white content-stretch flex flex-col gap-[32px] sm:gap-[40px] md:gap-[48px] items-center px-[16px] sm:px-[24px] md:px-[80px] lg:px-[160px] py-[60px] sm:py-[80px] md:py-[100px] relative w-full",
+                        children: [
+                            /*#__PURE__*/ _jsxs("div", {
+                                className: "content-stretch flex flex-col gap-[32px] sm:gap-[36px] md:gap-[40px] items-center w-full",
+                                children: [
+                                    /*#__PURE__*/ _jsxs("div", {
+                                        className: "content-stretch flex flex-col gap-[16px] sm:gap-[18px] md:gap-[20px] items-center text-center w-full",
+                                        children: [
+                                            /*#__PURE__*/ _jsx("h1", {
+                                                className: "font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[36px] sm:text-[48px] md:text-[60px] lg:text-[72px] leading-[42px] sm:leading-[56px] md:leading-[72px] lg:leading-[90px] tracking-[-0.72px] sm:tracking-[-0.96px] md:tracking-[-1.2px] lg:tracking-[-1.44px] text-[#0d0d0d] whitespace-pre-wrap max-w-full",
+                                                children: heading
+                                            }),
+                                            /*#__PURE__*/ _jsx("p", {
+                                                className: "font-['Plus_Jakarta_Sans',sans-serif] font-normal text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#808080] whitespace-pre-wrap max-w-[597px]",
+                                                children: description
+                                            })
+                                        ]
+                                    }),
+                                    /*#__PURE__*/ _jsxs("div", {
+                                        className: "content-stretch flex flex-col sm:flex-row gap-[12px] items-center justify-center",
+                                        children: [
+                                            /*#__PURE__*/ _jsx("button", {
+                                                className: "bg-[#3328bf] hover:bg-[#2920a0] transition-colors content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer w-full sm:w-auto",
+                                                children: /*#__PURE__*/ _jsx("span", {
+                                                    className: "font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-white",
+                                                    children: buttonText
+                                                })
+                                            }),
+                                            showSecondaryButton && /*#__PURE__*/ _jsxs("button", {
+                                                className: "bg-white hover:bg-[#f5f5f5] transition-colors border border-[#d6d6d6] border-solid content-stretch flex gap-[6px] items-center justify-center px-[16px] py-[10px] rounded-[8px] shadow-[0px_1px_2px_0px_rgba(16,24,40,0.05)] cursor-pointer w-full sm:w-auto",
+                                                children: [
+                                                    /*#__PURE__*/ _jsx("span", {
+                                                        className: "font-['Plus_Jakarta_Sans',sans-serif] font-semibold text-[14px] sm:text-[15px] md:text-[16px] leading-[20px] sm:leading-[22px] md:leading-[24px] text-[#0d0d0d]",
+                                                        children: secondaryButtonText
+                                                    }),
+                                                    /*#__PURE__*/ _jsx("div", {
+                                                        className: "w-[18px] sm:w-[19px] md:w-[20px] h-[18px] sm:h-[19px] md:h-[20px]",
+                                                        children: /*#__PURE__*/ _jsx("img", {
+                                                            alt: "",
+                                                            className: "w-full h-full",
+                                                            src: imgArrowRight
+                                                        })
+                                                    })
+                                                ]
+                                            })
+                                        ]
+                                    })
+                                ]
+                            }),
+                            /*#__PURE__*/ _jsxs("div", {
+                                className: "content-stretch flex gap-[16px] sm:gap-[24px] md:gap-[32px] items-center justify-center flex-wrap w-full",
+                                children: [
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-start justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img3
+                                            })
+                                        })
+                                    }),
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-end justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img4
+                                            })
+                                        })
+                                    }),
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-start justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img5
+                                            })
+                                        })
+                                    }),
+                                    /*#__PURE__*/ _jsx("div", {
+                                        className: "content-stretch flex h-[300px] sm:h-[380px] md:h-[450px] items-end justify-center overflow-hidden w-[140px] sm:w-[200px] md:w-[256px]",
+                                        children: /*#__PURE__*/ _jsx("div", {
+                                            className: "content-stretch flex h-[280px] sm:h-[350px] md:h-[400px] items-center justify-center w-[140px] sm:w-[200px] md:w-[256px]",
+                                            children: /*#__PURE__*/ _jsx("img", {
+                                                alt: "",
+                                                className: "w-full h-full object-cover rounded-[16px] sm:rounded-[18px] md:rounded-[20px]",
+                                                src: img6
+                                            })
+                                        })
+                                    })
+                                ]
+                            })
+                        ]
+                    })
+                })
+            ]
+        });
+    };
+    export default Component;
+css:
+  original: ''
+  compiled: |
+    /*! tailwindcss v4.1.13 | MIT License | https://tailwindcss.com */
+dataDependencies: {  }
